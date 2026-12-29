@@ -68,35 +68,288 @@ export interface Operator {
   licenceNumber?: string
 }
 
-// Real registration URLs per operator.
-// Replace with affiliate tracking URLs once programmes are approved.
-export const AFFILIATE_URLS: Record<string, string> = {
-  cresus: 'https://cresuscasino-fr.net/fr/register',
-  lucky8: 'https://lucky8fr.fr/fr-fr/register',
-  'wild-sultan': 'https://www.wildsultan.com/fr/register',
-  madnix: 'https://www.madnix.com/fr/register',
-  'magical-spin': 'https://www.magicalspin.com/fr/register',
-  casinozer: 'https://casinozer.com/fr/register',
-  tortuga: 'https://www.tortuga.bet/fr/register',
-  'banzai-slots': 'https://www.banzaislots.com/fr/register',
-  stake: 'https://stake.com/fr/registration',
-  'bitcoin-penguin': 'https://bitcoinpenguin.org/register',
-  dublinbet: 'https://www.dublinbet.com/fr/register',
-  vegadream: 'https://vegadream.com/fr/register',
-  'horus-casino': 'https://www.horuscasino.com/fr/register',
-  'n1-casino': 'https://www.n1casino.com/fr/welcome-page',
-  'casino-extra': 'https://casinoextra-fr.fr/fr-fr/register',
-  // TODO: remplacer par URL d'affiliation officielle Winamax une fois programme approuvé
-  winamax: 'https://www.winamax.fr/inscription',
-  // TODO: remplacer par URL d'affiliation officielle Betclic une fois programme approuvé
-  betclic: 'https://www.betclic.fr/inscription',
-  // TODO: remplacer par URL d'affiliation officielle Unibet une fois programme approuvé
-  unibet: 'https://www.unibet.fr/inscription',
-  // TODO: remplacer par URL d'affiliation officielle PMU une fois programme approuvé
-  pmu: 'https://www.pmu.fr/inscription',
-  // TODO: remplacer par URL d'affiliation officielle PokerStars une fois programme approuvé
-  pokerstars: 'https://www.pokerstars.fr/inscription',
+/**
+ * Programme d'affiliation d'un opérateur.
+ * Portait du deal: où se trouve le programme, quel tracker utiliser (si actif),
+ * quel fallback d'inscription utiliser sinon, le modèle de commission et l'état.
+ */
+export type AffiliateNetwork =
+  | 'royal-partners'
+  | 'rainmaker-partners'
+  | 'dama-partners'
+  | 'n1-partners'
+  | 'kindred-affiliates'
+  | 'stake-direct'
+  | 'direct'
+  | 'none'
+
+export type AffiliateModel = 'revshare' | 'cpa' | 'hybrid' | 'none'
+
+export type AffiliateStatus = 'active' | 'pending' | 'none'
+
+export interface AffiliateProgram {
+  /** Réseau ou programme direct. */
+  network: AffiliateNetwork
+  /** ID ou slug du compte chez le réseau (null si pas encore attribué). */
+  affiliateId: string | null
+  /** URL complète de redirection AVEC tracking (uniquement si status === 'active'). */
+  trackerUrl: string | null
+  /** URL d'inscription brute (fallback, utilisée tant que trackerUrl est null). */
+  fallbackUrl: string
+  /** Modèle de commission convenu ou visé. */
+  model: AffiliateModel
+  /** Détails négociés ou en cours de négociation (humain). */
+  commissionDetails?: string
+  /** État du deal. */
+  status: AffiliateStatus
+  /** Date d'activation (ISO) une fois le deal en prod. */
+  activatedAt?: string
+  /** Notes internes pour arbitrage futur. */
+  notes?: string
 }
+
+/**
+ * Catalogue des programmes d'affiliation par opérateur.
+ *
+ * Ce registre remplace l'ancien AFFILIATE_URLS (conservé en export dérivé plus bas
+ * pour la rétrocompatibilité). Chaque entrée porte l'état d'activation réel du
+ * deal, ce qui permet à getAffiliateDestination() de router proprement vers le
+ * tracker si actif ou vers l'URL d'inscription brute sinon.
+ *
+ * Pour activer un opérateur: passer status à 'active', renseigner affiliateId
+ * et trackerUrl (URL complète avec paramètres de tracking du réseau), ajouter
+ * activatedAt. Le fallbackUrl reste en filet de sécurité et n'est jamais retiré.
+ */
+export const AFFILIATE_PROGRAMS: Record<string, AffiliateProgram> = {
+  // ─── Royal Partners (P0 — inscription en cours) ───────────────────────────
+  cresus: {
+    network: 'royal-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://cresuscasino-fr.net/fr/register',
+    model: 'revshare',
+    commissionDetails: 'Cible RevShare 35 % négocié, bump à 40-45 % après 3 mois',
+    status: 'pending',
+  },
+  lucky8: {
+    network: 'royal-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://lucky8fr.fr/fr-fr/register',
+    model: 'revshare',
+    commissionDetails: 'Cible RevShare 35 %',
+    status: 'pending',
+  },
+  'wild-sultan': {
+    network: 'royal-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.wildsultan.com/fr/register',
+    model: 'revshare',
+    commissionDetails: 'Cible RevShare 35 % (comparer avec Rainmaker si double canal)',
+    status: 'pending',
+  },
+
+  // ─── Rainmaker Partners (P0) ──────────────────────────────────────────────
+  madnix: {
+    network: 'rainmaker-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.madnix.com/fr/register',
+    model: 'revshare',
+    commissionDetails: 'Cible RevShare 30-40 % selon volume',
+    status: 'pending',
+  },
+  'magical-spin': {
+    network: 'rainmaker-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.magicalspin.com/fr/register',
+    model: 'revshare',
+    status: 'pending',
+  },
+
+  // ─── Stake Direct (P0 — approbation quasi-instantanée) ────────────────────
+  stake: {
+    network: 'stake-direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://stake.com/fr/registration',
+    model: 'revshare',
+    commissionDetails: 'Baseline 10 % du house edge, bump négociable après 10-20 FTDs',
+    status: 'pending',
+    notes: 'Restrictions géo FR possibles — vérifier cohérence tracking après activation',
+  },
+
+  // ─── Dama Partners (P1) ───────────────────────────────────────────────────
+  casinozer: {
+    network: 'dama-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://casinozer.com/fr/register',
+    model: 'revshare',
+    status: 'none',
+  },
+  'horus-casino': {
+    network: 'dama-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.horuscasino.com/fr/register',
+    model: 'revshare',
+    status: 'none',
+  },
+  'casino-extra': {
+    network: 'dama-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://casinoextra-fr.fr/fr-fr/register',
+    model: 'revshare',
+    status: 'none',
+  },
+  vegadream: {
+    network: 'dama-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://vegadream.com/fr/register',
+    model: 'revshare',
+    status: 'none',
+  },
+
+  // ─── N1 Partners (P1) ─────────────────────────────────────────────────────
+  'n1-casino': {
+    network: 'n1-partners',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.n1casino.com/fr/welcome-page',
+    model: 'revshare',
+    commissionDetails: "RevShare 25-45 %, CPA jusqu'à 650 €",
+    status: 'none',
+  },
+
+  // ─── Programmes directs (P2) ──────────────────────────────────────────────
+  tortuga: {
+    network: 'direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.tortuga.bet/fr/register',
+    model: 'revshare',
+    status: 'none',
+  },
+  'banzai-slots': {
+    network: 'direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.banzaislots.com/fr/register',
+    model: 'revshare',
+    status: 'none',
+  },
+  'bitcoin-penguin': {
+    network: 'direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://bitcoinpenguin.org/register',
+    model: 'revshare',
+    status: 'none',
+  },
+  dublinbet: {
+    network: 'direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.dublinbet.com/fr/register',
+    model: 'revshare',
+    status: 'none',
+  },
+  mystake: {
+    network: 'direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://mystake.com/fr/register',
+    model: 'revshare',
+    status: 'none',
+    notes: "Opérateur présent dans le catalogue, URL d'inscription à vérifier avant activation",
+  },
+
+  // ─── Opérateurs ANJ (programmes directs, P2) ──────────────────────────────
+  winamax: {
+    network: 'direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.winamax.fr/inscription',
+    model: 'cpa',
+    commissionDetails: 'Cible CPA 25-50 € par FTD via Winamax Partenaires',
+    status: 'none',
+  },
+  betclic: {
+    network: 'direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.betclic.fr/inscription',
+    model: 'cpa',
+    commissionDetails: 'Cible CPA 20-50 € (Betclic Partners ou Awin)',
+    status: 'none',
+  },
+  unibet: {
+    network: 'kindred-affiliates',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.unibet.fr/inscription',
+    model: 'revshare',
+    commissionDetails: 'Kindred Affiliates — RevShare 25-40 %',
+    status: 'none',
+  },
+  pmu: {
+    network: 'direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.pmu.fr/inscription',
+    model: 'cpa',
+    status: 'none',
+  },
+  pokerstars: {
+    network: 'direct',
+    affiliateId: null,
+    trackerUrl: null,
+    fallbackUrl: 'https://www.pokerstars.fr/inscription',
+    model: 'cpa',
+    commissionDetails: 'PokerStars Partners — CPA 25-100 € poker',
+    status: 'none',
+  },
+}
+
+/**
+ * Retourne l'URL de destination finale pour un opérateur.
+ * - Si un tracker est actif, l'utiliser.
+ * - Sinon, logger un warning (visible dans les logs Vercel) et renvoyer le
+ *   fallback d'inscription brute. Le fallback ne génère aucune commission mais
+ *   préserve l'expérience utilisateur et évite les 404 sur /go/.
+ */
+export function getAffiliateDestination(slug: string): string | null {
+  const program = AFFILIATE_PROGRAMS[slug]
+  if (!program) {
+    console.error(`[affiliate] Opérateur inconnu dans AFFILIATE_PROGRAMS: ${slug}`)
+    return null
+  }
+  if (program.status === 'active' && program.trackerUrl) {
+    return program.trackerUrl
+  }
+  console.warn(
+    `[affiliate] Fallback URL utilisée pour ${slug} ` +
+      `(status: ${program.status}, network: ${program.network})`
+  )
+  return program.fallbackUrl
+}
+
+/**
+ * Rétrocompatibilité: expose l'ancien format AFFILIATE_URLS dérivé du nouveau
+ * registre AFFILIATE_PROGRAMS. À supprimer progressivement une fois tous les
+ * callers migrés vers getAffiliateDestination().
+ */
+export const AFFILIATE_URLS: Record<string, string> = Object.fromEntries(
+  Object.entries(AFFILIATE_PROGRAMS).map(([slug, program]) => [
+    slug,
+    program.trackerUrl ?? program.fallbackUrl,
+  ])
+)
 
 const LOGO_URLS: Record<string, string> = {
   cresus: '/logos/cresus.png',
