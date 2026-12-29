@@ -25,6 +25,15 @@ export interface VersusMatchup {
   verdictA: string[]
   verdictB: string[]
   faq?: Array<{ question: string; answer: string }>
+  /**
+   * Optional per-matchup meta overrides. When present, they replace the default
+   * generic "Casino A vs Casino B : lequel choisir" template in generateMetadata.
+   * Use to lift CTR on high-impression matchups where the generic title under-performs.
+   */
+  metaTitleFr?: string
+  metaTitleEn?: string
+  metaDescriptionFr?: string
+  metaDescriptionEn?: string
 }
 
 export const versusMatchups: VersusMatchup[] = [
@@ -112,6 +121,12 @@ export const versusMatchups: VersusMatchup[] = [
       'Le cashback hebdomadaire vous intéresse',
       'Vous privilégiez un support ultra-réactif',
     ],
+    metaTitleFr: "Crésus vs Lucky8 2026 : notre verdict après tests à l'argent réel",
+    metaTitleEn: 'Crésus vs Lucky8 2026: our verdict after real-money testing',
+    metaDescriptionFr:
+      "Crésus l'emporte sur 6 des 9 critères testés : bonus doublé (200 € vs 100 €), retraits sous 24 h, crypto accepté, catalogue de 2 100+ jeux. Lucky8 reprend la main sur le support. Comparatif détaillé critère par critère, 18+.",
+    metaDescriptionEn:
+      'Crésus wins 6 out of 9 tested criteria: double the bonus (€200 vs €100), withdrawals under 24h, crypto accepted, 2,100+ game library. Lucky8 takes the lead on support. Detailed comparison criterion by criterion, 18+.',
   },
   // ── 2. Winamax vs Betclic (ANJ sport — Phase 2.1.1 juin 2026) ──────────────
   {
