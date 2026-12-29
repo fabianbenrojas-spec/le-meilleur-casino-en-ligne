@@ -10,6 +10,7 @@ import { CasinoLogo } from '@/components/ui/casino-logo'
 import { ScorePill } from '@/components/ui/score-pill'
 import type { Locale } from '@/i18n/routing'
 import { operatorBySlug, operators } from '@/config/operators'
+import { getAlternativesContent } from '@/config/alternatives-content'
 import { buildHreflang } from '@/lib/i18n/routes'
 
 export async function generateStaticParams() {
@@ -55,6 +56,24 @@ export default async function AlternativePage({
     .filter((o) => o.slug !== slug)
     .sort((a, b) => b.rating - a.rating)
     .slice(0, 6)
+
+  // Enriched editorial content (nullable: falls back to template defaults when absent).
+  const enriched = getAlternativesContent(slug)
+  const schemaFAQ =
+    enriched && enriched.faq.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: enriched.faq.map((q) => ({
+            '@type': 'Question',
+            name: isFr ? q.question.fr : q.question.en,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: isFr ? q.answer.fr : q.answer.en,
+            },
+          })),
+        }
+      : null
 
   return (
     <>
@@ -398,6 +417,134 @@ export default async function AlternativePage({
           </div>
         </div>
       </section>
+
+      {/* ── Enriched editorial: why look elsewhere / top reasons / who should stay / FAQ ─ */}
+      {enriched && (
+        <>
+          {/* Why look elsewhere — custom lead */}
+          <section className="pb-6 pt-14">
+            <div className="mx-auto max-w-site px-[18px] md:px-8">
+              <h2 className="mb-5 font-serif text-[clamp(20px,2.4vw,26px)] font-medium tracking-[-0.015em] text-ink">
+                <span className="mr-3 font-mono text-[14px] font-medium text-green">03</span>
+                {isFr
+                  ? `Pourquoi chercher une alternative à ${op.name}`
+                  : `Why look for an alternative to ${op.name}`}
+              </h2>
+              <p className="m-0 max-w-[72ch] text-[15.5px] leading-[1.7] text-ink-2">
+                {isFr ? enriched.whyLookElsewhere.fr : enriched.whyLookElsewhere.en}
+              </p>
+            </div>
+          </section>
+
+          {/* Top reasons to switch */}
+          <section className="pb-6 pt-8">
+            <div className="mx-auto max-w-site px-[18px] md:px-8">
+              <h2 className="mb-6 font-serif text-[clamp(20px,2.4vw,26px)] font-medium tracking-[-0.015em] text-ink">
+                <span className="mr-3 font-mono text-[14px] font-medium text-green">04</span>
+                {isFr
+                  ? 'Les cas précis où basculer vers une alternative'
+                  : 'Specific cases where switching makes sense'}
+              </h2>
+              <div className="flex flex-col gap-5">
+                {enriched.topReasonsToSwitch.map((reason, i) => {
+                  const recommended = reason.recommendedSlugs
+                    .map((s) => operatorBySlug.get(s))
+                    .filter((o): o is NonNullable<typeof o> => Boolean(o))
+                  return (
+                    <article
+                      key={i}
+                      className="rounded-lg border border-line bg-surface p-[22px_24px] shadow-1"
+                    >
+                      <h3 className="mb-2 font-serif text-[17px] font-semibold text-ink">
+                        {isFr ? reason.title.fr : reason.title.en}
+                      </h3>
+                      <p className="mb-3 text-[14.5px] leading-[1.65] text-ink-2">
+                        {isFr ? reason.body.fr : reason.body.en}
+                      </p>
+                      {recommended.length > 0 && (
+                        <div className="flex flex-wrap items-center gap-2 pt-1">
+                          <span className="font-mono text-[11px] uppercase tracking-[0.05em] text-ink-3">
+                            {isFr ? 'À regarder :' : 'Look at:'}
+                          </span>
+                          {recommended.map((rec) => (
+                            <a
+                              key={rec.slug}
+                              href={`/casinos/${rec.slug}/`}
+                              className="inline-flex items-center rounded-[6px] border border-line bg-bg-sunken px-[9px] py-[4px] font-mono text-[11.5px] font-semibold text-ink no-underline transition-colors hover:border-green hover:text-green"
+                              data-event="internal_link"
+                              data-placement={`alternatives_reason_${i}_recommendation`}
+                              data-page-type="alternatives"
+                              data-operator={rec.slug}
+                              data-locale={locale}
+                            >
+                              {rec.name}
+                            </a>
+                          ))}
+                        </div>
+                      )}
+                    </article>
+                  )
+                })}
+              </div>
+            </div>
+          </section>
+
+          {/* Who should stay */}
+          <section className="pb-6 pt-8">
+            <div className="mx-auto max-w-site px-[18px] md:px-8">
+              <div className="max-w-[760px] rounded-lg border border-[color-mix(in_srgb,var(--green)_22%,var(--line))] bg-green-50 p-[22px_24px]">
+                <h2 className="mb-3 font-serif text-[18px] font-semibold text-green-ink">
+                  {isFr
+                    ? `Quand ${op.name} reste le meilleur choix`
+                    : `When ${op.name} remains the best choice`}
+                </h2>
+                <p className="m-0 text-[14.5px] leading-[1.7] text-green-ink">
+                  {isFr ? enriched.whoShouldStay.fr : enriched.whoShouldStay.en}
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* FAQ */}
+          {enriched.faq.length > 0 && (
+            <section className="pb-16 pt-8">
+              <div className="mx-auto max-w-site px-[18px] md:px-8">
+                <h2 className="mb-6 font-serif text-[clamp(20px,2.4vw,26px)] font-medium tracking-[-0.015em] text-ink">
+                  <span className="mr-3 font-mono text-[14px] font-medium text-green">05</span>
+                  {isFr
+                    ? `Questions fréquentes sur les alternatives à ${op.name}`
+                    : `FAQ on ${op.name} alternatives`}
+                </h2>
+                <div className="divide-y divide-line rounded-lg border border-line bg-surface">
+                  {enriched.faq.map((item, i) => (
+                    <details key={i} className="group px-[22px] py-[18px]">
+                      <summary
+                        className="cursor-pointer list-none font-serif text-[16px] font-semibold text-ink"
+                        data-event="faq_open"
+                        data-placement={`alternatives_faq_${i}`}
+                        data-page-type="alternatives"
+                        data-locale={locale}
+                      >
+                        {isFr ? item.question.fr : item.question.en}
+                      </summary>
+                      <p className="mt-3 text-[14.5px] leading-[1.7] text-ink-2">
+                        {isFr ? item.answer.fr : item.answer.en}
+                      </p>
+                    </details>
+                  ))}
+                </div>
+              </div>
+            </section>
+          )}
+
+          {schemaFAQ && (
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaFAQ) }}
+            />
+          )}
+        </>
+      )}
     </>
   )
 }
