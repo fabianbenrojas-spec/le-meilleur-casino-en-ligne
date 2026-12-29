@@ -17,12 +17,15 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Meilleur Casino Français Légal 2026 — 5 Sites Agréés ANJ'
-      : 'Best Legal French Casino 2026 — 5 ANJ-Licensed Sites',
+      ? 'Casinos Agréés ANJ 2026 : les 5 sites légaux de jeu en ligne en France'
+      : 'ANJ-Licensed Casinos 2026: the 5 legal online gambling sites in France',
     description: isFr
-      ? "Les 5 casinos français agréés par l'Autorité Nationale des Jeux (ANJ) : Winamax, Betclic, Unibet, PMU et PokerStars. Profils et critères pour choisir selon votre style de jeu. 18+"
-      : 'The 5 French casinos licensed by the Autorité Nationale des Jeux (ANJ): Winamax, Betclic, Unibet, PMU and PokerStars. Profiles and criteria to choose by your playing style. 18+',
-    alternates: { languages: buildHreflang('/casinos/francais/') },
+      ? "Winamax, Betclic, Unibet, PMU, PokerStars : les 5 opérateurs agréés par l'Autorité Nationale des Jeux pour le marché français. Verticales autorisées (poker, sport, hippique), profils, comment choisir. 18+"
+      : 'Winamax, Betclic, Unibet, PMU, PokerStars: the 5 operators licensed by the Autorité Nationale des Jeux for the French market. Permitted verticals (poker, sports, horse racing), profiles, how to choose. 18+',
+    alternates: {
+      canonical: '/casinos/francais/',
+      languages: buildHreflang('/casinos/francais/'),
+    },
   }
 }
 
@@ -128,19 +131,19 @@ export default async function CasinosFrancaisPage({
       ]}
       eyebrow={
         isFr
-          ? 'ANJ · Licence française · Poker · Sport · Hippique · 2026'
-          : 'ANJ · French licence · Poker · Sports · Horse Racing · 2026'
+          ? 'Licence ANJ · Poker · Sport · Hippique · Guide 2026'
+          : 'ANJ licence · Poker · Sports · Horse Racing · 2026 guide'
       }
       heading={
         isFr ? (
           <>
-            Meilleur casino français 2026 —{' '}
-            <em className="not-italic text-green">les 5 sites agréés ANJ</em>
+            Casinos agréés ANJ 2026 —{' '}
+            <em className="not-italic text-green">les 5 sites légaux en France</em>
           </>
         ) : (
           <>
-            Best French casino 2026 —{' '}
-            <em className="not-italic text-green">the 5 ANJ-licensed sites</em>
+            ANJ-licensed casinos 2026 —{' '}
+            <em className="not-italic text-green">the 5 legal sites in France</em>
           </>
         )
       }
