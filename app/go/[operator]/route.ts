@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from 'next/server'
 
-import { AFFILIATE_URLS, operatorBySlug } from '@/config/operators'
+import { AFFILIATE_PROGRAMS, getAffiliateDestination, operatorBySlug } from '@/config/operators'
 
 // Affiliation interstitial — fires GA4 via dataLayer before redirecting.
 // Page is noindex, no-store, serves HTML with short JS delay then location.replace().
@@ -15,9 +15,16 @@ export async function GET(
     return new NextResponse('Casino non trouvé', { status: 404 })
   }
 
-  // Use the real registration URL from AFFILIATE_URLS map.
-  // Once affiliate programmes are approved, replace with tracking links here.
-  const dest = AFFILIATE_URLS[slug] ?? op.affiliateUrl
+  // Resolve destination through AFFILIATE_PROGRAMS: tracker URL if the deal is
+  // active, fallback registration URL otherwise (with a server-side warning log
+  // to monitor how many clicks still miss commission tracking).
+  const dest = getAffiliateDestination(slug)
+  if (!dest) {
+    return new NextResponse("Programme d'affiliation non configuré", { status: 500 })
+  }
+  const program = AFFILIATE_PROGRAMS[slug]
+  const network = program?.network ?? 'unknown'
+  const programStatus = program?.status ?? 'none'
 
   const html = `<!DOCTYPE html>
 <html lang="fr">
@@ -42,12 +49,15 @@ export async function GET(
 </div>
 <script>
 (function(){
-  // Push affiliate_click to dataLayer — GTM picks this up before redirect
+  // Push affiliate_click to dataLayer — GTM picks this up before redirect.
+  // network + program_status let GA4 segment active trackers vs fallbacks.
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({
     event: 'affiliate_click',
     operator: '${op.slug}',
     operator_name: '${op.name}',
+    network: '${network}',
+    program_status: '${programStatus}',
     placement: 'go_redirect',
     destination: '${dest}'
   });
