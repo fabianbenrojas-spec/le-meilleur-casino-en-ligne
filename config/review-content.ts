@@ -141,6 +141,22 @@ const reviews: ReviewData[] = [
         answer:
           "Pas d'application native disponible sur App Store ou Google Play. En revanche, le site mobile est une PWA bien optimisée que vous pouvez installer en raccourci sur votre écran d'accueil.",
       },
+      {
+        question: 'Quelle est la différence entre Crésus Casino et Lucky8 ?',
+        answer:
+          'Ce sont deux opérateurs offshore indépendants, tous deux sous licence Curaçao. Crésus se distingue par un bonus de bienvenue plus accessible (200 € + 100 tours à wager 35×) et des retraits testés sous 24 h. Lucky8 mise davantage sur son programme VIP Privilege Club sur invitation. Pour un premier compte, Crésus est le plus simple à activer ; pour un profil VIP structuré, Lucky8 peut mieux correspondre.',
+      },
+      {
+        question: "Crésus Casino est-il agréé par l'ANJ ?",
+        answer:
+          "Non. Crésus opère sous licence Curaçao 8048, pas sous licence ANJ (française). Seuls Winamax, Betclic, Unibet, PMU et PokerStars détiennent une licence ANJ, et aucun ne propose de jeux de casino (slots, roulette, blackjack) : l'ANJ n'autorise que le poker, les paris sportifs et les paris hippiques. Les joueurs français peuvent utiliser Crésus sans que cela constitue une infraction pour eux — c'est l'opérateur qui porte la responsabilité réglementaire de ne pas être agréé ANJ.",
+      },
+      {
+        question:
+          'Quelle alternative à Crésus Casino pour les retraits supérieurs à 5 000 € par semaine ?',
+        answer:
+          'Le plafond de retrait hebdomadaire de Crésus est fixé à 5 000 € toutes méthodes confondues. Si vous dépassez régulièrement ce montant, Wild Sultan (10 000 €/semaine) et Lucky8 (plafond levé pour les comptes VIP confirmés) sont les deux alternatives à considérer. Les deux conservent le délai de traitement rapide caractéristique du segment offshore premium.',
+      },
     ],
     pourQui: {
       idealSi: [
