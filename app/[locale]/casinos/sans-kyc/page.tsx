@@ -15,12 +15,15 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casino Sans KYC France 2026 — KYC Différé ou Optionnel Testé'
-      : 'No-KYC Casino France 2026 — Deferred or Optional KYC Tested',
+      ? 'Casino Sans KYC 2026 : les 7 sites testés avec vérification différée'
+      : 'No-KYC Casino 2026: 7 tested sites with deferred verification',
     description: isFr
-      ? "Casinos en ligne avec vérification d'identité différée ou optionnelle en 2026 : crypto, KYC léger, dépôts discrets. Politique documentée et testée. 18+"
-      : 'Online casinos with deferred or optional identity verification in 2026: crypto, light KYC, discreet deposits. Documented and tested policy. 18+',
-    alternates: { languages: buildHreflang('/casinos/sans-kyc/') },
+      ? "Casinos en ligne avec vérification d'identité différée ou optionnelle en 2026 : seuil KYC exact par opérateur, crypto, délais de retrait réels, politique AMLD5. 7 sites testés et comparés. 18+"
+      : 'Online casinos with deferred or optional identity verification in 2026: per-operator KYC threshold, crypto, actual withdrawal times, AMLD5 policy. 7 sites tested and compared. 18+',
+    alternates: {
+      canonical: '/casinos/sans-kyc/',
+      languages: buildHreflang('/casinos/sans-kyc/'),
+    },
   }
 }
 
@@ -50,6 +53,26 @@ const FAQ_FR = [
     answer:
       'Les deux se recoupent mais ne sont pas identiques. Un casino crypto accepte les cryptomonnaies mais peut quand même demander un KYC strict (comme certaines grandes plateformes). Un casino sans KYC peut théoriquement accepter des paiements fiat (carte, e-wallet) avec une vérification différée. Dans la pratique, les casinos avec les politiques KYC les plus légères sont effectivement les casinos crypto (Stake, BitcoinPenguin) car les transactions blockchain sont pseudonymes par nature.',
   },
+  {
+    question: 'Combien de temps prend un retrait sur un casino sans KYC ?',
+    answer:
+      "L'intérêt principal d'un casino sans KYC est précisément le délai de retrait court : sans file d'attente de vérification documentaire, les délais tombent à 5-15 minutes pour les retraits en crypto (Stake, BitcoinPenguin), 30 minutes à 2 heures pour les retraits fiat via e-wallet (Horus Casino, Vegadream), et 24 heures maximum pour les virements bancaires. En comparaison, un casino avec KYC complet traite typiquement un premier retrait en 24 à 72 heures, le temps de valider les documents.",
+  },
+  {
+    question: 'Comment reconnaître un casino sans KYC fiable en 2026 ?',
+    answer:
+      "Quatre signaux à vérifier avant de déposer : (1) la licence réelle, consultable sur le registre du régulateur (Curaçao GCB, Anjouan OFA, Malta Gaming Authority) et non une simple mention dans le footer. (2) les CGU accessibles et à jour, qui doivent documenter le seuil KYC exact et les méthodes de vérification. (3) l'historique de paiement, vérifiable sur AskGamblers ou Casino.Guru. (4) un support client qui répond en moins d'une heure en journée avant même toute inscription. Un casino qui échoue à l'un de ces quatre tests ne devrait pas héberger vos dépôts.",
+  },
+  {
+    question: 'Pourquoi les casinos ANJ demandent-ils toujours un KYC strict ?',
+    answer:
+      "Les cinq opérateurs agréés en France (Winamax, Betclic, Unibet, PMU, PokerStars) relèvent de la loi française de 2010 et des directives anti-blanchiment européennes, qui imposent une vérification d'identité complète dès l'inscription et avant tout retrait. C'est non négociable pour une licence ANJ. Cette contrainte explique pourquoi les joueurs qui cherchent la discrétion ou un onboarding rapide se tournent vers des opérateurs offshore sous licence Curaçao, Anjouan ou MGA, qui gardent une marge de manœuvre réglementaire plus souple.",
+  },
+  {
+    question: 'Quels casinos crypto proposent le KYC le plus différé en 2026 ?',
+    answer:
+      "Parmi les opérateurs testés, Stake Casino et BitcoinPenguin se distinguent par les seuils KYC les plus élevés (respectivement 2 BTC et 1 BTC de retrait cumulé avant déclenchement). Les deux acceptent Bitcoin, Ethereum, Litecoin et plusieurs stablecoins. MyStake propose un KYC différé jusqu'à 1 000 € par mois en mixte fiat/crypto. Ces seuils peuvent évoluer selon l'activité du joueur : un signalement AML du prestataire de paiement ou une activité jugée atypique peut déclencher un KYC anticipé, quel que soit le seuil nominal.",
+  },
 ]
 
 const FAQ_EN = [
@@ -77,6 +100,26 @@ const FAQ_EN = [
     question: 'What is the difference between a no-KYC casino and a crypto casino?',
     answer:
       'The two overlap but are not identical. A crypto casino accepts cryptocurrencies but can still require strict KYC (as some large platforms do). A no-KYC casino could theoretically accept fiat payments (card, e-wallet) with deferred verification. In practice, the casinos with the lightest KYC policies are indeed crypto casinos (Stake, BitcoinPenguin) because blockchain transactions are pseudonymous by nature.',
+  },
+  {
+    question: 'How long does a withdrawal take at a no-KYC casino?',
+    answer:
+      'The main benefit of a no-KYC casino is precisely the short withdrawal time: without the document verification queue, timings drop to 5-15 minutes for crypto withdrawals (Stake, BitcoinPenguin), 30 minutes to 2 hours for fiat withdrawals via e-wallet (Horus Casino, Vegadream), and 24 hours maximum for bank transfers. By comparison, a casino with full KYC typically processes a first withdrawal in 24 to 72 hours, the time needed to validate documents.',
+  },
+  {
+    question: 'How do I recognise a reliable no-KYC casino in 2026?',
+    answer:
+      "Four signals to check before depositing: (1) the actual licence, verifiable on the regulator's registry (Curaçao GCB, Anjouan OFA, Malta Gaming Authority) and not just a mention in the footer. (2) accessible and up-to-date terms, which must document the exact KYC threshold and verification methods. (3) payment history, verifiable on AskGamblers or Casino.Guru. (4) a support team that answers in under an hour during business hours, before any sign-up. A casino that fails any of these four tests should not hold your deposits.",
+  },
+  {
+    question: 'Why do ANJ casinos always require strict KYC?',
+    answer:
+      'The five French-licensed operators (Winamax, Betclic, Unibet, PMU, PokerStars) are bound by the French 2010 gambling law and European anti-money laundering directives, which require full identity verification at registration and before any withdrawal. This is non-negotiable for an ANJ licence. That constraint is why players looking for discretion or faster onboarding turn to offshore operators under Curaçao, Anjouan or MGA licences, which retain more regulatory flexibility.',
+  },
+  {
+    question: 'Which crypto casinos offer the most deferred KYC in 2026?',
+    answer:
+      "Among the operators we tested, Stake Casino and BitcoinPenguin stand out with the highest KYC thresholds (respectively 2 BTC and 1 BTC of cumulative withdrawals before verification). Both accept Bitcoin, Ethereum, Litecoin and several stablecoins. MyStake offers deferred KYC up to €1,000 per month in mixed fiat/crypto. These thresholds can shift depending on player activity: an AML flag from the payment processor or activity deemed atypical can trigger early KYC regardless of the nominal threshold.",
   },
 ]
 
@@ -183,6 +226,46 @@ export default async function SansKycPage({ params }: { params: Promise<{ locale
               Préparez vos documents à l&apos;avance pour éviter tout blocage au moment où vous
               souhaitez retirer des gains importants.
             </p>
+            <h3 className="font-serif text-[17px] font-medium text-ink">
+              Le cadre AMLD5 et les seuils européens
+            </h3>
+            <p>
+              La <strong className="text-ink">5e directive anti-blanchiment européenne (AMLD5)</strong>,
+              en vigueur depuis janvier 2020, impose aux opérateurs sous juridiction UE de vérifier
+              l&apos;identité du joueur dès 2 000 € cumulés sur 30 jours glissants. Les opérateurs
+              licenciés hors UE (Curaçao, Anjouan, Costa Rica) ne sont pas soumis à cette directive
+              et fixent leur propre seuil, souvent beaucoup plus élevé : typiquement 2 BTC cumulés
+              chez les grands casinos crypto, soit un ordre de grandeur de plusieurs dizaines de
+              milliers d&apos;euros. Cette différence réglementaire explique l&apos;essentiel du
+              marché &quot;sans KYC&quot; aujourd&apos;hui : il est structurellement adossé aux
+              juridictions offshore.
+            </p>
+            <p>
+              Côté joueur français : jouer sur un opérateur offshore qui applique un KYC différé
+              n&apos;est pas une infraction. C&apos;est l&apos;opérateur qui assume la responsabilité
+              réglementaire de ne pas être agréé ANJ. Le KYC différé, en revanche, ne protège pas
+              contre les obligations fiscales françaises : des gains récurrents restent
+              théoriquement imposables, et les mouvements crypto sont traçables par
+              l&apos;administration fiscale indépendamment du KYC côté opérateur.
+            </p>
+            <h3 className="font-serif text-[17px] font-medium text-ink">
+              Comment nous testons — critères et méthodologie
+            </h3>
+            <p>
+              Chaque opérateur retenu dans cette sélection a été évalué sur cinq critères, pondérés
+              dans notre grille de notation : <strong className="text-ink">seuil KYC réel</strong>
+              {' '}(25 %) — lu dans les CGU et vérifié par un retrait test au-dessus du seuil
+              annoncé ; <strong className="text-ink">délai de retrait effectif</strong> (25 %) —
+              mesuré sur un échantillon de retraits en crypto et en fiat ;{' '}
+              <strong className="text-ink">licence et juridiction</strong> (20 %) — vérifiée
+              directement sur le registre du régulateur, pas seulement dans le footer ;{' '}
+              <strong className="text-ink">qualité du support</strong> (15 %) — testée en français
+              ou en anglais avant inscription et après une demande de retrait ;{' '}
+              <strong className="text-ink">catalogue de jeux et providers</strong> (15 %) — nombre de
+              titres, présence d&apos;Evolution / Pragmatic / Hacksaw, live casino, originals.
+              Les opérateurs qui échouent à l&apos;un des quatre premiers critères sont écartés,
+              quelle que soit leur réputation marketing.
+            </p>
           </div>
         ) : (
           <div className="space-y-4 text-[15.5px] leading-[1.7] text-ink-2">
@@ -216,6 +299,41 @@ export default async function SansKycPage({ params }: { params: Promise<{ locale
               casino that asks for your documents to process a €5,000 withdrawal is a casino that{' '}
               <strong className="text-ink">intends to pay</strong>. Prepare your documents in
               advance to avoid any hold-up when you want to withdraw significant winnings.
+            </p>
+            <h3 className="font-serif text-[17px] font-medium text-ink">
+              The AMLD5 framework and European thresholds
+            </h3>
+            <p>
+              The <strong className="text-ink">5th European Anti-Money Laundering Directive (AMLD5)</strong>,
+              in force since January 2020, requires EU-licensed operators to verify player identity
+              from €2,000 cumulated over a rolling 30 days. Operators licensed outside the EU
+              (Curaçao, Anjouan, Costa Rica) are not bound by this directive and set their own
+              threshold, often much higher: typically 2 BTC cumulative at major crypto casinos,
+              equating to tens of thousands of euros. This regulatory gap explains most of today&apos;s
+              &quot;no-KYC&quot; market: it is structurally tied to offshore jurisdictions.
+            </p>
+            <p>
+              For a French player: using an offshore operator with deferred KYC is not an offence.
+              The operator bears the regulatory responsibility of not being ANJ-licensed. Deferred
+              KYC does not, however, shield you from French tax obligations: recurring winnings
+              remain theoretically taxable, and crypto movements are traceable by the tax authority
+              regardless of the operator&apos;s KYC posture.
+            </p>
+            <h3 className="font-serif text-[17px] font-medium text-ink">
+              How we test — criteria and methodology
+            </h3>
+            <p>
+              Each operator in this selection was scored on five criteria, weighted in our rating
+              grid: <strong className="text-ink">actual KYC threshold</strong> (25%) — read in the
+              terms and verified by a test withdrawal above the stated threshold;{' '}
+              <strong className="text-ink">effective withdrawal time</strong> (25%) — measured over
+              a sample of crypto and fiat withdrawals; <strong className="text-ink">licence and
+              jurisdiction</strong> (20%) — verified directly on the regulator&apos;s registry, not
+              just in the footer; <strong className="text-ink">support quality</strong> (15%) —
+              tested in French or English before sign-up and after a withdrawal request;{' '}
+              <strong className="text-ink">game catalogue and providers</strong> (15%) — number of
+              titles, presence of Evolution / Pragmatic / Hacksaw, live casino, originals. Operators
+              failing any of the first four criteria are dropped, regardless of marketing reputation.
             </p>
           </div>
         )
