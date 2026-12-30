@@ -571,6 +571,314 @@ export const versusMatchups: VersusMatchup[] = [
       },
     ],
   },
+
+  // ── 5. Stake vs BC.Game (deux leaders crypto sans-KYC) ────────────────────
+  {
+    slug: 'stake-vs-bc-game',
+    slugA: 'stake',
+    slugB: 'bc-game',
+    winner: 'b',
+    intro:
+      'Les deux plus gros casinos crypto accessibles aux joueurs français, tous deux sous licence Curaçao, tous deux avec KYC différé. Face-à-face sur ce qui compte vraiment pour un joueur crypto en 2026 : catalogue, seuil KYC, support français et conditions de bonus.',
+    criteria: [
+      { label: 'Note globale', a: '7,5 / 10', b: '8,1 / 10', winner: 'b' },
+      { label: 'Taille du catalogue', a: '3 500+ jeux', b: '8 000+ jeux', winner: 'b' },
+      {
+        label: 'Bonus de bienvenue',
+        a: 'Aucun (Daily Races)',
+        b: '20 000 $ sur 4 dépôts',
+        winner: 'b',
+      },
+      { label: 'Seuil KYC différé', a: '2 BTC cumulés', b: '3 BTC cumulés', winner: 'b' },
+      {
+        label: 'Cryptomonnaies acceptées',
+        a: '7 (BTC, ETH, LTC, DOGE, XRP, SOL, USDT)',
+        b: '150+',
+        winner: 'b',
+      },
+      { label: 'Support francophone', a: 'Chat 24/7 FR', b: 'Chat FR volume limité', winner: 'a' },
+      {
+        label: 'Originals Provably Fair',
+        a: 'Stake Originals de référence',
+        b: 'BC Originals équivalents',
+        winner: 'a',
+      },
+      { label: 'Délai retrait moyen', a: '< 2 h (crypto)', b: '5-10 min (crypto)', winner: 'b' },
+      { label: 'Accès France (sans VPN)', a: '⚠️ VPN souvent requis', b: '✅ Direct', winner: 'b' },
+    ],
+    sections: [
+      {
+        criterion: 'Catalogue de jeux',
+        winner: 'b',
+        winnerLabel: 'Avantage BC.Game',
+        aText:
+          "Stake tourne autour de 3 500 jeux dont les Stake Originals (Plinko, Mines, Crash, Dice, Limbo, Drill, Moles) — c'est historiquement la référence Provably Fair. Catalogue centré qualité plus que volume, avec un live Evolution complet.",
+        bText:
+          "BC.Game affiche 8 000+ jeux via 60+ providers — l'un des catalogues les plus larges du marché crypto. Les BC Originals existent aussi (Crash, Plinko, Dice) mais sans l'aura historique des Stake Originals. Live casino et game shows plus fournis en volume.",
+      },
+      {
+        criterion: 'Conditions de bonus',
+        winner: 'b',
+        winnerLabel: 'Avantage BC.Game',
+        aText:
+          'Stake refuse le format bonus de bienvenue classique. Les récompenses passent par les Daily Races (100 000 $/jour distribués au ranking) et la Tombola hebdomadaire (75 000 $/semaine). Ce choix favorise les gros volumes — pas les nouveaux inscrits à petit budget.',
+        bText:
+          "BC.Game propose un bonus de bienvenue cumulé jusqu'à 20 000 $ étalé sur les 4 premiers dépôts, avec wager 40× sur chaque tranche. Le format est complexe mais accessible dès les premiers euros déposés, et complété par un rakeback continu.",
+      },
+      {
+        criterion: 'Seuil KYC et confidentialité',
+        winner: 'b',
+        winnerLabel: 'Avantage BC.Game',
+        aText:
+          "Stake applique un KYC différé jusqu'à 2 BTC de retrait cumulé (environ 130 000 € fin 2026). Au-delà, vérification d'identité complète. Le seuil est l'un des plus élevés du marché.",
+        bText:
+          "BC.Game monte la barre à 3 BTC cumulés — seuil parmi les plus souples actuellement observés sur un opérateur de cette taille. Pour un joueur crypto qui privilégie la discrétion jusqu'à un niveau de jeu élevé, l'écart est tangible.",
+      },
+      {
+        criterion: 'Support francophone',
+        winner: 'a',
+        winnerLabel: 'Avantage Stake',
+        aText:
+          "Stake offre un chat 24/7 en français, avec un temps de réponse testé sous 2 minutes. Interface entièrement traduite. C'est le seul critère où Stake garde clairement l'avantage.",
+        bText:
+          "BC.Game dispose d'une interface française mais le volume du support francophone est plus limité — les réponses sont plus rapides et plus précises en anglais. Un joueur à l'aise en anglais ne sera pas gêné, les autres peuvent être frustrés.",
+      },
+      {
+        criterion: 'Accès depuis la France',
+        winner: 'b',
+        winnerLabel: 'Avantage BC.Game',
+        aText:
+          "Stake restreint certaines juridictions dont la France sur certaines périodes. L'accès peut nécessiter un VPN, ce qui expose à un blocage KYC lors d'un retrait. La situation évolue — à vérifier au moment de l'inscription.",
+        bText:
+          "BC.Game accepte les joueurs français directement sans restriction géographique visible. L'inscription et le dépôt se font sans VPN. Pour un résident français en 2026, c'est un critère pratique important.",
+      },
+    ],
+    verdictIntro:
+      "Deux leaders crypto mais deux philosophies. Stake garde la couronne du Provably Fair historique et du support francophone impeccable. BC.Game surclasse sur le volume (catalogue, cryptos acceptées), le seuil KYC et surtout l'accès France sans VPN.",
+    verdictA: [
+      'Vous valorisez le support francophone 24/7 et une interface mature',
+      'Les Stake Originals (Plinko, Crash, Dice) sont un critère important',
+      "Vous acceptez d'utiliser un VPN et de rester vigilant au KYC",
+    ],
+    verdictB: [
+      'Vous résidez en France et voulez jouer sans VPN',
+      'Vous cherchez le catalogue le plus large (8 000+ jeux, 150+ cryptos)',
+      'Le seuil KYC le plus élevé (3 BTC) est prioritaire dans votre choix',
+    ],
+    faq: [
+      {
+        question: 'BC.Game accepte-t-il vraiment les joueurs français sans VPN ?',
+        answer:
+          "Oui, BC.Game est actuellement accessible directement depuis la France sans restriction géographique visible. L'inscription, le dépôt et le retrait fonctionnent sans VPN pour un visiteur depuis une IP française. La situation réglementaire des opérateurs offshore peut évoluer — à revérifier avant toute inscription.",
+      },
+      {
+        question: 'Lequel a les meilleurs retraits crypto ?',
+        answer:
+          'BC.Game traite les retraits en 5-10 minutes en moyenne sur les cryptos principales (BTC, ETH, USDT). Stake annonce moins de 2 heures mais mesurés souvent sous 30 minutes en pratique. Les deux opérateurs sont dans le haut du panier du segment crypto, bien au-dessus des casinos fiat traditionnels.',
+      },
+      {
+        question: 'Le bonus 20 000 $ de BC.Game est-il vraiment accessible ?',
+        answer:
+          'Le bonus est étalé sur les 4 premiers dépôts avec un wager 40× par tranche. Pour atteindre les 20 000 $ cumulés, vous devez déposer et wager des montants significatifs à chaque palier. Ce format convient aux joueurs réguliers avec un budget conséquent ; pour un budget sous 500 €, seul le bonus du premier dépôt sera réellement exploitable.',
+      },
+    ],
+  },
+
+  // ── 6. Madnix vs Casinozer (deux offshore FR grand public) ────────────────
+  {
+    slug: 'madnix-vs-casinozer',
+    slugA: 'madnix',
+    slugB: 'casinozer',
+    winner: 'a',
+    intro:
+      'Deux opérateurs offshore qui ciblent le même profil : joueur FR grand public, bonus structuré, support francophone. Un argument clair départage les deux — le bonus sans conditions de mise de Madnix. Face-à-face sur 5 critères.',
+    criteria: [
+      {
+        label: 'Bonus de bienvenue',
+        a: 'Bonus sans wager',
+        b: '1 000 € + 100 FS wager 35×',
+        winner: 'a',
+      },
+      { label: 'Catalogue', a: '1 500+ jeux', b: '5 000+ jeux', winner: 'b' },
+      {
+        label: 'Programme VIP',
+        a: 'VIP révisé accessible',
+        b: 'Cyber-City 6 niveaux, 15 % cashback',
+        winner: 'b',
+      },
+      { label: 'Application mobile', a: 'App native disponible', b: 'PWA', winner: 'a' },
+      { label: 'Délai retrait', a: '< 24 h', b: '< 24 h', winner: 'tie' },
+      { label: 'Support français', a: 'Chat FR 7j/7', b: 'Chat FR 7j/7', winner: 'tie' },
+    ],
+    sections: [
+      {
+        criterion: 'Conditions de bonus',
+        winner: 'a',
+        winnerLabel: 'Avantage Madnix',
+        aText:
+          "Madnix propose un bonus de bienvenue structurellement sans conditions de mise : les gains issus du bonus sont directement retirables, sans wager à remplir. Seules restrictions : mise maximale 5 €/tour pendant la période du bonus, et délai d'utilisation de 7-14 jours. Format rare sur le marché.",
+        bText:
+          "Casinozer offre un bonus de bienvenue plus élevé en nominal (jusqu'à 1 000 € + 100 Free Spins), mais avec un wager classique de 35× — soit 35 000 € à miser pour un bonus de 1 000 € entièrement débloqué. Le FS d'inscription (100 FS) est en revanche sans wager, plafonné à 250 € de gains.",
+      },
+      {
+        criterion: 'Catalogue de jeux',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
+        aText:
+          'Madnix propose environ 1 500 jeux via les grands studios (Pragmatic Play, NetEnt, Hacksaw Gaming). Sélection resserrée et bien curée, mais moins fournie que les concurrents sur les nouveautés.',
+        bText:
+          'Casinozer dépasse les 5 000 jeux via 66+ providers, dont une large sélection live (340 tables) et de jeux récents des studios Hacksaw, Nolimit City, Push Gaming. Un joueur qui aime explorer trouvera plus de nouveautés chez Casinozer.',
+      },
+      {
+        criterion: 'Programme VIP',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
+        aText:
+          "Madnix a révisé récemment son programme VIP pour le rendre plus accessible — paliers transparents, avantages dès les premiers dépôts significatifs. L'offre reste moins structurée que les concurrents offshore historiques.",
+        bText:
+          "Casinozer propose VIP Cyber-City, 6 niveaux progressifs (Microchip → Titan) avec cashback jusqu'à 15 % en argent réel, gestionnaire dédié et plafond de retrait élargi à 250 000 €/mois. Programme complet et accessible dès les premiers paliers.",
+      },
+      {
+        criterion: 'Expérience mobile',
+        winner: 'a',
+        winnerLabel: 'Avantage Madnix',
+        aText:
+          "Madnix dispose d'une application native (iOS et Android), avec notifications push et expérience optimisée pour le mobile. Un atout pour les joueurs qui privilégient le jeu depuis leur téléphone.",
+        bText:
+          "Casinozer propose une PWA installable mais pas d'app native sur les stores. Qualité d'expérience correcte, mais ne match pas la fluidité d'une app dédiée.",
+      },
+    ],
+    verdictIntro:
+      'Pour un joueur qui déteste le wager et qui veut un onboarding sans friction, Madnix reste le choix le plus franc du marché. Pour un joueur régulier qui vise un catalogue large et un VIP structuré avec cashback, Casinozer prend les avantages de volume.',
+    verdictA: [
+      'Vous détestez calculer un wager — le bonus Madnix est retirable directement',
+      "Vous jouez principalement depuis votre mobile — l'app native fait la différence",
+      'Vous préférez un catalogue resserré et bien curé à un catalogue tentaculaire',
+    ],
+    verdictB: [
+      'Vous cherchez un catalogue de 5 000+ jeux avec beaucoup de nouveautés',
+      "Le cashback jusqu'à 15 % en argent réel vous intéresse",
+      'Vous visez un programme VIP structuré avec paliers progressifs',
+    ],
+    faq: [
+      {
+        question: 'Lequel convient mieux à un débutant casino en ligne ?',
+        answer:
+          "Madnix. Son bonus sans wager retire la mécanique la plus complexe à comprendre pour un nouveau joueur, l'interface est plus simple, et l'app native facilite l'usage mobile. Casinozer convient mieux à un joueur qui a déjà l'expérience du wager et qui veut explorer un catalogue plus large.",
+      },
+      {
+        question: 'Puis-je utiliser les deux en parallèle ?',
+        answer:
+          'Oui, aucune restriction CGU côté Madnix ou Casinozer sur la détention de comptes multiples chez différents opérateurs. Stratégie courante : Madnix pour les sessions courtes avec bonus sans wager, Casinozer pour les sessions longues sur catalogue large.',
+      },
+    ],
+  },
+
+  // ── 7. Wild Sultan vs Lucky8 (deux VIP-first offshore FR) ─────────────────
+  {
+    slug: 'wild-sultan-vs-lucky8',
+    slugA: 'wild-sultan',
+    slugB: 'lucky8',
+    winner: 'a',
+    intro:
+      "Les deux programmes VIP les plus structurés du segment offshore FR. Face-à-face sur ce que valorise vraiment un joueur VIP : cashback réel, plafond retrait, qualité du support dédié et bonus d'inscription qui mène vers le palier.",
+    criteria: [
+      {
+        label: 'Bonus de bienvenue',
+        a: "150 % jusqu'à 750 € + 140 FS",
+        b: "150 % jusqu'à 450 € + 100 FS",
+        winner: 'a',
+      },
+      {
+        label: 'Cashback instantané',
+        a: '10 % sur chaque dépôt',
+        b: 'Cashback hebdomadaire variable',
+        winner: 'a',
+      },
+      {
+        label: 'Accès VIP',
+        a: 'Sur invitation',
+        b: 'Privilege Club sur invitation',
+        winner: 'tie',
+      },
+      { label: 'Plafond retrait hebdo', a: '10 000 €', b: 'Levé pour VIP confirmés', winner: 'b' },
+      { label: 'Délai retrait VIP', a: '12 h prioritaires', b: '12-24 h', winner: 'a' },
+      { label: 'Catalogue', a: '2 000+ jeux', b: '1 500+ jeux', winner: 'a' },
+      {
+        label: 'Support francophone',
+        a: 'Chat FR + gestionnaire dédié VIP',
+        b: 'Chat FR 7j/7',
+        winner: 'a',
+      },
+    ],
+    sections: [
+      {
+        criterion: 'Bonus de bienvenue et accès VIP',
+        winner: 'a',
+        winnerLabel: 'Avantage Wild Sultan',
+        aText:
+          "Wild Sultan accueille avec 150 % jusqu'à 750 € + 140 tours gratuits, le plus gros bonus structuré du segment offshore FR grand public. Le volume de mise généré par ce bonus accélère l'entrée dans le périmètre d'invitation VIP (programme sur cooptation).",
+        bText:
+          "Lucky8 propose 150 % jusqu'à 450 € + 100 tours — correct mais la moitié du plafond Wild Sultan. Le Privilege Club est également sur invitation, mais le volume d'activité requis pour entrer dans le radar de l'opérateur est atteint plus lentement.",
+      },
+      {
+        criterion: 'Cashback et rétention VIP',
+        winner: 'a',
+        winnerLabel: 'Avantage Wild Sultan',
+        aText:
+          "Wild Sultan applique un cashback instantané de 10 % sur chaque dépôt — sans attendre la fin de semaine, sans condition de perte. C'est le seul opérateur FR offshore à proposer ce format en continu. Combiné au VIP sur invitation, l'avantage financier cumulé est significatif.",
+        bText:
+          'Lucky8 propose un cashback hebdomadaire variable selon le palier VIP. Le format est moins avantageux pour un joueur qui alimente son compte régulièrement — le délai hebdo retarde la disponibilité des fonds, et le taux varie.',
+      },
+      {
+        criterion: 'Retraits VIP et plafonds',
+        winner: 'b',
+        winnerLabel: 'Avantage Lucky8 (pour les très gros volumes)',
+        aText:
+          'Wild Sultan traite les retraits en 12 h pour les comptes VIP (prioritaires) et plafonne à 10 000 € par semaine. Le plafond couvre la grande majorité des joueurs VIP, mais reste limitant pour un très gros gagnant ponctuel.',
+        bText:
+          'Lucky8 lève le plafond hebdomadaire pour les comptes VIP confirmés — avantage structurel pour un joueur qui retire ponctuellement des sommes supérieures à 10 000 €. Les délais de traitement restent comparables (12-24 h VIP).',
+      },
+      {
+        criterion: 'Qualité du support VIP',
+        winner: 'a',
+        winnerLabel: 'Avantage Wild Sultan',
+        aText:
+          "Wild Sultan propose un gestionnaire VIP dédié dès l'entrée dans le programme — contact direct par chat privé et e-mail prioritaire. L'investissement sur la rétention VIP est visible.",
+        bText:
+          "Lucky8 maintient un chat FR 7j/7 de qualité (temps moyen 2 min) mais sans gestionnaire personnel systématique dès le premier palier VIP. L'accès à un contact dédié arrive plus tard dans le programme.",
+      },
+    ],
+    verdictIntro:
+      "Wild Sultan gagne le face-à-face VIP-first sur tous les critères sauf le plafond de retrait — un bonus d'entrée presque deux fois plus élevé, un cashback instantané 10 % continu, un gestionnaire dédié d'entrée. Lucky8 reste défendable uniquement pour les joueurs qui visent des retraits ponctuels supérieurs à 10 000 €.",
+    verdictA: [
+      'Vous visez le statut VIP et voulez un onboarding puissant (750 € + 140 FS)',
+      'Le cashback instantané 10 % à chaque dépôt est un critère déterminant',
+      'Vous voulez un gestionnaire VIP dédié dès les premiers paliers',
+    ],
+    verdictB: [
+      'Vous retirez ponctuellement plus de 10 000 € par semaine',
+      'Vous êtes déjà VIP confirmé chez Lucky8 avec plafond levé',
+      'Le Privilege Club et ses tournois exclusifs vous intéressent',
+    ],
+    faq: [
+      {
+        question: 'Comment entrer dans le VIP Wild Sultan ou Lucky8 ?',
+        answer:
+          "Les deux programmes fonctionnent sur invitation — l'opérateur identifie les comptes éligibles selon un critère propre de volume d'activité (mises cumulées, fréquence, fidélité). Il n'y a pas de seuil chiffré publié publiquement. Dans la pratique, un volume mensuel de mises supérieur à 2 000-3 000 € active généralement le radar après 2-3 mois d'activité régulière.",
+      },
+      {
+        question: 'Puis-je conserver un compte sur les deux opérateurs en parallèle ?',
+        answer:
+          "Oui, Wild Sultan et Lucky8 sont deux opérateurs indépendants (groupes distincts). Vous pouvez détenir un compte chez chacun, et même viser deux statuts VIP si votre volume le permet. Attention aux restrictions bonus de bienvenue qui s'appliquent par compte, pas par opérateur.",
+      },
+      {
+        question: 'Le cashback 10 % de Wild Sultan est-il vraiment sans condition ?',
+        answer:
+          "Le cashback est appliqué instantanément sur chaque dépôt, crédité sur le solde réel (pas sur un solde bonus séparé). Aucun wager à remplir pour l'utiliser. Seule limite résiduelle : un plafond mensuel qui dépend du palier VIP du compte. Format parmi les plus avantageux actuellement observés sur le segment offshore FR.",
+      },
+    ],
+  },
 ]
 
 export const versusMatchupBySlug = new Map(versusMatchups.map((m) => [m.slug, m]))
