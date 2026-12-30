@@ -678,6 +678,137 @@ const guides: GuideData[] = [
     updatedAt: '2026-12-30',
     nextRetest: '2027-03-30',
   },
+  {
+    slug: 'fiscalite-crypto',
+    title: "Fiscalité des gains crypto issus d'un casino en ligne : règles 2026",
+    titleEn: 'Crypto gambling winnings tax in France: 2026 rules',
+    description:
+      "Comment déclarer les gains d'un casino crypto (Stake, BC.Game, Rollbit, Shuffle, BitcoinPenguin) en France : traitement spécifique des cryptomonnaies, obligation de déclaration des comptes étrangers, plus-values de cession, pièges à éviter.",
+    eyebrow: 'Guide fiscalité',
+    tldr: [
+      "Les gains d'un casino crypto ne sont pas imposables en tant que gains de jeu (comme pour les casinos fiat), MAIS la conversion crypto → fiat ou crypto → crypto déclenche le régime fiscal des plus-values de cession d'actifs numériques (30 % flat tax, article 150 VH bis du CGI).",
+      "La détention d'un compte sur un casino crypto étranger doit être déclarée sur le formulaire 3916 chaque année, sous peine d'amende de 1 500 € par compte non déclaré (10 000 € si pays non-coopératif).",
+      'Trois pièges fréquents : confondre fiscalité du jeu (non imposable en France) et fiscalité crypto (imposable dès la conversion), oublier la déclaration 3916 du compte étranger, et ne pas tracer les cessions de cryptomonnaies pour le calcul des plus-values.',
+    ],
+    readTime: 10,
+    difficulty: 'Avancé',
+    topic: 'legal',
+    iconPath: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z',
+    sections: [
+      {
+        id: 'principe',
+        title: 'Le principe : gains de jeu non imposables, mais conversion crypto imposable',
+        prose: [
+          "La doctrine française est claire sur deux points qu'il ne faut pas confondre. D'une part, les **gains issus des jeux de hasard** (casino, poker, loteries) ne sont pas imposables en France au titre de l'impôt sur le revenu, tant qu'ils ne constituent pas une activité professionnelle (article BOI-RSA-CHAMP-10-10-20 du Bulletin officiel des Finances publiques). Cela vaut pour les gains fiat **comme pour les gains crypto**.",
+          "D'autre part, les **cryptomonnaies sont considérées comme des actifs numériques** par le droit fiscal français (article 150 VH bis du Code général des impôts). Dès que vous **cédez** une cryptomonnaie — que ce soit pour la convertir en euro, la convertir en une autre cryptomonnaie, ou l'utiliser pour acheter un bien ou un service — vous déclenchez le régime des plus-values de cession d'actifs numériques : **30 % flat tax (PFU)** sur la plus-value réalisée.",
+          "Le point critique : jouer avec de la crypto sur un casino crypto implique mécaniquement des cessions successives. Chaque mise, chaque gain reconverti, chaque retrait vers votre wallet ou vers un échange est **potentiellement une cession imposable**. La doctrine n'est pas totalement stabilisée sur le traitement exact des mises en jeu, mais la conversion finale crypto → fiat est sans ambiguïté imposable.",
+        ],
+      },
+      {
+        id: 'declaration-compte-etranger',
+        title: "L'obligation de déclaration du compte étranger (formulaire 3916)",
+        prose: [
+          "C'est **l'obligation la plus souvent oubliée** par les joueurs crypto français. Dès que vous détenez un compte sur un opérateur crypto étranger (Stake, BC.Game, Rollbit, Shuffle, BitcoinPenguin, Casinozer, MyStake…), vous devez le déclarer chaque année au service des impôts, sur le **formulaire 3916**, en même temps que votre déclaration de revenus (printemps).",
+          "La loi considère qu'un compte joueur chez un opérateur étranger — même sans retrait, même avec un solde nul — est un compte à déclarer au même titre qu'un compte bancaire étranger (article 1649 A du Code général des impôts). Cette obligation s'applique indépendamment du montant déposé ou retiré.",
+          "**Sanctions en cas d'oubli** : amende de 1 500 € par compte non déclaré, portée à **10 000 € par compte** si l'opérateur est situé dans un État non-coopératif fiscalement (certains paradis fiscaux). L'administration française effectue régulièrement des rapprochements entre les flux crypto sur les blockchains publiques et les déclarations des contribuables français.",
+        ],
+        highlights: [
+          'Formulaire 3916 (ou 3916-bis selon les années) joint à la déclaration de revenus annuelle',
+          'Un formulaire 3916 par compte étranger détenu (un pour Stake, un pour BC.Game, etc.)',
+          "Informations à renseigner : nom de l'opérateur, pays, adresse, numéro de compte joueur, date d'ouverture",
+          "Obligation applicable même si vous n'avez fait aucun dépôt ni retrait dans l'année",
+          'Prescription : 10 ans pour les comptes non déclarés (vs 3 ans pour les revenus ordinaires)',
+        ],
+      },
+      {
+        id: 'calcul-plus-values',
+        title: 'Le calcul des plus-values sur cessions de cryptomonnaies',
+        prose: [
+          "Lorsque vous convertissez vos cryptomonnaies (crédit d'un compte casino, retrait en euro, swap entre cryptos), vous devez calculer la plus-value réalisée selon la formule officielle de l'article 150 VH bis du CGI.",
+          "**Formule simplifiée** : Plus-value = Prix de cession - (Prix total d'acquisition × Prix de cession / Valeur globale du portefeuille). Pour chaque cession, vous devez connaître le prix d'acquisition moyen pondéré de l'ensemble de votre portefeuille crypto à la date de la cession.",
+          "**Imposition** : 30 % (12,8 % impôt sur le revenu + 17,2 % prélèvements sociaux) sur la plus-value nette annuelle, dès que le total des cessions dépasse 305 € dans l'année (seuil d'exonération). En dessous, les cessions sont exonérées. Chaque année, vous déclarez le total via le formulaire **2086**.",
+          '**Cas pratique** : Vous avez acheté 1 BTC à 30 000 €. Vous déposez 0,5 BTC chez Stake quand le BTC vaut 40 000 € (= 20 000 €). Vous gagnez, vous retirez 0,6 BTC alors que le BTC vaut 42 000 € (= 25 200 €). Les deux opérations (dépôt casino + retrait) sont potentiellement des cessions, à calculer selon la formule pondérée. En pratique, les joueurs qui tradent/jouent régulièrement en crypto doivent tenir un **registre détaillé** de toutes leurs opérations pour justifier leurs calculs.',
+        ],
+      },
+      {
+        id: 'cas-pratiques',
+        title: 'Cas pratiques : 4 scénarios typiques et leur traitement fiscal',
+        prose: [
+          'Voici les 4 scénarios les plus fréquents pour un joueur crypto français, avec leur traitement fiscal estimé en 2026. Ces exemples sont indicatifs — pour un dossier réel, consulter un expert-comptable spécialisé crypto ou le Centre des impôts.',
+        ],
+        highlights: [
+          "**Scénario 1 — Joueur occasionnel, dépôt < 305 €/an** : vous déposez 200 € en BTC chez Stake, vous jouez, vous retirez 250 €. Si l'ensemble de vos cessions crypto reste sous 305 € dans l'année, aucun impôt sur les plus-values. Mais le compte Stake doit être déclaré en 3916.",
+          "**Scénario 2 — Joueur régulier, plus-value dégagée** : 5 000 € de dépôts sur l'année, 7 000 € de retraits, plus-value estimée à 2 000 €. Déclaration du total des cessions via le formulaire 2086, imposition PFU 30 % sur les 2 000 € = 600 € d'impôt. Compte Stake en 3916.",
+          "**Scénario 3 — Joueur perdant** : 3 000 € déposés, 1 500 € retirés, perte globale 1 500 €. Les moins-values sur cessions de cryptomonnaies **peuvent être imputées sur les plus-values de même nature** réalisées la même année (pas sur les autres revenus). Si vous avez d'autres gains crypto compensables, la perte réduit l'impôt. Compte Stake en 3916 obligatoire.",
+          "**Scénario 4 — Joueur qui conserve ses gains en crypto** : vous déposez 2 BTC chez Shuffle, vous gagnez 0,5 BTC, vous retirez 2,5 BTC sur votre wallet personnel sans jamais convertir en euro. Pas d'imposition immédiate — l'imposition se déclenchera au moment de la **future conversion en euro** des 2,5 BTC. Mais le compte Shuffle doit déjà être déclaré en 3916.",
+        ],
+      },
+      {
+        id: 'pieges',
+        title: 'Les 5 pièges les plus fréquents à éviter',
+        prose: [
+          'Cinq erreurs reviennent systématiquement dans les redressements fiscaux des joueurs crypto français. Les anticiper évite des pénalités significatives.',
+        ],
+        highlights: [
+          "**1. Confondre fiscalité du jeu et fiscalité crypto** : les gains de casino ne sont pas imposables, mais la conversion crypto → fiat l'est. Vous pouvez gagner 10 000 € de gains de jeu non imposables ET devoir 300 € d'impôt sur la plus-value réalisée en les convertissant en euro.",
+          "**2. Oublier le formulaire 3916** : c'est de loin l'erreur la plus fréquente. Les sanctions sont lourdes (1 500 € par compte), les prescriptions longues (10 ans), et les rapprochements avec les flux blockchain publics se renforcent chaque année.",
+          '**3. Ne pas tracer ses opérations** : sans registre détaillé des achats/ventes/swaps de cryptomonnaies, impossible de justifier vos calculs de plus-values auprès du fisc. Utilisez un outil dédié (Koinly, Waltio, CoinTracker, Rotki) qui agrège automatiquement vos opérations via API exchanges et explorateurs blockchain.',
+          '**4. Déclarer les mises comme des pertes imputables** : les pertes nettes de jeu ne sont PAS des moins-values de cession de crypto imputables. Elles sont des pertes de jeu non déductibles. Seules les cessions à proprement parler (conversion crypto → fiat ou crypto → crypto) génèrent des plus/moins-values fiscalement traitées.',
+          "**5. Ignorer le cumul des petits comptes** : si vous avez 5 comptes crypto différents (Stake, BC.Game, Rollbit, Shuffle, Casinozer), ce sont 5 formulaires 3916 distincts à remplir chaque année. Oublier un seul compte expose à 1 500 € d'amende sur ce compte précis.",
+        ],
+      },
+      {
+        id: 'ressources',
+        title: 'Les ressources officielles et outils pratiques',
+        prose: [
+          'La fiscalité crypto évolue régulièrement. Les ressources officielles mises à jour sont les sources à privilégier, complétées par des outils de tracking spécialisés.',
+        ],
+        highlights: [
+          '**Bulletin officiel des Finances publiques (BOFiP)** : la doctrine officielle sur la fiscalité des cryptomonnaies — rechercher BOI-RPPM-PVBMC-30-30 (plus-values cryptos) et BOI-RSA-CHAMP-10-10-20 (gains de jeu)',
+          '**Code général des impôts** : articles 150 VH bis (régime des plus-values crypto), 1649 A (obligation de déclaration des comptes étrangers), 1736 (sanctions comptes non déclarés)',
+          '**Formulaires officiels** : 3916 (déclaration de compte étranger), 2086 (déclaration des plus-values crypto), 2042 (déclaration de revenus principale)',
+          '**Outils de tracking crypto** : Koinly, Waltio (français, spécialisé fiscalité FR), CoinTracker, Rotki (open-source)',
+          '**Conseil professionnel** : pour un patrimoine crypto significatif ou une activité de trading régulière, un expert-comptable spécialisé crypto peut sécuriser votre déclaration et optimiser vos calculs',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question:
+          'Si je gagne 5 000 € sur Stake et que je conserve mes BTC sans les vendre, dois-je payer des impôts ?',
+        answer:
+          "Non, pas immédiatement. Tant que vous conservez vos gains en cryptomonnaie sans les convertir en euro (ni en une autre crypto), aucune cession n'est réalisée et aucune plus-value n'est à déclarer. L'imposition se déclenchera au moment où vous convertirez tout ou partie de ces BTC en euro (ou en autre crypto), sur la base de la plus-value calculée selon la formule pondérée de l'article 150 VH bis. Attention : le compte Stake doit quand même être déclaré sur le formulaire 3916 chaque année.",
+      },
+      {
+        question: "Les retraits inférieurs à 305 € par an sont-ils exonérés d'impôt ?",
+        answer:
+          "Le seuil de 305 € ne concerne pas les retraits, mais le total des cessions de cryptomonnaies sur l'année. Si l'ensemble de vos cessions crypto reste sous 305 € dans l'année fiscale, les plus-values réalisées sont exonérées d'impôt. Au-delà, l'ensemble des plus-values de l'année (pas seulement celles au-dessus du seuil) devient imposable au PFU 30 %. L'obligation de déclaration du compte étranger en 3916 reste indépendante de ce seuil.",
+      },
+      {
+        question: 'Comment déclarer un compte Stake, BC.Game ou Rollbit sur le formulaire 3916 ?',
+        answer:
+          "Le formulaire 3916 (ou 3916-bis selon l'année) se joint à la déclaration de revenus annuelle (printemps). Renseigner : désignation du compte (ex. 'Stake.com'), adresse de l'opérateur (siège social, consultable dans les mentions légales du site), numéro de compte joueur (visible dans vos paramètres de compte sur l'opérateur), date d'ouverture du compte, et nature du compte (compte à usage personnel). Un formulaire par compte étranger. En cas de doute, demander conseil à un expert-comptable ou au Centre des impôts.",
+      },
+      {
+        question: 'Les pertes de jeu sur un casino crypto sont-elles déductibles de mes impôts ?',
+        answer:
+          "Non. Les pertes nettes de jeu ne sont pas déductibles de l'impôt sur le revenu en France, que ce soit sur un casino fiat ou crypto — c'est la contrepartie du fait que les gains de jeu ne sont pas imposables. En revanche, les moins-values de cession de cryptomonnaies (différent des pertes de jeu) peuvent être imputées sur les plus-values de même nature réalisées la même année. La distinction est technique et justifie souvent l'intervention d'un expert-comptable spécialisé crypto pour un volume d'opérations significatif.",
+      },
+      {
+        question:
+          "L'administration fiscale peut-elle vraiment tracer mes dépôts sur un casino crypto étranger ?",
+        answer:
+          "Oui, et de plus en plus efficacement. Les flux crypto sur les blockchains publiques (BTC, ETH, USDT) sont par nature traçables, et l'administration fiscale française a intensifié depuis 2023 ses collaborations avec des outils d'analyse blockchain (Chainalysis, Elliptic) et ses échanges automatiques d'informations avec les plateformes crypto régulées (MiCA). Si vous utilisez un exchange français ou européen (Coinhouse, Binance, Kraken) comme point d'entrée/sortie fiat, les flux vers des casinos crypto sont potentiellement identifiables. La déclaration volontaire (3916 + 2086) reste la seule protection contre un redressement fiscal.",
+      },
+      {
+        question: "Dois-je déclarer un compte crypto casino même si je n'ai rien gagné ?",
+        answer:
+          "Oui. L'obligation de déclaration du formulaire 3916 porte sur la détention du compte, indépendamment de son activité. Un compte Stake ouvert il y a 2 ans avec un solde nul et aucune opération dans l'année doit être déclaré. Fermer formellement le compte auprès de l'opérateur (procédure de clôture dans les paramètres) lève l'obligation pour les années suivantes — pensez à conserver la preuve de clôture.",
+      },
+    ],
+    updatedAt: '2026-12-30',
+    nextRetest: '2027-03-30',
+  },
 ]
 
 const guideMap = new Map(guides.map((g) => [g.slug, g]))
