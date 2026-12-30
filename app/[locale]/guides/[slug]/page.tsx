@@ -809,6 +809,133 @@ const guides: GuideData[] = [
     updatedAt: '2026-12-30',
     nextRetest: '2027-03-30',
   },
+  {
+    slug: 'blackjack-strategie-base',
+    title: 'Stratégie de base blackjack : la seule méthode mathématiquement validée (2026)',
+    titleEn: 'Blackjack basic strategy: the only mathematically validated method (2026)',
+    description:
+      'Stratégie de base complète pour le blackjack en ligne : tableau exhaustif tirer/rester/doubler/séparer, calcul du house edge, variantes européenne vs américaine, différences entre blackjack live et RNG, erreurs fréquentes à éviter.',
+    eyebrow: 'Guide jeux',
+    tldr: [
+      "La stratégie de base blackjack est la seule méthode mathématiquement démontrée pour minimiser l'avantage de la maison : correctement appliquée, elle ramène le house edge à ~0,5 % (contre 2 à 3 % en jeu intuitif).",
+      "Deux règles fondamentales : toujours rester sur un total dur de 17+, toujours séparer les 8 et les As. Ces deux réflexes seuls réduisent le house edge d'environ 1 %.",
+      "La variante européenne (sans hole card dealer, split limité, double restreint) a un house edge légèrement supérieur (~0,6 %) à l'américaine (~0,5 %). Le choix de la table impacte directement votre rentabilité théorique à long terme.",
+    ],
+    readTime: 10,
+    difficulty: 'Intermédiaire',
+    topic: 'jeux',
+    iconPath: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z',
+    sections: [
+      {
+        id: 'principe',
+        title: 'La stratégie de base — pourquoi elle est mathématiquement imparable',
+        prose: [
+          "Le blackjack est le seul jeu de casino où **vos décisions impactent directement le résultat statistique**. Contrairement aux slots (purement aléatoires) ou à la roulette (décisions sans effet sur l'avantage de la maison), le blackjack récompense les bonnes décisions et pénalise les mauvaises — c'est ce qui en fait le jeu de casino au plus faible house edge quand il est joué correctement.",
+          "**La stratégie de base** est une table exhaustive, calculée mathématiquement par ordinateur depuis les années 1960, qui indique pour chaque combinaison possible (votre main vs la carte visible du croupier) la décision optimale : tirer (hit), rester (stand), doubler (double), séparer (split) ou abandonner (surrender). Correctement appliquée, elle ramène le house edge à environ **0,5 %** — l'un des plus bas de tout le casino.",
+          "**Sans stratégie de base** (en jouant à l'intuition), le house edge monte à **2 à 3 %** — soit 4 à 6× plus élevé. Sur 1 000 € misés, c'est la différence entre perdre 5 € en moyenne (stratégie appliquée) et perdre 20-30 € (intuition). L'effort d'apprentissage est minime par rapport au gain en espérance mathématique.",
+        ],
+      },
+      {
+        id: 'regles-fondamentales',
+        title: 'Les 5 règles fondamentales à mémoriser en priorité',
+        prose: [
+          "Mémoriser la table complète de stratégie de base demande quelques heures, mais 5 règles seules couvrent déjà 80 % des situations et réduisent le house edge de 2 % à environ 0,8 %. Priorisez ces réflexes avant d'apprendre la table complète.",
+        ],
+        highlights: [
+          '**1. Toujours rester sur 17+ dur** : un 17, 18, 19 ou 20 (sans As compté 11) ne se tire jamais, quelle que soit la carte du croupier. La probabilité de dépasser 21 en tirant devient trop élevée.',
+          "**2. Toujours séparer les 8 et les As** : deux 8 totalisent 16 (la pire main possible) ; les séparer en deux mains de 8 chacune augmente drastiquement l'espérance. Pour les As, deux As totalisent 2 ou 12 (mauvais départ) ; séparés, chaque As donne une main à 11 avec forte probabilité d'atteindre 20-21.",
+          '**3. Ne jamais séparer les 5 et les 10** : deux 5 totalisent 10 (excellent départ pour doubler) — les séparer gâche cette opportunité. Deux 10 totalisent 20 (quasi-victoire) — les séparer transforme une main gagnante en deux mains mediocres.',
+          "**4. Toujours doubler sur 11 vs 2-10 du croupier** : avec 11 en main, vous avez 30 % de chance de faire 21 en tirant. Doubler la mise maximise l'espérance quand le croupier n'a pas un As.",
+          '**5. Tirer sur 12-16 quand le croupier a 7 ou plus** : votre main molle est faible, mais le croupier avec 7+ a de fortes chances de faire 17-21. Tirer pour atteindre 17+ est mécaniquement meilleur que rester.',
+        ],
+      },
+      {
+        id: 'variantes',
+        title: 'Les variantes européenne et américaine — différences qui impactent le house edge',
+        prose: [
+          'Toutes les tables de blackjack ne sont pas équivalentes. Les variantes **européenne** et **américaine** sont les deux formats principaux disponibles sur les casinos en ligne, avec des différences de règles qui impactent directement le house edge.',
+          "**Blackjack américain** : le croupier reçoit 2 cartes dès le départ, dont une face cachée (hole card), et vérifie immédiatement s'il a un blackjack quand il montre un As ou une figure. S'il a un blackjack, vos éventuels splits et doublements sont annulés (vous ne perdez que votre mise initiale). Cette variante autorise généralement le split sur toute paire, le double après split, et la rendition tardive (late surrender). **House edge optimal : ~0,43 %.**",
+          "**Blackjack européen** : le croupier ne reçoit qu'une seule carte au départ (pas de hole card). Si vous splittez ou doublez et que le croupier révèle ensuite un blackjack, vous perdez toutes vos mises (initiale + split + double). Cette variante restreint généralement les splits, le double, et n'offre pas de surrender. **House edge : ~0,62 %.**",
+          "**En pratique** : les casinos offshore FR (Casinozer, Lucky8, Crésus) proposent les deux variantes. Pour un joueur stratégique, le blackjack américain (quand disponible) offre un house edge mécaniquement meilleur. Vérifier systématiquement les règles de la table dans les informations du jeu avant de s'asseoir.",
+        ],
+      },
+      {
+        id: 'live-vs-rng',
+        title: 'Blackjack live vs RNG — différences et impact stratégique',
+        prose: [
+          'Le blackjack existe en deux formats sur les casinos en ligne : **live** (vrai croupier filmé dans un studio, cartes physiques) ou **RNG** (Random Number Generator, cartes générées par algorithme).',
+          "**Blackjack live** : géré par Evolution Gaming, Pragmatic Live, Playtech Live ou Ezugi. Vrai croupier dans un studio, cartes physiques tirées d'un sabot de 6 ou 8 jeux. Rythme plus lent (~30 mains par heure), ambiance plus immersive, limites de mise variables. La stratégie de base s'applique intégralement.",
+          "**Blackjack RNG** : généré par algorithme certifié (RNG). Rythme beaucoup plus rapide (vous décidez du timing), limites généralement plus basses (dès 0,10 €), interface épurée. La stratégie de base s'applique à l'identique.",
+          "**Le point critique** : les **RTP sont généralement légèrement supérieurs en live** (99,28 % à 99,51 % selon la table Evolution) qu'en RNG (97 % à 99,5 % selon les versions). La différence vient du fait que le live attire les gros joueurs et donc la compétition entre opérateurs sur ce critère est plus serrée. Pour un joueur stratégique, le live offre souvent le meilleur RTP et un rythme plus posé qui limite les erreurs impulsives.",
+          "**Infinite Blackjack (Evolution)** : variante live où un nombre illimité de joueurs participe à la même partie avec la même carte initiale du croupier. RTP affiché 99,51 % avec stratégie de base — l'un des plus élevés du marché live.",
+        ],
+      },
+      {
+        id: 'erreurs-frequentes',
+        title: 'Les 7 erreurs qui ruinent votre espérance mathématique',
+        prose: [
+          'Sept erreurs reviennent systématiquement chez les joueurs qui ignorent ou appliquent mal la stratégie de base. Chacune augmente mécaniquement le house edge — cumulées, elles font passer votre perte attendue de 0,5 % à 3-4 %.',
+        ],
+        highlights: [
+          "**1. Prendre l'assurance** : l'assurance proposée quand le croupier montre un As est **mathématiquement toujours perdante** à long terme (house edge de l'assurance ~5-7 %). Ne jamais prendre l'assurance, même avec un blackjack. L'alternative 'even money' (payer blackjack 1:1 au lieu de 3:2) est également désavantageuse.",
+          '**2. Rester sur 16 vs 10 du croupier** : votre 16 est faible, mais le croupier avec 10 a 77 % de chance de faire 17+ et donc de battre votre 16 statique. Tirer est mathématiquement meilleur, même si vous busttez souvent.',
+          "**3. Doubler sur 10 ou 11 contre un As du croupier** : le croupier avec un As a 31 % de chance de faire blackjack ou 20, ce qui réduit fortement l'espérance du double. Tirer sans doubler est préférable.",
+          "**4. Séparer les 4, 5 ou 10** : deux 4 (= 8) ou deux 5 (= 10) sont des mains à doubler, pas à séparer. Deux 10 (= 20) est quasi-gagnant tel quel. Les séparer dans ces trois cas gâche systématiquement l'opportunité.",
+          "**5. Appliquer la stratégie 'intuitive' du croupier** (toujours rester sur 17+) : vous êtes censé battre le croupier, pas l'imiter. Tirer sur 12-16 quand le croupier a 7+ est statistiquement obligatoire.",
+          "**6. Ignorer le surrender quand il est disponible** : quand le surrender tardif est proposé (variante américaine), l'utiliser sur 16 vs 9/10/As et sur 15 vs 10 est mathématiquement optimal — vous récupérez la moitié de votre mise au lieu de la perdre entièrement.",
+          "**7. Augmenter la mise après une perte (martingale)** : pattern classique qui mène à l'explosion de bankroll en quelques mains. Les gains attendus ne compensent jamais le risque de ruine. Garder une mise constante aligne votre risque sur votre budget.",
+        ],
+      },
+      {
+        id: 'bankroll-blackjack',
+        title: 'Gestion de bankroll spécifique au blackjack',
+        prose: [
+          "Le blackjack offre un house edge très faible (~0,5 % avec stratégie), mais la variance par main reste significative : vous pouvez perdre 10 mains d'affilée même en jouant parfaitement. La gestion de bankroll doit absorber ces séquences négatives.",
+        ],
+        highlights: [
+          "**Mise unitaire ≤ 2 % de la bankroll** : avec 200 € de bankroll, miser 4 € maximum par main. Cela permet d'absorber statistiquement une séquence de 15-20 mains perdantes sans éliminer complètement le budget.",
+          '**Prévoir des doublements et splits** : avec une mise de base de 4 €, votre engagement peut monter à 16 € sur une main (double + split). La bankroll doit pouvoir absorber plusieurs doublements successifs sans tension.',
+          '**Session courte et focalisée** : 30-45 mains à concentration pleine valent mieux que 200 mains à moitié attentif. La fatigue mentale génère des erreurs de stratégie coûteuses.',
+          "**Imprimer ou garder la table ouverte** : jouer avec la table de stratégie sous les yeux (sur un deuxième écran ou imprimée) est totalement autorisé sur les casinos en ligne. Aucune règle n'oblige à mémoriser — et les erreurs de mémoire coûtent cher.",
+          '**Jamais de progressifs de mise** : garder la même mise unitaire indépendamment des résultats. Les systèmes type Martingale, Paroli, Fibonacci sont mathématiquement perdants sur le long terme.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'La stratégie de base garantit-elle que je vais gagner au blackjack ?',
+        answer:
+          "Non — elle garantit que vous minimisez l'avantage de la maison à son plus bas théorique (~0,5 %), mais vous restez dans un jeu où la maison garde un léger avantage à long terme. Sur 1 000 mains à 10 €, votre perte attendue est d'environ 50 € — c'est mécaniquement meilleur qu'une perte de 200-300 € en jeu intuitif, mais ce n'est pas une garantie de gain. La stratégie de base optimise l'espérance mathématique ; elle n'annule pas l'avantage structurel de la maison.",
+      },
+      {
+        question: 'Puis-je compter les cartes dans un casino en ligne ?',
+        answer:
+          'Non, pas efficacement. En blackjack RNG, le sabot est mélangé entre chaque main — aucun comptage possible. En blackjack live, le sabot est mélangé toutes les 1-2 mains (contrairement aux casinos physiques où le sabot peut tenir 60-80 mains). Cette mécanique de mélange fréquent rend le comptage de cartes mathématiquement inefficace sur les casinos en ligne. Les opérateurs sont par ailleurs très vigilants sur les comptes qui présentent un pattern de comptage — risque de fermeture de compte.',
+      },
+      {
+        question: "L'assurance sur blackjack est-elle vraiment toujours une mauvaise décision ?",
+        answer:
+          "Oui, dans tous les cas. Le house edge de l'assurance est d'environ 5 à 7 % — l'un des pires paris de tout le casino. Même quand vous avez un blackjack et qu'on vous propose l'assurance ('even money' = payer le blackjack 1:1 au lieu de 3:2), c'est mathématiquement désavantageux à long terme. La seule exception théorique concerne les compteurs de cartes qui savent que le sabot est riche en 10 — situation qui ne s'applique pas en blackjack en ligne (mélange trop fréquent). Pour un joueur normal, refuser systématiquement l'assurance est la règle.",
+      },
+      {
+        question: 'Les tables Infinite Blackjack sont-elles vraiment à 99,51 % de RTP ?',
+        answer:
+          "Oui, selon les données officielles Evolution Gaming, sous deux conditions : jouer avec la stratégie de base appliquée rigoureusement, et ne jamais prendre les side bets (21+3, Perfect Pairs). Le RTP de 99,51 % s'applique au jeu principal uniquement — les side bets ont un house edge beaucoup plus élevé (5 à 15 %) qui tire la rentabilité globale vers le bas si vous les jouez. Infinite Blackjack reste l'un des meilleurs RTP accessibles sur tout le casino live, si joué proprement.",
+      },
+      {
+        question: 'Faut-il préférer le blackjack américain ou européen ?',
+        answer:
+          "Américain, quand il est disponible. House edge mécaniquement meilleur (~0,43 % vs ~0,62 % en européen), règles plus permissives (split sur toute paire, double après split, late surrender). La différence de 0,2 % semble faible mais représente plusieurs dizaines d'euros d'économie sur une session prolongée. Si votre opérateur ne propose que l'européen, la stratégie de base s'applique quand même et reste rentable — juste légèrement moins.",
+      },
+      {
+        question: 'Les bonus de bienvenue sont-ils utilisables sur le blackjack ?',
+        answer:
+          'Rarement à 100 % du wager. La plupart des bonus de bienvenue excluent le blackjack du calcul du wager, ou le comptent à 5-10 % seulement (vs 100 % pour les slots). Raison : le house edge très bas du blackjack permettrait aux joueurs stratégiques de transformer facilement le bonus en gain réel. Pour transformer un bonus avec wager, les slots variance faible restent la seule option mécaniquement cohérente — le blackjack reste un jeu à jouer sur solde réel, sans bonus.',
+      },
+    ],
+    updatedAt: '2026-12-30',
+    nextRetest: '2027-06-30',
+  },
 ]
 
 const guideMap = new Map(guides.map((g) => [g.slug, g]))
