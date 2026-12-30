@@ -894,6 +894,520 @@ const entries: AlternativesContent[] = [
       },
     ],
   },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // ROLLBIT — crypto no-bonus, retraits 30 secondes blockchain comprise
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'rollbit',
+    whyLookElsewhere: {
+      fr: "Rollbit assume radicalement son modèle sans bonus — pas de 100 € + 100 tours à l'inscription comme chez un Lucky8, pas de 200 € + 100 tours comme chez un Crésus. La contrepartie : du rakeback et des rewards distribués en continu, un rollbot propriétaire et des retraits mesurés à 30 secondes en moyenne sur BTC, ETH et SOL. Trois profils cherchent une alternative : le joueur qui veut une offre de bienvenue visible à l'inscription, le fan de slots qui trouve le catalogue de 4 000 jeux trop modeste face aux 5 000+ de Casinozer ou BC.Game, et le joueur francophone qui bute sur le support anglais principal.",
+      en: "Rollbit radically owns its no-bonus model — no €100 + 100 spins at sign-up like at Lucky8, no €200 + 100 spins like at Crésus. The trade-off: rakeback and rewards distributed continuously, a proprietary rollbot and withdrawals measured at 30 seconds on average on BTC, ETH and SOL. Three profiles look elsewhere: the player who wants a visible welcome offer at sign-up, the slots fan finding the 4,000-game catalogue modest against Casinozer's or BC.Game's 5,000+, and the francophone player blocked by English-first support.",
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: "Vous voulez une offre de bienvenue classique à l'inscription",
+          en: 'You want a classic welcome offer at sign-up',
+        },
+        body: {
+          fr: "Rollbit refuse par principe le bonus de bienvenue : son modèle économique repose exclusivement sur le rakeback et les rewards distribués en continu sur chaque mise éligible. C'est idéologiquement cohérent, mais rebutant pour un joueur qui compare les 7-8 premiers casinos sur l'onglet 'bonus'. Si vous voulez démarrer avec 200 à 300 € de bankroll offerte, il faut regarder ailleurs.",
+          en: "Rollbit refuses the welcome bonus on principle: its economic model relies exclusively on rakeback and rewards distributed continuously on every eligible wager. Ideologically consistent, but off-putting for a player comparing the top 7-8 casinos on the 'bonus' tab. If you want to start with €200-300 of free bankroll, look elsewhere.",
+        },
+        recommendedSlugs: ['cresus', 'lucky8', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous cherchez un catalogue beaucoup plus large',
+          en: 'You want a much wider catalogue',
+        },
+        body: {
+          fr: 'Rollbit propose environ 4 000 jeux — un chiffre correct pour un opérateur crypto-first mais largement inférieur aux généralistes : Casinozer dépasse 5 000, BC.Game accepte 150+ cryptos avec un catalogue équivalent. Si vous êtes un chasseur de nouveautés slots (Hacksaw, Nolimit City, Push Gaming), vous allez atteindre la limite du catalogue Rollbit en quelques semaines.',
+          en: "Rollbit offers around 4,000 games — a decent figure for a crypto-first operator but largely below generalists: Casinozer exceeds 5,000, BC.Game accepts 150+ cryptos with an equivalent catalogue. If you're a slot novelty hunter (Hacksaw, Nolimit City, Push Gaming), you'll hit Rollbit's catalogue limit within weeks.",
+        },
+        recommendedSlugs: ['casinozer', 'bc-game'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un support client en français',
+          en: 'You want French-language customer support',
+        },
+        body: {
+          fr: "Rollbit opère principalement en anglais : le chat support n'a pas de ligne francophone dédiée, et la base de connaissances est anglophone. Pour un joueur FR qui ne maîtrise pas l'anglais technique crypto, c'est un vrai frein par rapport à Stake (FR 24/7) ou aux leaders fiat FR (Crésus, Lucky8, Casinozer avec chat FR).",
+          en: "Rollbit operates primarily in English: the support chat has no dedicated French line, and the knowledge base is English-only. For a FR player who doesn't master technical English crypto vocabulary, that's a real friction point compared to Stake (FR 24/7) or fiat FR leaders (Crésus, Lucky8, Casinozer with FR chat).",
+        },
+        recommendedSlugs: ['stake', 'cresus'],
+      },
+    ],
+    whoShouldStay: {
+      fr: 'Si la vitesse de retrait absolue est votre critère numéro 1 et que vous êtes à l\'aise avec le vocabulaire crypto et un support en anglais, Rollbit garde un intérêt réel : 30 secondes pour un retrait BTC/ETH/SOL, c\'est le benchmark du marché. Le modèle "rakeback au lieu de bonus" devient mécaniquement plus intéressant qu\'un bonus 100 € + wager 40× dès que vous dépassez les ~5 000 € de mises mensuelles. Les Rollbit Originals (Rollbot, X-Roulette, X-Crash) sont par ailleurs de très bonne qualité pour un joueur qui cherche l\'effet "maison" crypto.',
+      en: 'If absolute withdrawal speed is your number-1 criterion and you\'re comfortable with crypto vocabulary and English support, Rollbit keeps real value: 30 seconds for a BTC/ETH/SOL withdrawal is the market benchmark. The "rakeback instead of bonus" model becomes mechanically more interesting than a €100 bonus + 40× wager once you exceed ~€5,000 in monthly wagers. Rollbit Originals (Rollbot, X-Roulette, X-Crash) are also very good quality for a player looking for the crypto "house" feel.',
+    },
+    faq: [
+      {
+        question: {
+          fr: "Le rakeback Rollbit est-il vraiment plus intéressant qu'un bonus classique ?",
+          en: "Is Rollbit's rakeback really more interesting than a classic bonus?",
+        },
+        answer: {
+          fr: "Mécaniquement, oui, dès un certain volume de mises. Un bonus 100 € + wager 40× vous oblige à miser 4 000 € pour débloquer un gain de 100 € — si vous perdez le bonus en cours de route, vous repartez de zéro. Le rakeback Rollbit (environ 10 % par défaut, modulable selon le niveau VIP) est crédité en continu sur chaque mise, sans wager, directement sur le solde réel. Pour un joueur régulier qui mise 2 000-5 000 € par mois, le rakeback dépasse l'intérêt du bonus de bienvenue unique dès le deuxième mois.",
+          en: 'Mechanically yes, from a certain wager volume. A €100 bonus + 40× wager forces you to bet €4,000 to unlock a €100 gain — if you lose the bonus along the way, you start over. Rollbit rakeback (around 10% by default, modulable by VIP level) is credited continuously on every wager, wager-free, directly to your real balance. For a regular player wagering €2,000-5,000 per month, rakeback exceeds the interest of the one-off welcome bonus from the second month on.',
+        },
+      },
+      {
+        question: {
+          fr: 'Les retraits à 30 secondes de Rollbit sont-ils vraiment tenus en pratique ?',
+          en: "Are Rollbit's 30-second withdrawals actually held in practice?",
+        },
+        answer: {
+          fr: "Oui — confirmé par nos tests sur BTC, ETH et SOL après validation KYC légère initiale. La confirmation blockchain est la seule variable : sur SOL et USDT TRC20 c'est effectivement 30 secondes porte à porte, sur BTC la médiane monte à 10 minutes (confirmations réseau). Le délai côté opérateur (temps entre demande et émission de la transaction) est bien quasi-instantané, à l'inverse des opérateurs qui 'traitent' les retraits manuellement sur plusieurs heures.",
+          en: "Yes — confirmed by our tests on BTC, ETH and SOL after initial light KYC validation. Blockchain confirmation is the only variable: on SOL and USDT TRC20 it's effectively 30 seconds door to door, on BTC the median goes up to 10 minutes (network confirmations). The operator-side delay (time between request and transaction emission) is indeed near-instantaneous, unlike operators that 'process' withdrawals manually over several hours.",
+        },
+      },
+      {
+        question: {
+          fr: 'Puis-je conserver un compte Rollbit en complément de Stake ou BC.Game ?',
+          en: 'Can I keep a Rollbit account alongside Stake or BC.Game?',
+        },
+        answer: {
+          fr: "Oui, les trois opérateurs sont indépendants. Stratégie courante : Stake comme compte principal pour le support FR 24/7 et les Daily Races, BC.Game pour l'acceptation de 150+ cryptos et son catalogue étendu, Rollbit pour la vitesse de retrait extrême et les Rollbit Originals qui n'existent nulle part ailleurs.",
+          en: 'Yes, the three operators are independent. Common strategy: Stake as the main account for 24/7 FR support and Daily Races, BC.Game for 150+ crypto acceptance and its extended catalogue, Rollbit for extreme withdrawal speed and Rollbit Originals that exist nowhere else.',
+        },
+      },
+    ],
+  },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // HORUS CASINO — jackpots progressifs, thème égyptien, crypto acceptée
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'horus-casino',
+    whyLookElsewhere: {
+      fr: "Horus Casino joue une carte éditoriale forte : jackpots progressifs parmi les plus élevés du marché, thème égyptien cohérent, acceptation BTC et ETH. Les limites sont cependant visibles : wager 40× dans la fourchette haute, support francophone non disponible 24h/24, et seulement 3 méthodes de paiement classiques (VISA, BTC, ETH — pas de Mastercard, pas d'e-wallet). Pour un joueur qui ne vise pas spécifiquement les jackpots progressifs, ces trois frictions rendent la comparaison avec Lucky8, Crésus ou Casinozer rarement favorable.",
+      en: 'Horus Casino plays a strong editorial card: progressive jackpots among the highest on the market, coherent Egyptian theme, BTC and ETH accepted. Limits are visible though: 40× wager in the high range, French support not available 24/7, and only 3 classic payment methods (VISA, BTC, ETH — no Mastercard, no e-wallet). For a player not specifically targeting progressive jackpots, these three friction points rarely make Lucky8, Crésus or Casinozer unfavourable comparisons.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez un wager plus accessible',
+          en: 'You want a more accessible wager',
+        },
+        body: {
+          fr: "Le wager 40× de Horus Casino est dans la fourchette haute du marché offshore FR. Sur le bonus de 300 €, il faut rouler 12 000 € de mises avant de pouvoir retirer. Lucky8 (wager 35×), Crésus (35×), Casinozer (35× sur l'offre principale) sont plus faciles à transformer. Si le wager est votre critère central, Horus Casino n'est pas optimal.",
+          en: "Horus Casino's 40× wager is at the high end of the FR offshore range. On the €300 bonus, you need to roll €12,000 of wagers before withdrawing. Lucky8 (35× wager), Crésus (35×), Casinozer (35× on the main offer) are easier to convert. If wager is your central criterion, Horus Casino isn't optimal.",
+        },
+        recommendedSlugs: ['lucky8', 'cresus', 'tortuga'],
+      },
+      {
+        title: {
+          fr: "Vous avez besoin d'un support francophone 24h/24",
+          en: 'You need 24/7 French support',
+        },
+        body: {
+          fr: "Horus Casino propose un chat francophone, mais pas disponible 24h/24 — les créneaux nuit sont assurés en anglais uniquement. C'est un vrai bémol pour un joueur qui joue tardivement ou en week-end. Lucky8 (chat FR 7j/7), Crésus (FR 7j/7 testé 2 min), Casinozer (FR 7j/7) offrent une couverture plus large.",
+          en: 'Horus Casino offers a French chat, but not 24/7 — night slots are English-only. Real drawback for a player gaming late or on weekends. Lucky8 (FR 7-day chat), Crésus (FR 7-day tested 2 min), Casinozer (FR 7-day) offer wider coverage.',
+        },
+        recommendedSlugs: ['lucky8', 'cresus', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez plus de méthodes de paiement classiques',
+          en: 'You want more classic payment methods',
+        },
+        body: {
+          fr: "Horus Casino accepte uniquement VISA, BTC et ETH — pas de Mastercard, pas de Skrill, pas de Neteller, pas de PaySafeCard. Pour un joueur qui n'a pas de VISA ou qui n'utilise pas la crypto, l'inscription est bloquée. Casinozer (VISA, MC, Skrill, Neteller, Apple Pay, BTC, ETH, USDT) couvre toutes les situations.",
+          en: 'Horus Casino accepts only VISA, BTC and ETH — no Mastercard, no Skrill, no Neteller, no PaySafeCard. For a player without VISA or not using crypto, registration is blocked. Casinozer (VISA, MC, Skrill, Neteller, Apple Pay, BTC, ETH, USDT) covers every situation.',
+        },
+        recommendedSlugs: ['casinozer', 'lucky8'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si vous êtes spécifiquement un chasseur de jackpots progressifs, Horus Casino garde un intérêt — la sélection de jackpots progressifs y est parmi les plus élevées du marché (Mega Moolah, Divine Fortune, Mercy of the Gods, etc.). Un seul jackpot décroché peut largement compenser un wager 40× ou un support nuit en anglais. Mais pour un profil 'joueur régulier généraliste', les frictions documentées ci-dessus rendent Lucky8 ou Casinozer plus adaptés.",
+      en: "If you're specifically a progressive jackpot hunter, Horus Casino keeps real value — the progressive jackpot selection is among the highest on the market (Mega Moolah, Divine Fortune, Mercy of the Gods, etc.). A single jackpot hit can largely offset a 40× wager or English night support. But for a 'regular generalist player' profile, the documented frictions make Lucky8 or Casinozer more suitable.",
+    },
+    faq: [
+      {
+        question: {
+          fr: "Les jackpots progressifs de Horus Casino sont-ils vraiment plus généreux qu'ailleurs ?",
+          en: "Are Horus Casino's progressive jackpots really more generous than elsewhere?",
+        },
+        answer: {
+          fr: "Oui pour les jackpots network : Horus intègre les grands réseaux Microgaming (Mega Moolah, Treasure Nile), NetEnt (Mega Fortune, Divine Fortune) et Pragmatic. Ces jackpots sont les mêmes partout, mais Horus les met en avant éditorialement — vous les trouvez plus rapidement sans fouiller. Pour un pur chasseur de jackpots, c'est un vrai gain d'ergonomie. Les leaders généralistes (Casinozer, Lucky8) les proposent aussi mais les noient dans un catalogue plus large.",
+          en: 'Yes for network jackpots: Horus integrates major Microgaming networks (Mega Moolah, Treasure Nile), NetEnt (Mega Fortune, Divine Fortune) and Pragmatic. These jackpots are the same everywhere, but Horus foregrounds them editorially — you find them quickly without digging. For a pure jackpot hunter, real ergonomics gain. Generalist leaders (Casinozer, Lucky8) also offer them but drown them in a wider catalogue.',
+        },
+      },
+      {
+        question: {
+          fr: "Puis-je retirer en crypto chez Horus si j'ai déposé par carte ?",
+          en: 'Can I withdraw in crypto at Horus if I deposited by card?',
+        },
+        answer: {
+          fr: "Rarement en pratique. Comme la plupart des opérateurs offshore, Horus applique la règle du 'reverse withdrawal' : le retrait se fait par défaut sur la méthode de dépôt, au moins jusqu'au montant déposé. Pour retirer en crypto après un dépôt carte, il faut généralement contacter le support et justifier la demande.",
+          en: "Rarely in practice. Like most offshore operators, Horus applies the 'reverse withdrawal' rule: withdrawal defaults to the deposit method, at least up to the deposited amount. To withdraw in crypto after a card deposit, you generally need to contact support and justify the request.",
+        },
+      },
+    ],
+  },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // N1 CASINO — licence MGA Malte, 8 ans d'activité
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'n1-casino',
+    whyLookElsewhere: {
+      fr: "N1 Casino est l'un des rares opérateurs sous licence MGA Malte encore accessibles au marché français en 2026, avec 8 ans d'activité et aucun incident public notable. Points forts clairs — licence européenne, durée, 200 tours gratuits dans le bonus. Points de friction : interface vieillissante (héritée du design 2017), wager 40× dans la fourchette haute, pas de support FR 24/7, KYC strict dès l'inscription. Pour un joueur qui ne cherche pas spécifiquement la protection MGA, ces frictions rendent les alternatives Curaçao plus confortables.",
+      en: 'N1 Casino is one of the rare MGA Malta-licensed operators still accessible to the French market in 2026, with 8 years of activity and no notable public incident. Clear strengths — European licence, duration, 200 free spins in the bonus. Friction points: aging interface (2017 design heritage), 40× wager in the high range, no 24/7 FR support, strict KYC at sign-up. For a player not specifically seeking MGA protection, these frictions make Curaçao alternatives more comfortable.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez une interface moderne et une expérience mobile soignée',
+          en: 'You want a modern interface and a polished mobile experience',
+        },
+        body: {
+          fr: "L'interface de N1 Casino date de 2017 et n'a pas été refondue depuis — navigation moins fluide, mobile moins optimisé que la génération 2020+. Pour un joueur habitué aux standards récents (Casinozer, Lucky8, Madnix), le gap d'ergonomie est visible dès les premières minutes.",
+          en: "N1 Casino's interface dates from 2017 and hasn't been redesigned since — less fluid navigation, less optimised mobile than the 2020+ generation. For a player used to recent standards (Casinozer, Lucky8, Madnix), the ergonomics gap is visible within the first minutes.",
+        },
+        recommendedSlugs: ['casinozer', 'lucky8', 'madnix'],
+      },
+      {
+        title: {
+          fr: "Vous voulez éviter un KYC strict à l'inscription",
+          en: 'You want to avoid strict KYC at sign-up',
+        },
+        body: {
+          fr: "La licence MGA impose à N1 Casino un KYC strict dès l'ouverture de compte : pièce d'identité, justificatif de domicile et preuve de source de fonds pour les comptes qui atteignent un certain volume. Si vous voulez démarrer à jouer immédiatement sans vérification lourde, les opérateurs crypto avec KYC différé (Stake 2 BTC, BC.Game 3 BTC, Casinozer 2 000 €) sont beaucoup plus accessibles.",
+          en: 'The MGA licence imposes strict KYC on N1 Casino from account opening: ID, proof of address and source of funds for accounts reaching a certain volume. If you want to start playing immediately without heavy verification, crypto operators with deferred KYC (Stake 2 BTC, BC.Game 3 BTC, Casinozer €2,000) are much more accessible.',
+        },
+        recommendedSlugs: ['stake', 'bc-game', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un wager plus accessible et plus de méthodes de paiement',
+          en: 'You want more accessible wager and more payment methods',
+        },
+        body: {
+          fr: "Le wager 40× sur le bonus de 200 € oblige à rouler 8 000 € de mises. Lucky8 (35× sur 100 € = 3 500 €) et Crésus (35× sur 200 € = 7 000 €) sont plus faciles à transformer. N1 Casino n'accepte pas la crypto et seulement 3 méthodes classiques (VISA, MC, Skrill), ce qui limite la flexibilité pour les retraits.",
+          en: "The 40× wager on the €200 bonus forces rolling €8,000 of wagers. Lucky8 (35× on €100 = €3,500) and Crésus (35× on €200 = €7,000) are easier to convert. N1 Casino doesn't accept crypto and only 3 classic methods (VISA, MC, Skrill), which limits withdrawal flexibility.",
+        },
+        recommendedSlugs: ['lucky8', 'cresus'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si la licence MGA est pour vous un critère non-négociable (recours européen en cas de litige, séparation stricte des fonds joueurs, audits semestriels), N1 Casino garde une vraie valeur — c'est l'un des rares opérateurs MGA encore ouverts aux joueurs français en 2026, à côté de Dublinbet. Les 8 ans d'activité sans incident public et la sélection étendue de jeux de table (blackjack, roulette, baccarat) sont des atouts solides pour un joueur orienté table plutôt que slot.",
+      en: "If the MGA licence is a non-negotiable criterion for you (European recourse in disputes, strict segregation of player funds, half-yearly audits), N1 Casino keeps real value — it's one of the rare MGA operators still open to French players in 2026, alongside Dublinbet. 8 years of activity without public incident and the extensive table game selection (blackjack, roulette, baccarat) are solid assets for a table-oriented rather than slot-oriented player.",
+    },
+    faq: [
+      {
+        question: {
+          fr: "N1 Casino est-il plus sûr qu'un casino sous licence Curaçao ?",
+          en: 'Is N1 Casino safer than a Curaçao-licensed casino?',
+        },
+        answer: {
+          fr: "Sur le papier, oui. La licence MGA impose des obligations plus strictes : séparation obligatoire des fonds joueurs, audits techniques semestriels, procédure de litige avec arbitrage européen. En pratique, la différence se ressent surtout en cas de litige significatif (gros retrait contesté, compte fermé sans justification). Pour un joueur régulier qui ne rencontre pas de litige, la différence quotidienne est minime. Curaçao modernise par ailleurs son cadre depuis 2024 (GCB) et réduit l'écart.",
+          en: 'On paper, yes. The MGA licence imposes stricter obligations: mandatory segregation of player funds, half-yearly technical audits, dispute procedure with European arbitration. In practice, the difference is felt mainly in significant disputes (large contested withdrawal, account closed without justification). For a regular player not encountering disputes, the daily difference is minimal. Curaçao is also modernising its framework since 2024 (GCB) and narrowing the gap.',
+        },
+      },
+      {
+        question: {
+          fr: 'Pourquoi si peu de casinos MGA acceptent-ils encore les joueurs français ?',
+          en: 'Why do so few MGA casinos still accept French players?',
+        },
+        answer: {
+          fr: "Depuis le durcissement de la position française sur les opérateurs offshore (lois de 2022-2024 sur les transactions financières liées aux jeux d'argent non agréés), la plupart des opérateurs MGA ont choisi de restreindre proactivement le marché français pour éviter tout risque de sanction européenne. Seule une poignée (dont N1 Casino et Dublinbet) ont maintenu l'ouverture au FR, ce qui en fait aujourd'hui les quasi-seules options MGA accessibles.",
+          en: "Since the tightening of France's position on offshore operators (2022-2024 laws on financial transactions linked to unlicensed gambling), most MGA operators chose to proactively restrict the French market to avoid any European sanction risk. Only a handful (including N1 Casino and Dublinbet) maintained FR openness, making them today the near-only accessible MGA options.",
+        },
+      },
+    ],
+  },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // CASINO EXTRA — 20 ans d'activité, Extra Club, wager 30×
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'casino-extra',
+    whyLookElsewhere: {
+      fr: "Casino Extra est l'un des plus anciens opérateurs offshore FR encore actifs — 20 ans d'activité, programme Extra Club mature, wager 30× parmi les plus honnêtes du marché. Les frictions : design daté (interface 2010s), catalogue de jeux moins étoffé que les leaders modernes, pas d'acceptation crypto. Pour un joueur qui privilégie l'ergonomie moderne, un catalogue étendu ou la flexibilité crypto, Casino Extra montre son âge face à Lucky8, Casinozer ou Madnix.",
+      en: 'Casino Extra is one of the oldest FR offshore operators still active — 20 years of activity, mature Extra Club programme, 30× wager among the most honest on the market. Frictions: dated design (2010s interface), less extensive game catalogue than modern leaders, no crypto accepted. For a player prioritising modern ergonomics, an extensive catalogue or crypto flexibility, Casino Extra shows its age against Lucky8, Casinozer or Madnix.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez une interface et une expérience mobile modernes',
+          en: 'You want a modern interface and mobile experience',
+        },
+        body: {
+          fr: "L'interface de Casino Extra date des années 2010 et n'a pas été modernisée en profondeur depuis. Navigation mobile moins fluide, filtres de jeux limités, pas d'animations de transition. Pour un joueur habitué aux standards actuels (Casinozer, Madnix, Lucky8), le gap d'ergonomie est immédiatement sensible — c'est le premier reproche public récurrent sur Trustpilot.",
+          en: "Casino Extra's interface dates from the 2010s and hasn't been deeply modernised since. Less fluid mobile navigation, limited game filters, no transition animations. For a player used to current standards (Casinozer, Madnix, Lucky8), the ergonomics gap is immediately sensible — it's the first recurring public criticism on Trustpilot.",
+        },
+        recommendedSlugs: ['casinozer', 'madnix', 'lucky8'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un catalogue de jeux plus étoffé',
+          en: 'You want a more extensive game catalogue',
+        },
+        body: {
+          fr: 'Casino Extra propose environ 1 200 jeux — correct mais clairement inférieur aux leaders modernes : Madnix (3 047 jeux), Casinozer (5 000+), Lucky8 (1 800+). Les éditeurs récents (Hacksaw, Nolimit City, Push Gaming, Massive Studios) sont peu représentés, ce qui limite les nouveautés pour un joueur régulier.',
+          en: 'Casino Extra offers around 1,200 games — decent but clearly below modern leaders: Madnix (3,047 games), Casinozer (5,000+), Lucky8 (1,800+). Recent editors (Hacksaw, Nolimit City, Push Gaming, Massive Studios) are underrepresented, limiting novelties for a regular player.',
+        },
+        recommendedSlugs: ['casinozer', 'madnix'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez pouvoir déposer et retirer en cryptomonnaie',
+          en: 'You want to deposit and withdraw in cryptocurrency',
+        },
+        body: {
+          fr: "Casino Extra n'accepte pas la cryptomonnaie — uniquement VISA, Mastercard et PaySafeCard. Pour un joueur qui veut profiter des délais de retrait crypto (30 secondes à 30 minutes) ou de l'anonymat relatif avant KYC, c'est un refus structurel. Casinozer, Stake, BC.Game, Rollbit sont les alternatives naturelles.",
+          en: "Casino Extra doesn't accept cryptocurrency — only VISA, Mastercard and PaySafeCard. For a player wanting to benefit from crypto withdrawal times (30 seconds to 30 minutes) or relative pre-KYC anonymity, that's a structural refusal. Casinozer, Stake, BC.Game, Rollbit are the natural alternatives.",
+        },
+        recommendedSlugs: ['casinozer', 'stake', 'bc-game'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si vous valorisez un programme de fidélité mature et une approche 'opérateur éprouvé' plutôt que le dernier design tendance, Casino Extra garde un intérêt réel. L'Extra Club est l'un des programmes VIP les plus anciens du marché offshore FR (lancé il y a 15+ ans), avec des mécaniques bien rodées et un accompagnement VIP concret pour les comptes à volume. Le wager 30× sur le bonus est par ailleurs l'un des plus accessibles du marché — avantage mécanique sur un bonus à transformer.",
+      en: "If you value a mature loyalty programme and a 'tested operator' approach rather than the latest trendy design, Casino Extra keeps real value. Extra Club is one of the oldest VIP programmes on the FR offshore market (launched 15+ years ago), with well-oiled mechanics and concrete VIP support for high-volume accounts. The 30× wager on the bonus is also one of the most accessible on the market — mechanical advantage on a bonus to convert.",
+    },
+    faq: [
+      {
+        question: {
+          fr: "Les 20 ans de Casino Extra valent-ils la peine malgré l'interface datée ?",
+          en: "Are Casino Extra's 20 years worth it despite the dated interface?",
+        },
+        answer: {
+          fr: "Pour un joueur à profil VIP ou qui cherche une fiabilité éprouvée sur le long terme, oui. Casino Extra n'a jamais eu d'incident public significatif en 20 ans, ses retraits sont traités avec régularité, et l'Extra Club est un vrai programme VIP historique. Pour un nouveau joueur qui démarre sans historique et qui est sensible à l'UX, Lucky8 ou Casinozer offriront une expérience beaucoup plus confortable au quotidien.",
+          en: 'For a VIP-profile player or one seeking proven long-term reliability, yes. Casino Extra has never had a significant public incident in 20 years, its withdrawals are processed consistently, and Extra Club is a real historical VIP programme. For a new player starting without history and sensitive to UX, Lucky8 or Casinozer will offer a much more comfortable daily experience.',
+        },
+      },
+      {
+        question: {
+          fr: "L'Extra Club donne-t-il vraiment plus d'avantages que les programmes VIP récents ?",
+          en: 'Does Extra Club really give more advantages than recent VIP programmes?',
+        },
+        answer: {
+          fr: "Pas forcément en volume d'avantages, mais en stabilité et en prévisibilité oui. Les niveaux sont clairs, les règles n'ont pas changé depuis des années, et les comptes historiques haut niveau bénéficient d'un accompagnement personnalisé. Les programmes récents (Casinozer Cyber-City, Madnix missions) sont plus généreux sur le cashback nominal mais moins stables dans leurs règles. Deux philosophies différentes — Casino Extra joue la régularité.",
+          en: "Not necessarily in advantage volume, but in stability and predictability yes. Levels are clear, rules haven't changed in years, and high-level historical accounts benefit from personalised support. Recent programmes (Casinozer Cyber-City, Madnix missions) are more generous on nominal cashback but less stable in their rules. Two different philosophies — Casino Extra plays consistency.",
+        },
+      },
+    ],
+  },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // VEGADREAM — support FR 24h, interface 100 % francophone
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'vegadream',
+    whyLookElsewhere: {
+      fr: 'Vegadream est le casino le mieux francisé du marché offshore — interface 100 % FR, support francophone 24h/24, promotions hebdomadaires régulières pensées pour le marché français. Les limites qui poussent à regarder ailleurs : catalogue de 1 800 jeux en dessous des leaders modernes, retraits CB mesurés à 48-72h (vs <24h chez Crésus), plafond de retrait hebdomadaire faible par rapport à la concurrence. Pour un joueur qui ne valorise pas spécifiquement la francisation maximale, ces trois frictions rendent la comparaison fréquemment défavorable.',
+      en: 'Vegadream is the best-frenchified casino on the offshore market — 100% FR interface, 24/7 French support, regular weekly promotions designed for the French market. Limits pushing to look elsewhere: 1,800-game catalogue below modern leaders, CB withdrawals measured at 48-72h (vs <24h at Crésus), low weekly withdrawal cap compared to competition. For a player not specifically valuing maximum frenchification, these three frictions make comparisons frequently unfavourable.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez des retraits CB en moins de 24 heures',
+          en: 'You want CB withdrawals in under 24 hours',
+        },
+        body: {
+          fr: "Vegadream traite les retraits par carte bancaire en 48 à 72 heures — c'est dans la fourchette standard du marché mais clairement en dessous de Crésus (< 24 h testé 3 fois, CB incluse) ou de Casinozer (24 h standards). Si la vitesse de retrait fiat est un critère pour vous, Vegadream n'est pas optimal.",
+          en: "Vegadream processes bank card withdrawals in 48 to 72 hours — within market standard but clearly below Crésus (<24h tested 3 times, CB included) or Casinozer (24h standard). If fiat withdrawal speed matters to you, Vegadream isn't optimal.",
+        },
+        recommendedSlugs: ['cresus', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un catalogue de jeux plus large',
+          en: 'You want a wider game catalogue',
+        },
+        body: {
+          fr: 'Les 1 800 jeux de Vegadream sont dans la moyenne basse du marché offshore FR actuel — correct pour un joueur occasionnel, limité pour un joueur régulier qui veut explorer les nouveautés Hacksaw ou Nolimit City. Madnix (3 047 jeux) et Casinozer (5 000+) offrent beaucoup plus de matière pour une session régulière.',
+          en: "Vegadream's 1,800 games are in the low average of the current FR offshore market — decent for a casual player, limited for a regular player wanting to explore Hacksaw or Nolimit City novelties. Madnix (3,047 games) and Casinozer (5,000+) offer much more material for a regular session.",
+        },
+        recommendedSlugs: ['madnix', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un plafond de retrait hebdomadaire élevé',
+          en: 'You want a high weekly withdrawal cap',
+        },
+        body: {
+          fr: 'Le plafond de retrait hebdomadaire de Vegadream est documenté comme faible par rapport à la concurrence — un joueur qui décroche un gain important se retrouve avec un retrait étalé sur plusieurs semaines. Wild Sultan (10 000 €/semaine), Casinozer VIP (250 000 €/mois sur les paliers hauts), Lucky8 VIP (plafond levé sur invitation) sont beaucoup plus adaptés aux gros gains.',
+          en: "Vegadream's weekly withdrawal cap is documented as low compared to competition — a player hitting a big win finds themselves with a withdrawal spread over several weeks. Wild Sultan (€10,000/week), Casinozer VIP (€250,000/month on high tiers), Lucky8 VIP (cap lifted on invitation) are much more suited to big wins.",
+        },
+        recommendedSlugs: ['wild-sultan', 'casinozer', 'lucky8'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si vous êtes un joueur qui ne maîtrise pas bien l'anglais et qui veut une expérience 100 % francophone (interface, support, mails transactionnels, promotions), Vegadream reste le meilleur choix du marché offshore. Son support FR 24h/24 est réellement opérationnel, pas juste 'disponible' — c'est l'un des rares opérateurs qui tient ce standard la nuit. Les promotions hebdomadaires sont également pensées pour le rythme français (week-end, jours fériés), ce que les leaders généralistes font moins systématiquement.",
+      en: "If you're a player not comfortable with English who wants a 100% French experience (interface, support, transactional emails, promotions), Vegadream remains the best choice on the offshore market. Its 24/7 FR support is really operational, not just 'available' — it's one of the rare operators meeting that standard at night. Weekly promotions are also designed for the French rhythm (weekend, holidays), which generalist leaders do less systematically.",
+    },
+    faq: [
+      {
+        question: {
+          fr: 'Le support 24h/24 de Vegadream est-il vraiment francophone à toutes les heures ?',
+          en: "Is Vegadream's 24/7 support really French-speaking at all hours?",
+        },
+        answer: {
+          fr: "Oui — c'est l'un des rares opérateurs offshore à tenir ce standard dans les faits. Les équipes sont réparties sur plusieurs fuseaux pour couvrir la nuit française avec des agents FR natifs. Le temps de réponse chat la nuit est légèrement plus long qu'en journée (5-10 minutes vs 2-3 minutes) mais reste raisonnable. Pour un joueur de nuit qui ne maîtrise pas l'anglais, c'est un vrai différenciateur structurel.",
+          en: "Yes — it's one of the rare offshore operators actually meeting that standard. Teams are spread across time zones to cover French night with native FR agents. Night chat response time is slightly longer than daytime (5-10 minutes vs 2-3 minutes) but remains reasonable. For a night player not mastering English, a real structural differentiator.",
+        },
+      },
+      {
+        question: {
+          fr: 'Vegadream traite-t-il plus vite les retraits crypto ?',
+          en: 'Does Vegadream process crypto withdrawals faster?',
+        },
+        answer: {
+          fr: 'Oui, les retraits BTC et PaySafeCard sont traités plus rapidement que les retraits CB — compter 12 à 24 heures en moyenne, contre 48-72h pour les cartes. Si la vitesse de retrait est critique, privilégier BTC. Mais Vegadream reste loin des crypto-first (Rollbit 30 secondes, Shuffle 5 min, Stake < 2h).',
+          en: 'Yes, BTC and PaySafeCard withdrawals are processed faster than CB — count 12 to 24 hours on average, versus 48-72h for cards. If withdrawal speed is critical, prioritise BTC. But Vegadream remains far from crypto-first (Rollbit 30 seconds, Shuffle 5 min, Stake <2h).',
+        },
+      },
+    ],
+  },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // TORTUGA CASINO — wager 30×, thème aventure, bonus sur plusieurs dépôts
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'tortuga',
+    whyLookElsewhere: {
+      fr: "Tortuga Casino joue la carte d'un wager parmi les plus bas du marché (30×) avec un bonus de bienvenue de 750 € + 30 tours réparti sur plusieurs dépôts — un format honnête pour un joueur qui veut étirer sa bankroll d'inscription. Les frictions : seulement 2 méthodes de paiement classiques (VISA, Mastercard — pas de crypto, pas d'e-wallet), catalogue de 1 200 jeux en dessous des leaders, support par e-mail uniquement sans chat live. Pour un joueur habitué aux standards modernes, ces trois limites poussent naturellement à comparer avec Lucky8 ou Casinozer.",
+      en: 'Tortuga Casino plays the card of one of the lowest wagers on the market (30×) with a welcome bonus of €750 + 30 spins spread over several deposits — an honest format for a player wanting to stretch sign-up bankroll. Frictions: only 2 classic payment methods (VISA, Mastercard — no crypto, no e-wallet), 1,200-game catalogue below leaders, email-only support without live chat. For a player used to modern standards, these three limits naturally push to compare with Lucky8 or Casinozer.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez un support client par chat live',
+          en: 'You want live chat customer support',
+        },
+        body: {
+          fr: "Tortuga Casino ne propose pas de chat live — uniquement un support par e-mail avec un délai de réponse de quelques heures. Pour une question urgente (retrait bloqué, bonus non crédité, problème KYC), c'est une vraie contrainte. Lucky8 (chat FR 7j/7 testé 2 min), Crésus (idem), Casinozer (idem) répondent en temps réel.",
+          en: "Tortuga Casino doesn't offer live chat — only email support with a response delay of several hours. For an urgent question (blocked withdrawal, non-credited bonus, KYC problem), a real constraint. Lucky8 (FR 7-day chat tested 2 min), Crésus (same), Casinozer (same) respond in real time.",
+        },
+        recommendedSlugs: ['lucky8', 'cresus', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez plus de méthodes de paiement',
+          en: 'You want more payment methods',
+        },
+        body: {
+          fr: "Tortuga n'accepte que VISA et Mastercard — pas de PaySafeCard, pas de Skrill, pas de Neteller, pas de crypto. Pour un joueur qui n'a pas de carte bancaire classique ou qui veut la flexibilité e-wallet/crypto, l'inscription est bloquée. C'est l'une des gammes de paiement les plus étroites de notre catalogue.",
+          en: 'Tortuga accepts only VISA and Mastercard — no PaySafeCard, no Skrill, no Neteller, no crypto. For a player without a classic bank card or wanting e-wallet/crypto flexibility, registration is blocked. One of the narrowest payment ranges in our catalogue.',
+        },
+        recommendedSlugs: ['casinozer', 'lucky8'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un catalogue de jeux plus large',
+          en: 'You want a wider game catalogue',
+        },
+        body: {
+          fr: 'Les 1 200 jeux de Tortuga sont dans le bas du marché offshore FR — suffisants pour un joueur occasionnel qui ne cherche pas la nouveauté, limités pour un joueur régulier. Casinozer (5 000+), Madnix (3 047), Lucky8 (1 800+) offrent plus de matière pour les sessions prolongées.',
+          en: "Tortuga's 1,200 games are at the low end of the FR offshore market — enough for a casual player not chasing novelty, limited for a regular player. Casinozer (5,000+), Madnix (3,047), Lucky8 (1,800+) offer more material for extended sessions.",
+        },
+        recommendedSlugs: ['casinozer', 'madnix', 'lucky8'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si vous valorisez un wager honnête avant tout et que vous aimez un bonus étalé sur plusieurs dépôts (plutôt qu'une grosse somme à mettre d'un coup), Tortuga garde un vrai intérêt — c'est l'un des seuls opérateurs du top à proposer un bonus de 750 € réparti sur 3 à 4 dépôts avec wager 30×. Format idéal pour un joueur prudent qui ne veut pas engager toute sa bankroll d'un coup. Le thème aventure est par ailleurs original et cohérent, ce qui change de l'esthétique néon-flashy standard du secteur.",
+      en: 'If you value an honest wager above all and like a bonus spread over several deposits (rather than a large amount to put down at once), Tortuga keeps real value — one of the only top operators offering a €750 bonus split over 3-4 deposits with 30× wager. Ideal format for a cautious player not wanting to commit their whole bankroll at once. The adventure theme is also original and coherent, changing from the standard neon-flashy aesthetic of the sector.',
+    },
+    faq: [
+      {
+        question: {
+          fr: 'Le bonus de 750 € sur plusieurs dépôts est-il vraiment avantageux ?',
+          en: 'Is the €750 bonus split over several deposits really advantageous?',
+        },
+        answer: {
+          fr: "Oui pour un joueur qui gère sa bankroll prudemment. Déposer 50 € puis profiter d'un premier bonus, évaluer l'opérateur, décider si on continue — c'est mécaniquement moins risqué qu'un premier dépôt de 200 € pour maximiser le bonus. Le wager 30× sur chaque tranche reste parmi les plus accessibles du marché. L'inconvénient : il faut s'engager sur plusieurs dépôts pour toucher les 750 €, alors qu'un bonus 100 % jusqu'à 200 € chez Crésus se touche en un dépôt.",
+          en: 'Yes for a player managing bankroll carefully. Depositing €50 then enjoying a first bonus, evaluating the operator, deciding whether to continue — mechanically less risky than a first deposit of €200 to maximise the bonus. 30× wager on each tranche remains among the most accessible on the market. Downside: you need to commit over several deposits to touch the €750, while a 100% bonus up to €200 at Crésus is touched in one deposit.',
+        },
+      },
+      {
+        question: {
+          fr: "Puis-je utiliser Tortuga si je n'ai qu'une carte Revolut ou N26 ?",
+          en: 'Can I use Tortuga if I only have a Revolut or N26 card?',
+        },
+        answer: {
+          fr: "Techniquement oui — les cartes Revolut, N26, Boursorama ou autres néobanques émises sur réseau VISA ou Mastercard sont acceptées comme n'importe quelle carte classique. En pratique, certaines néobanques (notamment Revolut) bloquent par défaut les transactions vers les opérateurs de jeux : il faut activer manuellement les 'paiements liés au jeu' dans l'app. Vérifier ce paramètre avant de tenter un dépôt.",
+          en: "Technically yes — Revolut, N26, Boursorama or other neobank cards issued on VISA or Mastercard networks are accepted like any classic card. In practice, some neobanks (notably Revolut) block transactions to gambling operators by default: you need to manually activate 'gambling-related payments' in the app. Check this setting before attempting a deposit.",
+        },
+      },
+    ],
+  },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // BANZAI SLOTS — tournois slots quotidiens, exclusivités
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'banzai-slots',
+    whyLookElsewhere: {
+      fr: 'Banzai Slots est spécifiquement positionné sur les amateurs de machines à sous : tournois quotidiens avec cagnotte, slots exclusifs introuvables ailleurs, dépôt minimum faible (15 €). Les frictions sont claires pour un profil non-slots : wager 40× dans la fourchette haute, pas de cryptomonnaie, catalogue live casino limité par rapport aux généralistes. Pour un joueur qui veut une offre équilibrée slots + live + table, Banzai Slots est trop spécialisé — il faut regarder les généralistes.',
+      en: 'Banzai Slots is specifically positioned on slots enthusiasts: daily tournaments with jackpots, exclusive slots found nowhere else, low minimum deposit (€15). Frictions are clear for a non-slots profile: 40× wager in the high range, no cryptocurrency, limited live casino catalogue compared to generalists. For a player wanting a balanced slots + live + table offer, Banzai Slots is too specialised — look at generalists.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous jouez principalement au live casino ou aux jeux de table',
+          en: 'You mainly play live casino or table games',
+        },
+        body: {
+          fr: "Banzai Slots est centré sur les machines à sous — le catalogue live (blackjack, roulette, baccarat en direct) est limité à l'essentiel, et les jeux de table hors live sont peu représentés. Si votre session type est 50 % blackjack en direct ou roulette européenne, Casinozer (340 tables live), Dublinbet (spécialiste blackjack live) ou Lucky8 offrent beaucoup plus de matière.",
+          en: 'Banzai Slots centres on slots — the live catalogue (blackjack, roulette, baccarat live) is limited to the essentials, and non-live table games are underrepresented. If your typical session is 50% live blackjack or European roulette, Casinozer (340 live tables), Dublinbet (live blackjack specialist) or Lucky8 offer much more material.',
+        },
+        recommendedSlugs: ['casinozer', 'dublinbet', 'lucky8'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un wager plus accessible',
+          en: 'You want a more accessible wager',
+        },
+        body: {
+          fr: "Le wager 40× sur le bonus de 250 € oblige à rouler 10 000 € de mises. Lucky8 (35× sur 100 € = 3 500 €), Crésus (35× sur 200 € = 7 000 €), Tortuga (30× sur chaque tranche) sont mécaniquement plus faciles à transformer. Si vous ne jouez pas suffisamment de volume slots pour amortir ce wager, Banzai n'est pas optimal.",
+          en: "The 40× wager on the €250 bonus forces rolling €10,000 of wagers. Lucky8 (35× on €100 = €3,500), Crésus (35× on €200 = €7,000), Tortuga (30× per tranche) are mechanically easier to convert. If you don't play enough slot volume to amortise this wager, Banzai isn't optimal.",
+        },
+        recommendedSlugs: ['lucky8', 'cresus', 'tortuga'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez pouvoir déposer et retirer en cryptomonnaie',
+          en: 'You want to deposit and withdraw in cryptocurrency',
+        },
+        body: {
+          fr: "Banzai Slots n'accepte pas la cryptomonnaie — uniquement VISA, Mastercard et Skrill. Pour un joueur qui vise les délais de retrait crypto ou l'anonymat relatif avant KYC, c'est un refus structurel. Casinozer, Stake, BC.Game, Rollbit sont les alternatives naturelles.",
+          en: "Banzai Slots doesn't accept cryptocurrency — only VISA, Mastercard and Skrill. For a player targeting crypto withdrawal times or relative pre-KYC anonymity, structural refusal. Casinozer, Stake, BC.Game, Rollbit are natural alternatives.",
+        },
+        recommendedSlugs: ['casinozer', 'stake', 'bc-game'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si vous êtes principalement un joueur de machines à sous et que vous aimez l'aspect compétitif des tournois quotidiens avec cagnotte partagée, Banzai Slots a un vrai intérêt différentiel. C'est l'un des rares opérateurs du marché offshore FR à organiser un tournoi slots quotidien avec classement et prize pool — format qui engage fortement. Les slots exclusifs (développées en partenariat ou en exclusivité temporaire avec des studios comme Hacksaw ou Nolimit City) ajoutent de la nouveauté que vous ne trouverez pas chez les généralistes.",
+      en: "If you're primarily a slots player and you like the competitive aspect of daily tournaments with shared jackpot, Banzai Slots has real differential value. One of the rare FR offshore operators organising a daily slots tournament with ranking and prize pool — format strongly engaging. Exclusive slots (developed in partnership or temporary exclusivity with studios like Hacksaw or Nolimit City) add novelty you won't find at generalists.",
+    },
+    faq: [
+      {
+        question: {
+          fr: 'Les tournois slots quotidiens de Banzai sont-ils accessibles aux petits dépôts ?',
+          en: "Are Banzai's daily slot tournaments accessible to small deposits?",
+        },
+        answer: {
+          fr: "Oui — le ticket d'entrée est généralement une mise minimale par spin (souvent 0,20 à 1 €) sur les slots partenaires du tournoi. Pas de frais d'inscription supplémentaire. Le classement est établi sur le ratio gain/mise, ce qui rend les tournois théoriquement équitables entre petits et gros budgets. En pratique, les gros volumes ont statistiquement plus de chances de toucher un gros multiplicateur, mais un petit joueur chanceux peut remporter une position gagnante en quelques spins.",
+          en: 'Yes — entry ticket is generally a minimum bet per spin (often €0.20 to €1) on tournament partner slots. No additional entry fee. Ranking is based on gain/wager ratio, making tournaments theoretically fair between small and big budgets. In practice, big volumes statistically have more chance to hit a big multiplier, but a lucky small player can win a winning position in a few spins.',
+        },
+      },
+      {
+        question: {
+          fr: 'Les slots exclusifs de Banzai sont-elles vraiment uniques ?',
+          en: "Are Banzai's exclusive slots really unique?",
+        },
+        answer: {
+          fr: "Partiellement — certaines sont de vraies exclusivités (développées en partenariat avec un studio pour un lancement sur Banzai avant diffusion plus large), d'autres sont des titres standards réétiquetés. Le site communique sur les exclusivités réelles. Pour un collectionneur de titres qui aime tester tout ce qui sort, c'est un vrai plus différentiel sur le marché offshore FR.",
+          en: 'Partially — some are true exclusives (developed in partnership with a studio for a Banzai launch before wider distribution), others are relabelled standard titles. The site communicates on real exclusives. For a title collector who likes testing everything that comes out, a real differential plus on the FR offshore market.',
+        },
+      },
+    ],
+  },
 ]
 
 /** Map slug → enriched alternatives content for O(1) lookup. */
