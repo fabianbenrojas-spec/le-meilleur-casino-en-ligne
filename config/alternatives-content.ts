@@ -1408,6 +1408,222 @@ const entries: AlternativesContent[] = [
       },
     ],
   },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // MAGICAL SPIN — plus gros package de bienvenue (1 000 € sur 4 dépôts), VIP FR
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'magical-spin',
+    whyLookElsewhere: {
+      fr: "Magical Spin joue la carte du bonus XXL — 1 000 € répartis sur 4 dépôts avec wager 35×, et un gestionnaire VIP francophone personnel. Les frictions : le bonus réparti sur plusieurs dépôts n'est atteignable qu'après un engagement financier significatif, l'interface commence à montrer son âge, les retraits CB prennent 48-72h, et la gamme de paiements est limitée (VISA, Mastercard, PaySafeCard — pas de crypto, pas d'e-wallet). Pour un joueur qui ne vise pas spécifiquement le gros bonus cumulable, d'autres opérateurs offrent un meilleur confort d'usage.",
+      en: 'Magical Spin plays the XXL bonus card — €1,000 split over 4 deposits with 35× wager, plus a personal French-speaking VIP manager. Frictions: the multi-deposit bonus is only reachable after significant financial engagement, the interface is starting to show its age, CB withdrawals take 48-72h, and the payment range is limited (VISA, Mastercard, PaySafeCard — no crypto, no e-wallet). For a player not specifically aiming for the cumulative big bonus, other operators offer better usage comfort.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez un bonus atteignable sur un seul dépôt',
+          en: 'You want a bonus reachable on a single deposit',
+        },
+        body: {
+          fr: "Le format Magical Spin répartit le bonus de 1 000 € sur 4 dépôts successifs — vous ne touchez le plafond qu'après un engagement financier cumulé significatif. Pour un joueur qui préfère maximiser son bonus en un seul dépôt et évaluer rapidement l'opérateur, Crésus (200 € dès 20 € déposés, wager 35×) ou Lucky8 (100 € + 100 tours sur premier dépôt, wager 35×) sont plus prévisibles.",
+          en: 'The Magical Spin format splits the €1,000 bonus over 4 successive deposits — you only reach the cap after significant cumulative financial engagement. For a player preferring to maximise bonus on a single deposit and quickly evaluate the operator, Crésus (€200 from €20 deposited, 35× wager) or Lucky8 (€100 + 100 spins on first deposit, 35× wager) are more predictable.',
+        },
+        recommendedSlugs: ['cresus', 'lucky8', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez pouvoir déposer en crypto ou e-wallet',
+          en: 'You want to deposit in crypto or e-wallet',
+        },
+        body: {
+          fr: 'Magical Spin accepte uniquement VISA, Mastercard et PaySafeCard — pas de cryptomonnaie, pas de Skrill, pas de Neteller. Pour un joueur qui veut la flexibilité e-wallet ou les délais de retrait crypto rapides, Casinozer (gamme la plus large : VISA, MC, Skrill, Neteller, Apple Pay, BTC, ETH, USDT) ou les crypto-first (Stake, BC.Game, Rollbit) sont les alternatives naturelles.',
+          en: 'Magical Spin accepts only VISA, Mastercard and PaySafeCard — no cryptocurrency, no Skrill, no Neteller. For a player wanting e-wallet flexibility or fast crypto withdrawal times, Casinozer (widest range: VISA, MC, Skrill, Neteller, Apple Pay, BTC, ETH, USDT) or crypto-first (Stake, BC.Game, Rollbit) are natural alternatives.',
+        },
+        recommendedSlugs: ['casinozer', 'stake', 'bc-game'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez des retraits CB en moins de 24 heures',
+          en: 'You want CB withdrawals in under 24 hours',
+        },
+        body: {
+          fr: 'Magical Spin traite les retraits CB en 48-72h — dans la moyenne du marché mais clairement en dessous de Crésus (< 24h testé 3 fois, CB incluse). Si la vitesse de retrait fiat est votre critère central, Crésus reste le benchmark du segment, Casinozer suit avec 24h standards.',
+          en: 'Magical Spin processes CB withdrawals in 48-72h — market average but clearly below Crésus (<24h tested 3 times, CB included). If fiat withdrawal speed is your central criterion, Crésus remains the benchmark of the segment, Casinozer follows with 24h standards.',
+        },
+        recommendedSlugs: ['cresus', 'casinozer'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si vous êtes un joueur à profil VIP ou grand bankroll qui prévoit de faire plusieurs dépôts dans la durée, Magical Spin garde un intérêt réel — c'est l'un des rares opérateurs du marché offshore FR à proposer 1 000 € de bonus cumulable avec un gestionnaire VIP francophone personnel dès les paliers moyens. Le suivi personnalisé en français est un vrai différenciateur par rapport aux VIP automatisés des concurrents. Pour un joueur qui mise 2 000 € + par mois, le format cumulable sur 4 dépôts devient mécaniquement plus avantageux qu'un bonus unique de 200-300 €.",
+      en: "If you're a VIP-profile or big-bankroll player planning multiple deposits over time, Magical Spin keeps real value — one of the rare FR offshore operators offering €1,000 cumulative bonus with a personal French-speaking VIP manager from mid-tiers. Personalised French follow-up is a real differentiator vs automated competitor VIPs. For a player wagering €2,000+ monthly, the cumulative 4-deposit format becomes mechanically more advantageous than a single €200-300 bonus.",
+    },
+    faq: [
+      {
+        question: {
+          fr: 'Le bonus de 1 000 € sur 4 dépôts est-il vraiment avantageux ?',
+          en: 'Is the €1,000 bonus over 4 deposits really advantageous?',
+        },
+        answer: {
+          fr: "Mécaniquement, oui, dès que votre engagement dépasse ~800 € cumulés. Les 4 tranches typiques montent progressivement (100 %, 50 %, 50 %, 100 %) avec des plafonds croissants. Pour un joueur qui compte faire plusieurs dépôts dans tous les cas, le cumul final de 1 000 € dépasse largement les bonus uniques de 200-300 € des concurrents directs. Inconvénient : il faut s'engager dans la durée, pas d'évaluation rapide possible sur un premier dépôt test.",
+          en: 'Mechanically yes, once your engagement exceeds ~€800 cumulatively. The 4 typical tranches scale progressively (100%, 50%, 50%, 100%) with growing caps. For a player planning multiple deposits anyway, the final €1,000 cumulative largely exceeds the single €200-300 bonuses of direct competitors. Downside: you need to engage over time, no quick evaluation possible on a first test deposit.',
+        },
+      },
+      {
+        question: {
+          fr: 'Le gestionnaire VIP francophone est-il accessible dès le départ ?',
+          en: 'Is the French VIP manager accessible from the start?',
+        },
+        answer: {
+          fr: "Non — le gestionnaire VIP dédié est attribué à partir d'un certain palier atteint dans le programme de fidélité (généralement après quelques semaines d'activité régulière). À l'inscription, vous bénéficiez du support standard. L'accompagnement personnalisé est l'un des mieux évalués du marché offshore FR, mais il faut atteindre le palier pour en bénéficier.",
+          en: 'No — the dedicated VIP manager is assigned from a certain tier reached in the loyalty programme (generally after several weeks of regular activity). At sign-up, you benefit from standard support. The personalised follow-up is one of the best-rated on the FR offshore market, but you need to reach the tier to benefit.',
+        },
+      },
+    ],
+  },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // MYSTAKE — hybride casino + sport, large gamme de paiements et cryptos
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'mystake',
+    whyLookElsewhere: {
+      fr: "MyStake se distingue par son format hybride casino + paris sportifs sous une seule licence (Curaçao Gaming Control Board), un bonus de 1 500 € au choix (casino ou sport), et une gamme de paiements très large (15 méthodes incluant BTC, ETH, USDT, LTC, XRP, DASH, XMR, Jeton). Les frictions : wager effectif x60 sur le combiné dépôt + bonus, ce qui est particulièrement élevé par rapport au segment, catalogue qui dilue l'attention entre casino et sport, support anglophone principal avec FR secondaire. Pour un joueur casino pur, d'autres opérateurs sont plus optimisés.",
+      en: 'MyStake stands out with its hybrid casino + sports betting format under a single licence (Curaçao Gaming Control Board), a €1,500 bonus at choice (casino or sport), and a very wide payment range (15 methods including BTC, ETH, USDT, LTC, XRP, DASH, XMR, Jeton). Frictions: x60 effective wager on the deposit + bonus combo, particularly high vs the segment, catalogue that dilutes attention between casino and sport, English-first support with secondary FR. For a pure casino player, other operators are more optimised.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez un wager effectif plus accessible',
+          en: 'You want a more accessible effective wager',
+        },
+        body: {
+          fr: 'Le wager MyStake calculé sur dépôt + bonus (x60 effectif) est parmi les plus élevés du marché — pour un dépôt de 100 € et un bonus de 100 €, cela représente 12 000 € de mises à rouler. Les wagers classiques sur bonus seul (x35 chez Crésus, Lucky8, Casinozer) imposent 3 500 à 7 000 € — bien plus réaliste à transformer.',
+          en: "The MyStake wager calculated on deposit + bonus (x60 effective) is among the highest on the market — for a €100 deposit and €100 bonus, that's €12,000 of wagers to roll. Classic bonus-only wagers (x35 at Crésus, Lucky8, Casinozer) impose €3,500 to €7,000 — much more realistic to convert.",
+        },
+        recommendedSlugs: ['cresus', 'lucky8', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous êtes un joueur casino pur sans intérêt pour les paris sportifs',
+          en: "You're a pure casino player without interest in sports betting",
+        },
+        body: {
+          fr: "MyStake investit dans son infrastructure hybride casino + sport — budget R&D, interface, support, marketing sont partagés entre les deux verticales. Pour un joueur exclusivement casino, cette dilution structurelle rend l'expérience moins fine qu'un opérateur spécialisé casino pur. Crésus, Lucky8 et Madnix concentrent tous leurs efforts sur le casino et offrent une expérience plus aboutie.",
+          en: 'MyStake invests in its hybrid casino + sport infrastructure — R&D, interface, support, marketing budgets shared between both verticals. For an exclusively casino player, this structural dilution makes the experience less refined than a pure-casino specialised operator. Crésus, Lucky8 and Madnix concentrate all efforts on casino and offer a more accomplished experience.',
+        },
+        recommendedSlugs: ['cresus', 'lucky8', 'madnix'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un support francophone dominant',
+          en: 'You want a dominant French-speaking support',
+        },
+        body: {
+          fr: 'MyStake opère principalement en anglais — le support FR est disponible mais secondaire, avec un volume de réponses limité. Pour un joueur francophone, les réponses les plus précises viennent en anglais. Crésus (chat FR 7j/7 testé 2 min), Lucky8 (idem), Casinozer (idem), Vegadream (FR 24h/24) offrent une couverture francophone dominante et éprouvée.',
+          en: 'MyStake operates primarily in English — FR support is available but secondary, with limited response volume. For a French-speaking player, the most precise answers come in English. Crésus (FR 7-day chat tested 2 min), Lucky8 (same), Casinozer (same), Vegadream (FR 24/7) offer dominant and proven French coverage.',
+        },
+        recommendedSlugs: ['cresus', 'lucky8', 'vegadream'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si vous êtes un joueur hybride casino + paris sportifs qui veut un compte unique couvrant les deux verticales, MyStake a un vrai intérêt différentiel — c'est l'un des rares opérateurs à proposer un bonus au choix (casino ou sport) sous une licence unique avec un même solde. La gamme de 15 méthodes de paiement incluant Monero (XMR) et Jeton est également la plus complète du marché offshore FR pour un profil crypto-sport. Le wager x30 casino (vs x60 effectif sur dépôt + bonus) devient acceptable si vous profitez du double usage.",
+      en: "If you're a hybrid casino + sports betting player wanting a single account covering both verticals, MyStake has real differential value — one of the rare operators to offer a bonus at choice (casino or sport) under a single licence with the same balance. The 15-payment-method range including Monero (XMR) and Jeton is also the most comprehensive on the FR offshore market for a crypto-sport profile. The x30 casino wager (vs x60 effective on deposit + bonus) becomes acceptable if you benefit from dual usage.",
+    },
+    faq: [
+      {
+        question: {
+          fr: 'Le bonus de 1 500 € est-il vraiment au choix casino ou sport ?',
+          en: 'Is the €1,500 bonus really at choice casino or sport?',
+        },
+        answer: {
+          fr: "Oui — vous choisissez à l'inscription (ou au premier dépôt) sur quelle verticale appliquer le bonus. L'offre casino a un wager x30 sur le bonus, l'offre sport un wager x10 sur le bonus. Le wager effectif sur dépôt + bonus (x60) s'applique spécifiquement à certaines conditions — bien lire les CGU avant d'activer l'offre. Pour un joueur hybride qui compte utiliser les deux verticales, le choix peut évoluer : commencer par le bonus le plus facile à transformer selon votre volume prévu.",
+          en: 'Yes — you choose at sign-up (or first deposit) which vertical to apply the bonus to. Casino offer has x30 wager on bonus, sport offer x10 wager on bonus. The effective wager on deposit + bonus (x60) applies specifically to certain conditions — read T&Cs carefully before activating. For a hybrid player using both verticals, the choice can evolve: start with the easiest bonus to transform based on your expected volume.',
+        },
+      },
+      {
+        question: {
+          fr: 'Puis-je déposer en Monero (XMR) chez MyStake ?',
+          en: 'Can I deposit in Monero (XMR) at MyStake?',
+        },
+        answer: {
+          fr: "Oui — MyStake est l'un des rares opérateurs du marché offshore FR à accepter Monero (XMR), principalement pour les joueurs qui privilégient l'anonymat structurel de cette crypto (transactions non traçables sur blockchain publique). Attention : le dépôt en XMR demande une maîtrise du wallet Monero et une conversion en euro effectuée en interne par l'opérateur au taux en vigueur. Pour un joueur crypto grand public, BTC/ETH/USDT restent plus pratiques.",
+          en: "Yes — MyStake is one of the rare FR offshore operators accepting Monero (XMR), mainly for players prioritising this crypto's structural anonymity (transactions non-traceable on public blockchain). Caution: XMR deposit requires mastery of the Monero wallet and conversion to euro done internally by the operator at prevailing rate. For a mainstream crypto player, BTC/ETH/USDT remain more practical.",
+        },
+      },
+    ],
+  },
+
+  // ═══════════════════════════════════════════════════════════════════════════
+  // BITCOIN PENGUIN — crypto-only anonyme, large sélection d'altcoins
+  // ═══════════════════════════════════════════════════════════════════════════
+  {
+    slug: 'bitcoin-penguin',
+    whyLookElsewhere: {
+      fr: "BitcoinPenguin assume un modèle crypto-only pur : pas de monnaies fiat, 4 cryptos acceptées (BTC, LTC, ETH, DOGE), aucun KYC obligatoire, RTP affiché élevé (96,8 %). Les frictions sont réelles : wager 50× très élevé (le plus haut du marché offshore FR), support francophone très limité, interface principalement anglophone, catalogue de 1 000 jeux en dessous des leaders. Pour un joueur francophone qui n'a pas une raison explicite de privilégier l'anonymat crypto maximal, les alternatives offrent un meilleur confort.",
+      en: 'BitcoinPenguin owns a pure crypto-only model: no fiat currencies, 4 cryptos accepted (BTC, LTC, ETH, DOGE), no mandatory KYC, high displayed RTP (96.8%). Frictions are real: 50× wager very high (highest on the FR offshore market), very limited French support, mainly English interface, 1,000-game catalogue below leaders. For a French-speaking player without an explicit reason to prioritise maximum crypto anonymity, alternatives offer better comfort.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez un wager beaucoup plus accessible',
+          en: 'You want a much more accessible wager',
+        },
+        body: {
+          fr: 'Le wager 50× de BitcoinPenguin est le plus élevé du marché offshore FR. Sur un bonus de 150 €, cela représente 7 500 € de mises à rouler — effectif particulièrement contraignant pour une offre nominale modeste. Les wagers standards du segment crypto sont bien plus accessibles : Stake sans bonus mais Daily Races, Shuffle rakeback 10 % continu, BC.Game bonus étalé avec wager 40×.',
+          en: "BitcoinPenguin's 50× wager is the highest on the FR offshore market. On a €150 bonus, that's €7,500 of wagers to roll — particularly constraining for a modest nominal offer. Standard crypto segment wagers are much more accessible: Stake with no bonus but Daily Races, Shuffle with continuous 10% rakeback, BC.Game with spread bonus and 40× wager.",
+        },
+        recommendedSlugs: ['stake', 'shuffle', 'bc-game'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un support francophone pleinement opérationnel',
+          en: 'You want a fully operational French support',
+        },
+        body: {
+          fr: "BitcoinPenguin opère principalement en anglais avec un support francophone très limité — pour un joueur FR qui ne maîtrise pas l'anglais technique crypto, c'est un vrai frein structurel. Stake tient un chat FR 24/7 testé sous 2 minutes, BC.Game propose une interface FR traduite. Côté fiat/hybride, Crésus, Lucky8 ou Casinozer offrent un support FR 7j/7 dominant.",
+          en: 'BitcoinPenguin operates primarily in English with very limited French support — for a FR player not mastering technical English crypto, a real structural friction. Stake maintains an FR chat 24/7 tested under 2 minutes, BC.Game offers a translated FR interface. On fiat/hybrid, Crésus, Lucky8 or Casinozer offer dominant 7-day FR support.',
+        },
+        recommendedSlugs: ['stake', 'cresus', 'lucky8'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un catalogue de jeux beaucoup plus large',
+          en: 'You want a much wider game catalogue',
+        },
+        body: {
+          fr: 'Les 1 000 jeux de BitcoinPenguin sont en bas du marché — limités même pour un opérateur crypto. BC.Game dépasse 8 000 jeux, Casinozer 5 000+, Stake ajoute ses Originals de référence. Pour un joueur régulier qui veut explorer un catalogue étendu, BitcoinPenguin montre rapidement ses limites.',
+          en: "BitcoinPenguin's 1,000 games are at the bottom of the market — limited even for a crypto operator. BC.Game exceeds 8,000 games, Casinozer 5,000+, Stake adds its reference Originals. For a regular player wanting to explore an extensive catalogue, BitcoinPenguin shows its limits quickly.",
+        },
+        recommendedSlugs: ['bc-game', 'casinozer', 'stake'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si vous êtes un joueur crypto anglophone qui privilégie l'anonymat structurel maximal avant toute autre considération, BitcoinPenguin garde un intérêt réel — c'est l'un des rares opérateurs du catalogue à ne demander aucun KYC pour les retraits (dans les limites du cadre offshore), avec un RTP affiché parmi les plus élevés du marché (96,8 %). Le format crypto-only pur, sans monnaie fiat du tout, évite toute conversion et simplifie l'expérience pour un détenteur de BTC/LTC/ETH/DOGE qui veut jouer sans ouvrir un compte bancaire traçable.",
+      en: "If you're an English-speaking crypto player prioritising maximum structural anonymity above any other consideration, BitcoinPenguin keeps real value — one of the rare operators in the catalogue demanding no KYC for withdrawals (within offshore framework limits), with displayed RTP among the highest on the market (96.8%). The pure crypto-only format, with no fiat currency at all, avoids conversion and simplifies the experience for a BTC/LTC/ETH/DOGE holder wanting to play without opening a traceable bank account.",
+    },
+    faq: [
+      {
+        question: {
+          fr: 'BitcoinPenguin est-il vraiment sans KYC pour tous les retraits ?',
+          en: 'Is BitcoinPenguin really KYC-free for all withdrawals?',
+        },
+        answer: {
+          fr: "Dans les faits oui, aucun KYC n'est demandé par défaut pour les retraits crypto classiques. Dans le cadre offshore Curaçao, l'opérateur peut ponctuellement demander une vérification sur un retrait particulièrement important ou en cas de comportement jugé atypique (anti-blanchiment). Pour un joueur régulier avec des volumes standards, l'anonymat est effectif. C'est l'un des rares opérateurs du catalogue à tenir ce standard, aux côtés de Stake (KYC différé jusqu'à 2 BTC) et BC.Game (jusqu'à 3 BTC).",
+          en: 'In practice yes, no KYC is requested by default for classic crypto withdrawals. Within the Curaçao offshore framework, the operator can occasionally request verification on a particularly large withdrawal or in case of behaviour deemed atypical (anti-money-laundering). For a regular player with standard volumes, anonymity is effective. One of the rare operators in the catalogue to hold this standard, alongside Stake (KYC deferred up to 2 BTC) and BC.Game (up to 3 BTC).',
+        },
+      },
+      {
+        question: {
+          fr: 'Le RTP de 96,8 % est-il vraiment supérieur à la moyenne ?',
+          en: 'Is the 96.8% RTP really above average?',
+        },
+        answer: {
+          fr: 'Oui, légèrement — la moyenne du marché offshore FR se situe autour de 95,5 à 96 % sur les slots. BitcoinPenguin se positionne dans la fourchette haute avec 96,8 % affiché, ce qui est le plus élevé de notre catalogue. À nuancer : le RTP affiché est une moyenne catalogue pondérée, pas une garantie sur chaque slot individuel. Un joueur qui optimise le RTP devra toujours filtrer sur les titres spécifiques (Blood Suckers 98 %, Mega Joker 99 % chez NetEnt).',
+          en: 'Yes, slightly — FR offshore market average is around 95.5 to 96% on slots. BitcoinPenguin positions in the high range with 96.8% displayed, the highest in our catalogue. To nuance: displayed RTP is a weighted catalogue average, not a guarantee on each individual slot. A player optimising RTP will always need to filter on specific titles (Blood Suckers 98%, Mega Joker 99% at NetEnt).',
+        },
+      },
+    ],
+  },
 ]
 
 /** Map slug → enriched alternatives content for O(1) lookup. */
