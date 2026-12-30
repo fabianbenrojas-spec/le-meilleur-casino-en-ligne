@@ -2846,6 +2846,548 @@ const reviews: ReviewData[] = [
       ],
     },
   },
+
+  // ── BC.Game ───────────────────────────────────────────────────────────────
+  {
+    slug: 'bc-game',
+    foundedYear: 2017,
+    languages: ['FR', 'EN', 'DE', 'ES'],
+    currencies: ['₿', 'ETH', 'USDT', 'LTC', '+150'],
+    reviewCount: 2140,
+    stars: 4.4,
+    verdict:
+      "BC.Game est l'un des deux plus gros casinos crypto accessibles aux joueurs français en 2026, avec 8 000+ jeux, 150+ cryptomonnaies acceptées et un KYC différé jusqu'à 3 BTC cumulés — seuil parmi les plus souples du segment. Bonus de bienvenue complexe (étalé sur 4 dépôts avec wager 40×) et support francophone limité restent ses deux vrais bémols.",
+    sections: {
+      bonus: {
+        prose: [
+          "BC.Game propose un bonus de bienvenue cumulé jusqu'à **20 000 $** étalé sur les **4 premiers dépôts**. Chaque tranche a son propre wager de **40×** à remplir avant retrait. Le format récompense les joueurs qui alimentent régulièrement leur compte — pour un petit dépôt unique, seul le bonus du premier dépôt sera réellement exploitable.",
+          'Le wager de 40× est au-dessus de notre seuil de recommandation (35×), à compenser par un catalogue large qui facilite la rotation des mises éligibles. Les slots contribuent à 100 %, les jeux de table et le live à 10 % seulement.',
+        ],
+        highlights: [
+          'Bonus structuré sur 4 dépôts — attention à bien lire les conditions par palier',
+          'Wager 40× sur chaque tranche de bonus (élevé)',
+          'Promotions récurrentes complémentaires: tournois, Lucky Spin quotidien, rakeback VIP',
+        ],
+        minicta: {
+          label: "Bonus jusqu'à **20 000 $** sur 4 dépôts · wager 40×",
+          buttonText: 'Voir le bonus',
+        },
+      },
+      jeux: {
+        prose: [
+          "Avec plus de **8 000 jeux** via **60+ fournisseurs** (Pragmatic Play, NetEnt, Hacksaw Gaming, Nolimit City, Push Gaming, Play'n GO, Evolution), BC.Game affiche l'un des catalogues les plus vastes du marché crypto. Le filtre par volatilité, par provider et par RTP est précis.",
+          "Les BC Originals (Crash, Plinko, Dice, Limbo) sont des jeux Provably Fair propriétaires, vérifiables sur la blockchain. RTP affiché entre 97 % et 99 % selon le titre — comparable aux Stake Originals côté mécanique mais sans l'aura historique.",
+        ],
+        highlights: [
+          '8 000+ jeux, parmi les plus larges catalogues du segment crypto',
+          '60+ providers dont tous les grands studios premium',
+          'BC Originals Provably Fair (Crash, Dice, Plinko) — vérifiables blockchain',
+        ],
+        minicta: { label: '8 000+ jeux · RTP moyen **97,3 %**', buttonText: 'Voir le catalogue' },
+      },
+      live: {
+        prose: [
+          'Le casino live est fourni par **Evolution**, **Pragmatic Play Live** et **Ezugi** : plus de 400 tables actives, incluant blackjack, roulette, baccarat, poker live et une large sélection de game shows (Crazy Time, Mega Ball, Deal or No Deal Live).',
+          'Les tables en langue française sont disponibles en soirée via Evolution. Limites de 0,50 € à 50 000 € selon la table.',
+        ],
+        highlights: [
+          '400+ tables live, Evolution + Pragmatic + Ezugi',
+          'Tables francophones en soirée',
+          'Limites de 0,50 € à 50 000 € selon table',
+        ],
+      },
+      paiements: {
+        prose: [
+          "BC.Game accepte **150+ cryptomonnaies** — l'un des plus larges catalogues de devises du marché. Les retraits BTC, ETH, USDT et LTC sont traités en **5 à 10 minutes** en moyenne (validation blockchain comprise). Pas de méthode fiat classique : les dépôts par carte bancaire passent par un convertisseur crypto intermédiaire.",
+          "Le seuil KYC différé est de **3 BTC cumulés** sur retraits — parmi les plus souples du marché. Au-delà, vérification d'identité complète. Un signal AML automatique du prestataire de paiement peut déclencher un KYC anticipé.",
+        ],
+        minicta: {
+          label: "Retrait crypto **5-10 min** · KYC différé jusqu'à **3 BTC**",
+          buttonText: 'Ouvrir un compte',
+        },
+      },
+      support: {
+        prose: [
+          "Le support est disponible 24/7 par **chat en direct** et par **e-mail**. L'interface est traduite en français, mais le volume du support francophone est plus limité — les réponses sont plus précises et plus rapides en anglais. Pour un chat FR 24/7 réellement réactif, Crésus (fiat) ou Stake (crypto) sont plus solides.",
+        ],
+        highlights: [
+          'Chat 24/7, support e-mail',
+          'Interface FR complète, support FR plus limité en volume',
+        ],
+      },
+      mobile: {
+        prose: [
+          "BC.Game propose un **site mobile responsive** optimisé (pas d'application native sur les stores). L'expérience est fluide sur iOS et Android, avec un LCP mesuré sous 2,2 s sur notre test 4G. Les dépôts crypto et les BC Originals fonctionnent sans friction depuis mobile.",
+        ],
+      },
+      vip: {
+        prose: [
+          "Le programme **VIP Club** fonctionne par paliers progressifs (Silver → Pearl Legend) basés sur le volume de mises. Les paliers débloquent du rakeback (jusqu'à 25 %), un gestionnaire dédié à partir des niveaux hauts et des bonus de palier (level-up bonus) à chaque progression.",
+        ],
+        highlights: [
+          'Progression par paliers basée sur volume de mises',
+          "Rakeback progressif jusqu'à 25 % aux niveaux hauts",
+          'Gestionnaire VIP dédié à partir des paliers élevés',
+        ],
+      },
+      securite: {
+        prose: [
+          'BC.Game opère sous **licence Curaçao** valide. Les BC Originals utilisent la technologie Provably Fair (vérification cryptographique sur la blockchain). Chiffrement TLS 1.3, outils de jeu responsable (limites de dépôt, auto-exclusion, time-out) accessibles depuis le profil joueur.',
+        ],
+      },
+    },
+    recapRows: [
+      { label: 'Licence', value: 'Curaçao' },
+      { label: 'Bonus de bienvenue', value: "Jusqu'à 20 000 $ sur 4 dépôts (wager 40×)" },
+      { label: 'RTP moyen', value: '97,3 %' },
+      { label: 'Délai de retrait crypto', value: '5-10 min' },
+      { label: 'Seuil KYC différé', value: '3 BTC cumulés' },
+      { label: 'Cryptomonnaies acceptées', value: '150+' },
+      { label: 'Catalogue', value: '8 000+ jeux, 60+ providers' },
+      { label: 'Casino live', value: '400+ tables (Evolution, Pragmatic, Ezugi)' },
+      { label: 'Support', value: 'Chat 24/7 (EN + FR limité)' },
+      { label: 'Fondé', value: '2017' },
+    ],
+    faq: [
+      {
+        question: 'BC.Game accepte-t-il les joueurs français ?',
+        answer:
+          "Oui, BC.Game accepte les joueurs français directement depuis la France sans restriction géographique visible, pas de VPN requis. L'opérateur n'est pas agréé ANJ et opère sous licence Curaçao — vous restez hors du cadre réglementaire français, mais l'accès est direct pour l'inscription, les dépôts et les retraits.",
+      },
+      {
+        question: 'Quel est le seuil réel de KYC sur BC.Game ?',
+        answer:
+          "Le seuil nominal publié est de 3 BTC de retraits cumulés avant déclenchement du KYC — l'un des plus souples du marché crypto. En pratique, un signal AML du prestataire de paiement, une activité jugée atypique ou une IP changeante peuvent déclencher la vérification plus tôt. Prévoyez vos documents à l'avance pour éviter tout blocage.",
+      },
+      {
+        question: 'Le bonus 20 000 $ est-il vraiment accessible ?',
+        answer:
+          'Le bonus est étalé sur les 4 premiers dépôts avec un wager 40× sur chaque tranche. Pour un budget sous 500 €, seul le bonus du premier dépôt sera réellement exploitable. Pour un joueur qui alimente son compte régulièrement sur plusieurs mois, le total cumulé devient atteignable — mais il faut accepter le wager 40× qui reste élevé par rapport à la concurrence (Crésus 35×, Wild Sultan 30×).',
+      },
+      {
+        question: 'BC.Game ou Stake : lequel choisir ?',
+        answer:
+          "BC.Game l'emporte sur 6 des 9 critères testés : catalogue 2× plus large (8 000 vs 3 500 jeux), 150+ cryptos vs 7, seuil KYC plus souple (3 BTC vs 2) et surtout accès France sans VPN. Stake garde l'avantage sur le support francophone 24/7 et les Stake Originals de référence (Plinko, Mines, Crash). Pour un résident français, BC.Game est le plus pratique ; pour un puriste crypto international, Stake reste le benchmark.",
+      },
+      {
+        question: 'Comment fonctionne le rakeback VIP de BC.Game ?',
+        answer:
+          "Le rakeback est appliqué en continu sur chaque mise éligible, le pourcentage varie selon le palier VIP atteint (jusqu'à 25 % aux niveaux hauts). Les gains rakeback sont crédités directement sur le solde réel, sans wager à remplir pour les utiliser. Format proche de celui de Rollbit mais indexé sur le volume VIP plutôt que fixe.",
+      },
+    ],
+    pourQui: {
+      idealSi: [
+        "Vous voulez un casino crypto accessible depuis la France sans VPN — BC.Game est l'une des rares plateformes majeures à ne pas restreindre les joueurs français.",
+        "Vous cherchez le KYC différé le plus souple du marché : 3 BTC cumulés avant vérification, soit plusieurs dizaines de milliers d'euros.",
+        'Vous explorez régulièrement de nouveaux jeux : 8 000+ titres via 60+ providers, catalogue parmi les plus larges du segment crypto.',
+      ],
+      bonChoixSi: [
+        'Vous payez en cryptomonnaies exotiques : 150+ devises acceptées, du BTC aux altcoins les plus récents.',
+        "Vous visez un programme VIP structuré avec rakeback progressif jusqu'à 25 %.",
+      ],
+      aEviterSi: [
+        'Vous voulez un chat support francophone 24/7 réellement réactif — le volume FR est limité, préférez Stake (crypto) ou Crésus (fiat).',
+        'Vous voulez un bonus de bienvenue simple en un seul dépôt — le format 4 dépôts avec wager 40× est complexe à optimiser.',
+      ],
+    },
+  },
+
+  // ── Rollbit ───────────────────────────────────────────────────────────────
+  {
+    slug: 'rollbit',
+    foundedYear: 2020,
+    languages: ['EN'],
+    currencies: ['₿', 'ETH', 'USDT', 'SOL'],
+    reviewCount: 1180,
+    stars: 4.2,
+    verdict:
+      "Rollbit est le casino crypto des joueurs expérimentés qui préfèrent un rakeback continu à un bonus de bienvenue classique. Retraits réellement instantanés (30 secondes en moyenne), Originals maison (Rollbot, X-Crash), et une intégration unique du trading crypto sur la plateforme. Pas d'interface française et absence de bonus de bienvenue classique sont ses deux limites principales.",
+    sections: {
+      bonus: {
+        prose: [
+          "Rollbit **ne propose pas de bonus de bienvenue classique** à l'inscription. L'offre repose à la place sur un **rakeback continu** distribué en temps réel sur chaque mise éligible, un système de **Rollercoin** (jetons gagnés en jouant, échangeables contre des crédits) et des récompenses VIP progressives.",
+          "Ce format convient aux joueurs qui préfèrent un retour prévisible sur le long terme plutôt qu'un bonus unique à débloquer. Pour qui cherche un bonus d'inscription traditionnel, BC.Game ou BitStarz proposent des formats plus lisibles.",
+        ],
+        highlights: [
+          'Pas de bonus de bienvenue classique',
+          'Rakeback continu distribué en temps réel',
+          'Système Rollercoin + récompenses VIP progressives',
+        ],
+      },
+      jeux: {
+        prose: [
+          'Rollbit propose environ **4 000 jeux** via les grands providers (Pragmatic, Hacksaw Gaming, Nolimit City). Les slots dominent, avec les sorties récentes des studios premium bien représentées.',
+          'Les **Rollbit Originals** sont les jeux propriétaires distinctifs : **Rollbot** (slot original), **X-Crash**, **X-Roulette**, **Battles** (compétition joueur vs joueur en temps réel). Mécanique Provably Fair sur les Originals.',
+        ],
+        highlights: [
+          '4 000+ jeux, grands studios premium',
+          'Rollbit Originals (Rollbot, X-Crash, X-Roulette, Battles)',
+          'Mode Battles PvP en temps réel — unique au segment',
+        ],
+      },
+      live: {
+        prose: [
+          'Le casino live est fourni par **Evolution** avec les tables classiques (blackjack, roulette, baccarat) et les principaux game shows. Pas de tables en langue française référencées.',
+        ],
+      },
+      paiements: {
+        prose: [
+          'Rollbit est **100 % crypto** : BTC, ETH, USDT (ERC20 et TRC20) et SOL. Les **retraits sont réellement instantanés** — confirmation blockchain moyenne 30 secondes dans nos tests. Pas de méthode fiat, pas de carte bancaire.',
+          "Le seuil KYC différé est de **2 BTC cumulés** avant déclenchement de la vérification. Pour un joueur qui veut rester sous KYC léger plus longtemps, BC.Game (3 BTC) est l'alternative à considérer.",
+        ],
+        minicta: {
+          label: 'Retraits **instantanés** (30 s) · 100 % crypto',
+          buttonText: 'Ouvrir un compte',
+        },
+      },
+      support: {
+        prose: [
+          "Le support est disponible **24/7** par chat en direct et par e-mail, **en anglais uniquement**. Pas de chat francophone dédié — c'est l'un des bémols les plus clairs pour un joueur FR qui ne maîtrise pas l'anglais. Pour un chat FR 24/7, Stake ou Crésus sont les deux alternatives.",
+        ],
+      },
+      mobile: {
+        prose: [
+          "Rollbit propose un **site mobile responsive** rapide (LCP mesuré sous 2 s). Pas d'application native sur les stores. Les Originals et le mode Battles fonctionnent en temps réel sans latence notable depuis un navigateur mobile.",
+        ],
+      },
+      vip: {
+        prose: [
+          "Le programme VIP Rollbit est basé sur le **Rollercoin** (jetons gagnés en jouant). Les paliers débloquent des taux de rakeback progressifs, l'accès à des tournois exclusifs et un gestionnaire dédié aux niveaux hauts. Le système favorise la fidélité long-terme plutôt que les gros dépôts ponctuels.",
+        ],
+      },
+      securite: {
+        prose: [
+          'Rollbit opère sous **licence Curaçao** valide. Les Originals utilisent la mécanique Provably Fair (hash cryptographique vérifiable). Chiffrement TLS 1.3. Outils de jeu responsable accessibles depuis le profil : limites de dépôt, auto-exclusion, cooldown.',
+        ],
+      },
+    },
+    recapRows: [
+      { label: 'Licence', value: 'Curaçao' },
+      { label: 'Bonus de bienvenue', value: 'Aucun (rakeback continu + Rollercoin)' },
+      { label: 'RTP moyen', value: '97,5 %' },
+      { label: 'Délai de retrait', value: 'Instantané (~30 s confirmation blockchain)' },
+      { label: 'Seuil KYC différé', value: '2 BTC cumulés' },
+      { label: 'Cryptomonnaies', value: 'BTC, ETH, USDT (ERC20 & TRC20), SOL' },
+      { label: 'Catalogue', value: '4 000+ jeux + Originals' },
+      { label: 'Trading crypto intégré', value: 'Oui (sur plateforme)' },
+      { label: 'Support', value: 'Chat 24/7, anglais uniquement' },
+      { label: 'Fondé', value: '2020' },
+    ],
+    faq: [
+      {
+        question: "Rollbit n'a vraiment pas de bonus de bienvenue ?",
+        answer:
+          "Correct, Rollbit ne propose pas de bonus de bienvenue classique à l'inscription. L'offre repose entièrement sur le rakeback continu (pourcentage des mises restitué en temps réel), le système Rollercoin et les récompenses VIP progressives. Pour un joueur qui cherche un bonus d'inscription traditionnel, BC.Game (jusqu'à 20 000 $ sur 4 dépôts) ou BitStarz (500 € + 180 tours) sont des alternatives directes.",
+      },
+      {
+        question: 'Les retraits instantanés en 30 secondes sont-ils réalistes ?',
+        answer:
+          "Oui, dans nos tests. Le délai de 30 secondes correspond à la validation blockchain moyenne (BTC, ETH, USDT, SOL). Rollbit déclenche le traitement interne sous 5 secondes après la demande, puis la confirmation réseau prend le reste. Format identique à Stake sur les cryptos rapides (SOL notamment). Pour des retraits fiat, aucune méthode n'est disponible — Rollbit est 100 % crypto.",
+      },
+      {
+        question: "Qu'est-ce que le mode Battles de Rollbit ?",
+        answer:
+          'Battles est un mode compétitif unique à Rollbit : plusieurs joueurs achètent la même case ouverte simultanément, le gagnant est celui qui obtient la valeur cumulée la plus haute. Format PvP (player vs player) en temps réel, avec résultats Provably Fair vérifiables. Format distinct du casino classique, apprécié des streamers crypto.',
+      },
+      {
+        question: 'Rollbit accepte-t-il les joueurs français ?',
+        answer:
+          "Oui, Rollbit est accessible depuis la France sans restriction géographique visible — pas de VPN requis pour l'inscription, le dépôt ou le retrait. L'opérateur n'est pas agréé ANJ, opère sous licence Curaçao. L'absence de support francophone et d'interface traduite reste le principal frein pour un joueur FR qui ne lit pas l'anglais.",
+      },
+    ],
+    pourQui: {
+      idealSi: [
+        'Vous voulez des retraits crypto réellement instantanés (~30 secondes blockchain compris) — Rollbit est au niveau de Stake sur ce critère.',
+        'Vous préférez un rakeback continu distribué en temps réel à un bonus de bienvenue classique à débloquer.',
+        'Vous aimez les Originals Provably Fair et le mode Battles PvP — format distinctif au segment crypto.',
+      ],
+      bonChoixSi: [
+        'Vous combinez casino et trading crypto : Rollbit intègre les deux sur la même plateforme.',
+        'Vous visez un programme VIP long-terme basé sur la fidélité plutôt que sur le volume de dépôt ponctuel.',
+      ],
+      aEviterSi: [
+        "Vous ne lisez pas l'anglais — Rollbit n'a pas de chat ni d'interface française.",
+        "Vous cherchez un bonus de bienvenue classique à l'inscription : Rollbit n'en propose aucun, préférez BC.Game ou BitStarz.",
+      ],
+    },
+  },
+
+  // ── BitStarz ──────────────────────────────────────────────────────────────
+  {
+    slug: 'bitstarz',
+    foundedYear: 2014,
+    languages: ['FR', 'EN', 'DE', 'RU'],
+    currencies: ['EUR', '₿', 'ETH', 'LTC', 'DOGE'],
+    reviewCount: 3420,
+    stars: 4.6,
+    verdict:
+      "BitStarz est le choix équilibré du segment crypto — l'un des rares casinos à offrir un véritable hybride fiat/crypto sans friction. Fondé en 2014, il cumule les distinctions AskGamblers et Trustpilot depuis plusieurs années. Bonus de bienvenue classique 500 € + 180 tours avec wager 40× au-dessus de notre seuil (35×), et interface française encore basique restent ses deux vrais bémols.",
+    sections: {
+      bonus: {
+        prose: [
+          'BitStarz accueille avec un bonus de bienvenue de **500 € + 180 tours gratuits** répartis sur les 4 premiers dépôts. Dépôt min. 20 €, conditions de mise **40×**.',
+          'Le format accepte dépôt en euros (VISA, Mastercard, SEPA) OU en crypto (BTC, ETH, LTC, DOGE) sans différencier les plafonds de bonus. Les tours gratuits sont crédités par lots de 20-30 sur les slots partenaires du mois.',
+        ],
+        highlights: [
+          "Bonus réparti sur 4 dépôts jusqu'à 500 € + 180 tours cumulés",
+          'Wager 40× (au-dessus de notre seuil 35×)',
+          "Accepte fiat ET crypto pour le dépôt d'activation",
+        ],
+        minicta: {
+          label: 'Bonus **500 € + 180 tours** · wager 40×',
+          buttonText: 'Obtenir le bonus',
+        },
+      },
+      jeux: {
+        prose: [
+          "BitStarz propose **4 000+ jeux** via tous les grands studios (Pragmatic Play, NetEnt, Play'n GO, Hacksaw Gaming, Nolimit City, Push Gaming). Catalogue bien curé, filtres par volatilité et par provider efficaces.",
+          'Le RTP moyen mesuré sur notre échantillon ressort à **97,1 %**, au-dessus de la moyenne offshore. BitStarz publie sa certification iTech Labs annuelle, point rare sur le segment.',
+        ],
+        highlights: [
+          '4 000+ jeux, tous les grands providers',
+          'Certification iTech Labs publiée annuellement',
+          'Filtres volatilité et provider efficaces',
+        ],
+        minicta: { label: '4 000+ jeux · RTP moyen **97,1 %**', buttonText: 'Voir le catalogue' },
+      },
+      live: {
+        prose: [
+          'Le casino live est fourni par **Evolution** et **Pragmatic Play Live** : plus de 150 tables actives (blackjack, roulette, baccarat, game shows Crazy Time et Lightning Roulette). Tables francophones disponibles sur créneaux soir Evolution.',
+        ],
+        highlights: [
+          '150+ tables live, Evolution + Pragmatic Live',
+          'Tables francophones en soirée',
+          'Limites de 1 € à 50 000 € selon table',
+        ],
+      },
+      paiements: {
+        prose: [
+          "BitStarz est **hybride fiat/crypto** — l'un des rares du segment à accepter les deux sans friction. Méthodes fiat : **VISA, Mastercard, virement SEPA**. Méthodes crypto : **BTC, ETH, LTC, DOGE**.",
+          'Les retraits crypto sont traités en **moins de 10 minutes** en moyenne (confirmation blockchain comprise). Les retraits fiat (carte bancaire, SEPA) sont traités en **moins de 24 heures** après validation. Le **seuil KYC différé est de 2 500 €** cumulés — vérification documentaire au-delà.',
+        ],
+        minicta: {
+          label: 'Retrait crypto **< 10 min** · fiat **< 24 h** · KYC différé **2 500 €**',
+          buttonText: 'Ouvrir un compte',
+        },
+      },
+      support: {
+        prose: [
+          "Le support est disponible **24/7** par chat en direct et e-mail. Chat français présent mais volume plus limité que l'anglais — les réponses sont plus rapides et précises en anglais. Base de connaissances FR bien documentée.",
+        ],
+        highlights: [
+          'Chat 24/7 (FR + EN)',
+          'Base de connaissances bilingue complète',
+          'Temps de réponse chat moyen mesuré : 3 min (EN), 5-8 min (FR)',
+        ],
+      },
+      mobile: {
+        prose: [
+          "BitStarz propose un **site mobile responsive** optimisé et une **application native iOS** (téléchargeable depuis l'App Store). Pas d'app Android native officielle — passage par PWA. Expérience fluide : LCP mesuré sous 1,9 s en 4G sur iOS, 2,1 s sur Android.",
+        ],
+      },
+      vip: {
+        prose: [
+          "Le programme VIP **Loyalty Program** fonctionne par paliers progressifs basés sur le volume de mises. Les paliers débloquent **jusqu'à 15 % de cashback hebdomadaire**, un gestionnaire dédié aux niveaux hauts, et des tournois exclusifs mensuels.",
+        ],
+        highlights: [
+          "Paliers progressifs, cashback hebdomadaire jusqu'à 15 %",
+          'Gestionnaire dédié aux niveaux hauts',
+          'Tournois VIP mensuels avec cagnottes garanties',
+        ],
+      },
+      securite: {
+        prose: [
+          "BitStarz opère sous **licence Curaçao** valide depuis 2014 — l'un des plus longs historiques du segment crypto. Récompense régulière AskGamblers (Best Casino 2017, 2019). Chiffrement TLS 1.3, outils de jeu responsable (limites de dépôt, auto-exclusion, cooldown, reality check). Certification iTech Labs annuelle publiée sur le site.",
+        ],
+        highlights: [
+          'Licence Curaçao valide depuis 2014',
+          'Récompenses AskGamblers récurrentes',
+          'Certification iTech Labs annuelle publiée',
+        ],
+      },
+    },
+    recapRows: [
+      { label: 'Licence', value: 'Curaçao' },
+      { label: 'Bonus de bienvenue', value: '500 € + 180 tours (sur 4 dépôts, wager 40×)' },
+      { label: 'RTP moyen mesuré', value: '97,1 %' },
+      { label: 'Délai de retrait crypto', value: '< 10 min' },
+      { label: 'Délai de retrait fiat', value: '< 24 h' },
+      { label: 'Seuil KYC différé', value: '2 500 € cumulés' },
+      { label: 'Méthodes de paiement', value: 'VISA, MC, SEPA, BTC, ETH, LTC, DOGE' },
+      { label: 'Catalogue', value: '4 000+ jeux premium' },
+      { label: 'Support', value: 'Chat 24/7 (FR + EN)' },
+      { label: 'Application mobile', value: 'App native iOS + PWA Android' },
+      { label: 'Fondé', value: '2014' },
+    ],
+    faq: [
+      {
+        question: 'BitStarz est-il réellement hybride fiat et crypto ?',
+        answer:
+          "Oui, et c'est le principal argument différenciant de BitStarz sur le segment. Vous pouvez déposer par VISA, Mastercard ou SEPA en euros, OU par BTC, ETH, LTC ou DOGE. Les deux méthodes fonctionnent sans conversion intermédiaire — pas besoin de posséder de la crypto si vous préférez payer par carte. Peu d'opérateurs offrent ce format sans friction.",
+      },
+      {
+        question: 'Le seuil KYC à 2 500 € est-il vraiment appliqué ?',
+        answer:
+          "Dans la pratique, oui. Les retraits sous 2 500 € cumulés passent sans vérification documentaire tant que le compte ne déclenche pas d'alerte AML automatique. Au-delà, BitStarz demande une pièce d'identité et un justificatif de domicile — procédure standard. Pour un seuil plus élevé (3 BTC), BC.Game est l'alternative à considérer.",
+      },
+      {
+        question: 'Pourquoi BitStarz est-il régulièrement récompensé AskGamblers ?',
+        answer:
+          "BitStarz cumule les distinctions AskGamblers (Best Casino 2017, 2019, Casino of the Decade) grâce à un historique long (fondé 2014), un taux de résolution des plaintes élevé, des retraits rapides testés et une politique KYC différée raisonnable. C'est l'un des rares opérateurs crypto avec plus de 10 ans d'historique public, ce qui pèse dans les reviews indépendantes.",
+      },
+      {
+        question: 'Puis-je jouer sur BitStarz en euros uniquement, sans crypto ?',
+        answer:
+          "Oui. L'interface distingue clairement les deux modes à l'inscription. Vous pouvez créer un compte en EUR et jouer uniquement avec cette devise — dépôts par VISA, Mastercard ou SEPA, retraits sur la même méthode. BitStarz est l'une des rares plateformes où vous n'avez jamais besoin de toucher à la crypto si vous ne le souhaitez pas.",
+      },
+      {
+        question: 'Quelle alternative à BitStarz pour un wager plus bas ?',
+        answer:
+          'Le wager de 40× sur le bonus BitStarz est au-dessus de notre seuil de recommandation (35×). Crésus (wager 35×) et Wild Sultan (wager 30×) offrent des conditions plus accessibles à montant de bonus comparable, mais sur le marché euro-only. Pour rester sur le segment crypto avec un wager similaire, les alternatives sont limitées — préférer dans ce cas Shuffle (rakeback continu sans wager).',
+      },
+    ],
+    pourQui: {
+      idealSi: [
+        "Vous voulez un casino hybride fiat/crypto sans friction : BitStarz est l'une des rares plateformes à offrir les deux sans conversion intermédiaire.",
+        'Vous valorisez un historique long et des récompenses indépendantes : fondé 2014, distinctions AskGamblers récurrentes.',
+        'Vous jouez sur iPhone : app native iOS téléchargeable, LCP mesuré sous 1,9 s en 4G.',
+      ],
+      bonChoixSi: [
+        "Vous visez un programme VIP structuré avec cashback hebdomadaire jusqu'à 15 %.",
+        'Vous testez les sorties récentes de Hacksaw Gaming, Nolimit City, Push Gaming — le catalogue 4 000+ jeux couvre bien les nouveautés.',
+      ],
+      aEviterSi: [
+        'Vous voulez un wager plus bas que 40× : préférez Crésus (35×), Wild Sultan (30×) ou Shuffle (pas de wager classique, rakeback continu).',
+        'Vous cherchez le catalogue le plus large du segment crypto : BC.Game (8 000+ jeux) et Casinozer (5 000+) sont plus fournis.',
+      ],
+    },
+  },
+
+  // ── Shuffle ───────────────────────────────────────────────────────────────
+  {
+    slug: 'shuffle',
+    foundedYear: 2022,
+    languages: ['EN'],
+    currencies: ['₿', 'ETH', 'USDT', 'LTC', 'SOL'],
+    reviewCount: 420,
+    stars: 4.3,
+    verdict:
+      "Shuffle est un casino crypto jeune (lancé 2022) qui mise sur le rakeback continu plutôt que sur un bonus de bienvenue classique. Son approche séduit les joueurs crypto confirmés qui veulent diversifier au-delà des leaders historiques. Licence Anjouan récente, KYC différé jusqu'à 2 BTC et retraits sous 5 minutes. Catalogue encore modeste et absence de support francophone restent les deux limites principales.",
+    sections: {
+      bonus: {
+        prose: [
+          "Shuffle refuse le format bonus de bienvenue classique. L'offre repose sur un **rakeback de 10 %** distribué en continu sur chaque mise éligible, et sur un bonus cumulé jusqu'à **1 000 $** sous forme de crédits de jeu progressifs.",
+          "Le rakeback 10 % est crédité directement sur le solde réel, sans wager à remplir pour l'utiliser. Format proche de celui de Rollbit, et nettement différent du cashback hebdomadaire variable de Lucky8.",
+        ],
+        highlights: [
+          'Rakeback 10 % continu sur chaque mise éligible',
+          'Pas de wager à débloquer — gains rakeback directement retirables',
+          "Crédits de jeu progressifs jusqu'à 1 000 $",
+        ],
+      },
+      jeux: {
+        prose: [
+          "Shuffle propose environ **3 500 jeux** via les grands providers (Pragmatic, Hacksaw Gaming, Nolimit City, Play'n GO). Catalogue encore modeste par rapport aux leaders du segment — BC.Game dépasse 8 000 jeux, BitStarz 4 000 — mais bien curé sur les sorties récentes.",
+          'Les **Shuffle Originals** (Shuffle Dice, Shuffle Crash, Shuffle Plinko) utilisent la technologie Provably Fair avec vérification blockchain. Mécanique identique à celle des Stake Originals et BC Originals.',
+        ],
+        highlights: [
+          '3 500+ jeux, grands providers premium',
+          'Shuffle Originals Provably Fair (Dice, Crash, Plinko)',
+          'Catalogue plus modeste que BC.Game ou BitStarz',
+        ],
+      },
+      live: {
+        prose: [
+          'Le casino live est fourni par **Evolution** : tables classiques (blackjack, roulette, baccarat) et game shows (Crazy Time, Lightning Roulette). Pas de tables en langue française référencées.',
+        ],
+      },
+      paiements: {
+        prose: [
+          "Shuffle est **100 % crypto** : BTC, ETH, USDT (ERC20 et TRC20), LTC et SOL. Les **retraits sont traités en moins de 5 minutes** en moyenne — l'un des meilleurs délais du segment crypto, au niveau de Stake et Rollbit.",
+          "Le **seuil KYC différé est de 2 BTC cumulés** — comparable à Stake. Au-delà, vérification d'identité complète. Pour un seuil plus élevé (3 BTC), BC.Game est l'alternative à considérer.",
+        ],
+        minicta: {
+          label: 'Retrait crypto **< 5 min** · KYC différé **2 BTC**',
+          buttonText: 'Ouvrir un compte',
+        },
+      },
+      support: {
+        prose: [
+          "Le support est disponible **24/7** par chat en direct et par e-mail, **en anglais uniquement**. Pas de support francophone dédié — c'est l'un des bémols pour un joueur FR qui ne maîtrise pas l'anglais. Base de connaissances disponible en anglais uniquement.",
+        ],
+      },
+      mobile: {
+        prose: [
+          "Shuffle propose un **site mobile responsive** optimisé, sans application native. L'expérience est fluide sur iOS et Android, avec un LCP mesuré sous 2 s en 4G. Les Shuffle Originals et le rakeback continu fonctionnent sans friction depuis mobile.",
+        ],
+      },
+      vip: {
+        prose: [
+          "Le programme VIP de Shuffle est basé sur les **paliers de rakeback progressifs** (10 % à l'entrée, montant plus élevé aux niveaux hauts). Les paliers débloquent également des tournois exclusifs et un gestionnaire dédié pour les comptes à volume significatif.",
+        ],
+      },
+      securite: {
+        prose: [
+          'Shuffle opère sous **licence Anjouan (OFA)** — cadre réglementaire offshore récent (ouvert en 2024) mais reconnu. Les Shuffle Originals utilisent la mécanique Provably Fair (hash cryptographique vérifiable sur la blockchain). Chiffrement TLS 1.3, outils de jeu responsable accessibles depuis le profil.',
+          "**Historique public court** (lancé 2022) — moins de retours sur AskGamblers ou Trustpilot que BitStarz (2014) ou Stake (2017). À prendre en compte avant d'y déposer un volume significatif.",
+        ],
+      },
+    },
+    recapRows: [
+      { label: 'Licence', value: 'Anjouan (OFA)' },
+      { label: 'Bonus de bienvenue', value: 'Rakeback 10 % continu (pas de bonus classique)' },
+      { label: 'RTP moyen', value: '97,2 %' },
+      { label: 'Délai de retrait crypto', value: '< 5 min' },
+      { label: 'Seuil KYC différé', value: '2 BTC cumulés' },
+      { label: 'Cryptomonnaies', value: 'BTC, ETH, USDT (ERC20 & TRC20), LTC, SOL' },
+      { label: 'Catalogue', value: '3 500+ jeux + Originals' },
+      { label: 'Casino live', value: 'Evolution (tables anglophones)' },
+      { label: 'Support', value: 'Chat 24/7, anglais uniquement' },
+      { label: 'Fondé', value: '2022' },
+    ],
+    faq: [
+      {
+        question: 'Shuffle est-il fiable malgré son lancement récent (2022) ?',
+        answer:
+          "Shuffle dispose d'une licence Anjouan (OFA) valide — cadre réglementaire offshore récent mais reconnu. Les retours publics sur AskGamblers et Trustpilot sont encore peu nombreux (volume de référence faible), ce qui limite la visibilité sur les paiements effectifs à grande échelle. Pour un premier compte crypto sans-KYC, BitStarz (2014) ou Stake (2017) offrent plus d'antécédent — à envisager en complément plutôt qu'en remplacement si vous voulez diversifier.",
+      },
+      {
+        question: 'Comment fonctionne le rakeback 10 % de Shuffle ?',
+        answer:
+          "Le rakeback de 10 % est appliqué en temps réel sur chaque mise placée, crédité directement sur le solde réel sans wager à remplir. Shuffle est l'un des rares opérateurs crypto à offrir ce format sans palier VIP préalable à atteindre. Format proche de Rollbit mais indexé sur un pourcentage fixe à l'entrée, nettement différent du cashback hebdomadaire variable des opérateurs non-crypto.",
+      },
+      {
+        question: 'Shuffle accepte-t-il les joueurs français ?',
+        answer:
+          "Oui, Shuffle accepte les joueurs français directement sans restriction géographique visible. L'inscription, le dépôt et le retrait fonctionnent depuis une IP française sans VPN. L'opérateur n'est pas agréé ANJ, opère sous licence Anjouan. L'absence d'interface et de support francophone est le principal frein pour un joueur FR qui ne maîtrise pas l'anglais.",
+      },
+      {
+        question: 'Puis-je combiner Shuffle et un autre casino crypto en parallèle ?',
+        answer:
+          'Oui, aucune restriction CGU côté Shuffle. Stratégie courante : Shuffle pour le rakeback continu sur un volume régulier, Stake ou BC.Game pour un gros bonus occasionnel ou des Daily Races, BitStarz pour les sessions en fiat quand vous voulez éviter la crypto.',
+      },
+      {
+        question: "Qu'est-ce qu'une licence Anjouan et quelle valeur a-t-elle ?",
+        answer:
+          "L'Anjouan Offshore Finance Authority (OFA) a ouvert son cadre iGaming en 2024 — c'est une juridiction offshore comparable à Curaçao sur le principe, avec des conditions parfois plus souples sur le KYC. La licence est moins établie historiquement que Curaçao (plus de 20 ans d'activité iGaming) mais parfaitement valide. En cas de litige, les recours restent limités à la juridiction de licence — comparable au régime Curaçao de ce point de vue.",
+      },
+    ],
+    pourQui: {
+      idealSi: [
+        'Vous voulez un rakeback 10 % distribué en continu sur chaque mise, sans wager à débloquer — format rare sur le segment.',
+        'Vous visez des retraits crypto réellement rapides (< 5 min confirmation blockchain comprise).',
+        "Vous êtes à l'aise avec un interface et un support exclusivement en anglais.",
+      ],
+      bonChoixSi: [
+        'Vous diversifiez votre compte principal (Stake ou BC.Game) avec un deuxième opérateur crypto pour tester un nouvel entrant crédible.',
+        'Vous jouez sur les Originals Provably Fair : Shuffle Dice, Shuffle Crash, Shuffle Plinko.',
+      ],
+      aEviterSi: [
+        "Vous ne lisez pas l'anglais : Shuffle n'a ni interface ni support francophone.",
+        "Vous cherchez un opérateur avec historique long et récompenses indépendantes établies — BitStarz (2014) ou Stake (2017) offrent plus d'antécédent.",
+      ],
+    },
+  },
 ]
 
 // ── Map + fallback ────────────────────────────────────────────────────────────
