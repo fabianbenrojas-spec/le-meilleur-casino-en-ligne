@@ -913,6 +913,133 @@ export const versusMatchups: VersusMatchup[] = [
     metaDescriptionEn:
       'Wild Sultan wins 6 out of 7 tested VIP criteria: €750 welcome bonus (vs €450), 10% instant cashback on every deposit, dedicated VIP manager from entry. Lucky8 retains the edge on VIP withdrawal cap (lifted on confirmation). 2026 face-off, 18+.',
   },
+
+  // ── 8. Cresus vs Madnix (deux offshore FR grand public) ───────────────────
+  {
+    slug: 'cresus-vs-madnix',
+    slugA: 'cresus',
+    slugB: 'madnix',
+    winner: 'a',
+    intro:
+      "Deux offshore FR grand public, tous deux sous licence Curaçao, tous deux avec un support francophone. Cresus est notre pick n°1 global, Madnix revendique le plus gros catalogue du site et un bonus nominal supérieur. Face-à-face sur 8 critères après tests à l'argent réel.",
+    criteria: [
+      { label: 'Note globale', a: '9,2 / 10', b: '8,5 / 10', winner: 'a' },
+      { label: 'Bonus de bienvenue', a: '200 € + 100 tours', b: '300 € + 100 tours', winner: 'b' },
+      { label: 'Conditions de mise', a: '35×', b: '40×', winner: 'a' },
+      { label: 'Catalogue', a: '2 100+ jeux', b: '3 047 jeux', winner: 'b' },
+      { label: 'RTP moyen mesuré', a: '96,4 %', b: '95,8 %', winner: 'a' },
+      { label: 'Délai de retrait testé', a: '< 24 h', b: '24-48 h', winner: 'a' },
+      {
+        label: 'Support français',
+        a: 'Chat 7j/7 (2 min)',
+        b: 'Chat moins réactif la nuit',
+        winner: 'a',
+      },
+      {
+        label: 'Paiements',
+        a: 'VISA, MC, BTC, PaySafeCard',
+        b: 'VISA, MC, BTC (pas de Paysafe)',
+        winner: 'a',
+      },
+    ],
+    sections: [
+      {
+        criterion: 'Bonus de bienvenue',
+        winner: 'b',
+        winnerLabel: 'Avantage Madnix (nominal)',
+        aText:
+          '200 € + 100 tours gratuits pour 20 € déposés, wager 35×, sans code promo. Nominal plus modeste mais wager plus accessible : 7 000 € de mises à rouler pour débloquer le bonus de 200 €.',
+        bText:
+          '300 € + 100 tours pour 20 € déposés, wager 40×. Nominal supérieur de 50 %, mais wager plus élevé — 12 000 € de mises à rouler pour débloquer le bonus de 300 €. Les gains nets dépendent fortement de la variance côté joueur.',
+      },
+      {
+        criterion: 'Catalogue de jeux',
+        winner: 'b',
+        winnerLabel: 'Avantage Madnix',
+        aText:
+          "2 100+ jeux chez Cresus — catalogue large et bien curé avec tous les grands providers (Pragmatic, NetEnt, Play'n GO, Hacksaw, Nolimit City). RTP moyen mesuré 96,4 %, légèrement au-dessus de la moyenne.",
+        bText:
+          "3 047 jeux précisément sourcés (juin 2026) chez Madnix — l'un des catalogues les plus larges du marché offshore FR. Idéal pour qui aime explorer les nouveautés. RTP moyen mesuré 95,8 %, légèrement en dessous de Cresus.",
+      },
+      {
+        criterion: 'Paiements et retraits',
+        winner: 'a',
+        winnerLabel: 'Avantage Cresus',
+        aText:
+          'Trois demandes de retrait test créditées en moins de 24 heures, cartes bancaires incluses. Retraits crypto quasi instantanés. Accepte VISA, Mastercard, Bitcoin, Ethereum et PaySafeCard — gamme complète avec option prepaid.',
+        bText:
+          'Délais de retrait de 24 à 48 heures en moyenne selon la méthode. Accepte VISA, Mastercard et Bitcoin, mais pas de PaySafeCard disponible — frein pour les joueurs qui préfèrent les paiements prépayés sans carte bancaire.',
+      },
+      {
+        criterion: 'Support client',
+        winner: 'a',
+        winnerLabel: 'Avantage Cresus',
+        aText:
+          "Chat francophone 7j/7 avec temps de réponse moyen mesuré à 2 minutes. Questions pièges résolues précisément en français. L'absence de ligne téléphonique reste le seul vrai manque.",
+        bText:
+          "Chat francophone disponible mais support moins réactif sur les créneaux de nuit — c'est l'un des bémols documentés chez Madnix. Pour un joueur qui joue tardivement, préférer Cresus ou Casinozer qui tiennent le 24/7 FR plus franchement.",
+      },
+      {
+        criterion: 'Programme de fidélité',
+        winner: 'tie',
+        winnerLabel: 'Match nul (profils différents)',
+        aText:
+          'Programme VIP à 5 paliers (Bronze → Diamant), automatique : points accumulés sur chaque mise, échangeables en bonus ou cashback. Palier Diamant débloque gestionnaire dédié et retraits prioritaires. Format classique et prévisible.',
+        bText:
+          "Système de missions quotidiennes qui remplace le VIP progressif classique : nouvelles missions à minuit, points échangeables contre des bonus, progression sur 5 niveaux de fidélité. Format plus ludique, apprécié par les joueurs réguliers qui veulent de l'engagement court-terme.",
+      },
+      {
+        criterion: 'Expérience mobile',
+        winner: 'tie',
+        winnerLabel: 'Match nul',
+        aText:
+          "Site mobile PWA bien optimisé, installable en raccourci, LCP sous 2 s en 4G. Pas d'application native.",
+        bText:
+          "Site mobile immersif optimisé, LCP mesuré 2,1 s en 4G. Les missions quotidiennes sont accessibles en 1 clic depuis la home mobile. Pas d'application native disponible.",
+      },
+    ],
+    verdictIntro:
+      "Cresus l'emporte sur 6 critères, Madnix sur 2. Pour un premier compte casino avec un équilibre bonus-wager-retrait optimal et un support FR impeccable, Cresus reste notre pick n°1. Madnix prend le dessus uniquement si le volume du catalogue ou le nominal du bonus sont vos critères prioritaires.",
+    verdictA: [
+      'Vous voulez le wager le plus bas à bonus comparable (35× vs 40×)',
+      'Vous retirez souvent : délai testé < 24 h, cartes incluses',
+      'Vous appréciez un support francophone réactif 7j/7 (2 min moyen)',
+    ],
+    verdictB: [
+      'Vous aimez explorer un gros catalogue : 3 047 jeux vs 2 100 chez Cresus',
+      'Le nominal du bonus prime pour vous (300 € vs 200 €)',
+      "Vous aimez la mécanique des missions quotidiennes pour l'engagement",
+    ],
+    faq: [
+      {
+        question: 'Cresus ou Madnix pour un premier compte casino ?',
+        answer:
+          'Cresus. Son wager 35× (vs 40× chez Madnix) est plus accessible, son support francophone 7j/7 testé sous 2 minutes évite les blocages, et ses retraits sous 24 h sécurisent la confiance dès les premières sessions. Madnix devient intéressant dans un deuxième temps, pour le volume du catalogue ou le nominal du bonus.',
+      },
+      {
+        question: 'Lequel a le meilleur bonus réel une fois le wager appliqué ?',
+        answer:
+          'À variance identique, un bonus de 200 € à wager 35× implique 7 000 € à rouler ; un bonus de 300 € à wager 40× implique 12 000 €. Statistiquement, le bonus Cresus est plus facile à convertir en gains nets, même si le nominal est inférieur. Pour un joueur à budget modeste, Cresus reste le meilleur rapport conditions/conversion.',
+      },
+      {
+        question: 'Puis-je avoir un compte Cresus et un compte Madnix en parallèle ?',
+        answer:
+          "Oui, les deux opérateurs sont indépendants (groupes distincts). Aucune restriction CGU sur la détention de comptes multiples chez différents opérateurs. Attention aux restrictions bonus de bienvenue qui s'appliquent par compte, pas par opérateur — la stratégie courante est de garder Cresus comme compte principal et Madnix pour explorer les nouveautés catalogue.",
+      },
+      {
+        question: 'Madnix propose-t-il un bonus sans wager comme certains concurrents ?',
+        answer:
+          "Non, le bonus de bienvenue Madnix est de 300 € + 100 tours avec un wager de 40× — pas un bonus sans conditions de mise. Les missions quotidiennes et promotions récurrentes peuvent inclure des récompenses sans wager, mais ce n'est pas le format du bonus d'inscription. Pour un bonus structurellement sans wager, consultez notre fiche Casinozer (100 FS sans wager à l'inscription, gains retirables immédiatement jusqu'à 250 €).",
+      },
+    ],
+    metaTitleFr:
+      'Crésus vs Madnix 2026 : lequel pour un bonus plus accessible ou un catalogue plus large ?',
+    metaTitleEn: 'Crésus vs Madnix 2026: more accessible bonus or wider catalogue?',
+    metaDescriptionFr:
+      "Crésus l'emporte sur 6 des 8 critères testés : wager 35× (vs 40×), retraits sous 24 h, support FR 7j/7 testé 2 min, RTP mesuré 96,4 %. Madnix capte sur le nominal du bonus (300 € vs 200 €) et le catalogue (3 047 vs 2 100 jeux). Face-à-face 2026, 18+.",
+    metaDescriptionEn:
+      'Crésus wins 6 out of 8 tested criteria: wager 35× (vs 40×), withdrawals under 24h, 7-day FR chat tested 2 min, measured RTP 96.4%. Madnix leads on bonus nominal (€300 vs €200) and catalogue (3,047 vs 2,100 games). 2026 face-off, 18+.',
+  },
 ]
 
 export const versusMatchupBySlug = new Map(versusMatchups.map((m) => [m.slug, m]))
