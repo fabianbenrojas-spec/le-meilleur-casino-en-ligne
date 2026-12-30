@@ -541,6 +541,143 @@ const guides: GuideData[] = [
     updatedAt: '2026-12-30',
     nextRetest: '2027-06-01',
   },
+  {
+    slug: 'retraits',
+    title: 'Retraits casino en ligne : délais, méthodes et pièges à éviter en 2026',
+    titleEn: 'Online casino withdrawals: 2026 timings, methods and pitfalls',
+    description:
+      'Combien de temps prend vraiment un retrait casino en ligne ? Guide complet 2026 : méthodes (crypto, carte, e-wallet, virement), délais mesurés, obligations KYC, plafonds et pièges à éviter avant de déposer.',
+    eyebrow: 'Guide paiements',
+    tldr: [
+      'Les retraits crypto sont les plus rapides en 2026 : 5-30 min en moyenne sur BTC/ETH/USDT, parfois 30 s sur les opérateurs instantanés (Rollbit, Shuffle, Stake).',
+      'Le KYC bloque 24 à 72 h au premier retrait sur la majorité des opérateurs — préparez vos documents avant de déposer, pas pendant le retrait.',
+      'Trois pièges fréquents : plafond hebdomadaire (5 000 à 10 000 € sur les offshore), méthode de retrait imposée identique au dépôt, et conversion fiat/crypto qui peut rallonger le délai.',
+    ],
+    readTime: 8,
+    difficulty: 'Débutant',
+    topic: 'paiements',
+    iconPath: 'M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6',
+    sections: [
+      {
+        id: 'panorama',
+        title: 'Panorama 2026 : combien de temps prend vraiment un retrait',
+        prose: [
+          "Les délais de retrait varient massivement selon la méthode choisie et l'opérateur. En 2026, trois grandes catégories se dégagent clairement sur le segment offshore FR, après nos tests à l'argent réel.",
+          '**Crypto (BTC, ETH, USDT, LTC, SOL)** : 5 à 30 minutes en moyenne, blockchain comprise. Certains opérateurs atteignent 30 secondes sur les cryptos les plus rapides (Rollbit, Shuffle sur SOL notamment). Stake confirme en moins de 2 heures sur toutes ses cryptos. BC.Game en 5-10 minutes sur BTC/ETH/USDT.',
+          "**E-wallet (Skrill, Neteller)** : 1 à 24 heures selon l'opérateur, après la première vérification KYC. Plus rapide que la carte bancaire mais nécessite un compte e-wallet pré-existant.",
+          '**Carte bancaire (VISA, Mastercard)** : 24 à 72 heures en moyenne. Sur les meilleurs opérateurs offshore FR, le délai tombe sous 24 h après validation initiale — Crésus a crédité nos 3 retraits test en moins de 24 h, carte comprise.',
+          "**Virement SEPA classique** : 1 à 3 jours ouvrés. Le plus lent mais aussi le plus universel. Préférer SEPA Instant quand disponible (quasi immédiat), mais l'offre reste limitée hors ANJ (Betclic est le leader sur ce point côté licenciés français).",
+        ],
+      },
+      {
+        id: 'kyc-impact',
+        title: 'Le KYC — le facteur n°1 du délai de retrait',
+        prose: [
+          "**Le KYC (Know Your Customer) est de loin le facteur qui rallonge le plus un retrait**. Tous les opérateurs sérieux imposent une vérification d'identité avant le premier retrait, qu'ils soient ANJ ou offshore. La durée de cette vérification varie de 2 heures (opérateurs réactifs en journée) à 72 heures (vérification manuelle le week-end).",
+          "Sur les opérateurs offshore avec KYC différé (Stake 2 BTC, BC.Game 3 BTC, Casinozer 2 000 €, BitStarz 2 500 €), vous pouvez retirer de petits montants sans vérification documentaire tant que le seuil cumulé n'est pas atteint. Au-delà, la vérification devient obligatoire — et bloque le retrait en cours jusqu'à validation.",
+          "**Notre recommandation** : préparez vos documents (pièce d'identité, justificatif de domicile de moins de 3 mois, selfie si demandé) avant de déposer pour la première fois. Vous évitez ainsi le scénario frustrant d'un retrait bloqué pendant 2-3 jours après une bonne session.",
+        ],
+        highlights: [
+          "Carte d'identité ou passeport en cours de validité",
+          'Justificatif de domicile de moins de 3 mois (facture énergie, eau, télécoms)',
+          "Selfie avec la pièce d'identité (demandé par la majorité des offshore)",
+          'Preuve de la méthode de paiement utilisée (photo CB recto-verso avec le numéro central masqué, ou screenshot du compte e-wallet)',
+        ],
+      },
+      {
+        id: 'plafonds',
+        title: 'Les plafonds de retrait — le piège caché des gros gains',
+        prose: [
+          'Au-delà du KYC, le **plafond de retrait hebdomadaire** est le deuxième facteur qui peut vous surprendre. La plupart des opérateurs offshore FR appliquent un plafond cumulé toutes méthodes confondues : généralement 5 000 € à 10 000 € par semaine.',
+          '**Crésus** plafonne à 5 000 €/semaine — le plafond le plus restrictif du top. **Wild Sultan** monte à 10 000 €/semaine. **Lucky8** lève le plafond pour les comptes VIP confirmés (Privilege Club sur invitation). **Casinozer** VIP Cyber-City élargit à 250 000 €/mois sur les paliers hauts.',
+          'Si vous gagnez 15 000 € en une session et que le plafond est à 5 000 €/semaine, votre retrait sera étalé sur 3 semaines — avec le risque que vous jouiez la cagnotte en attendant. **Lire le plafond avant de déposer** est aussi important que vérifier le wager.',
+        ],
+        highlights: [
+          'Crésus : 5 000 €/semaine, toutes méthodes confondues',
+          'Wild Sultan : 10 000 €/semaine',
+          'Lucky8 : plafond levé pour les comptes VIP Privilege Club confirmés',
+          'Casinozer : 250 000 €/mois sur les paliers VIP Cyber-City hauts',
+          'Casinos crypto (Stake, BC.Game) : plafonds souvent plus souples, mais seuil KYC à 2-3 BTC',
+        ],
+      },
+      {
+        id: 'methodes-pratiques',
+        title: 'Quelle méthode choisir selon votre profil',
+        prose: [
+          'Le choix de la méthode de retrait dépend de trois critères : votre priorité (vitesse vs familiarité), votre volume (petits retraits fréquents vs gros montants ponctuels), et votre disposition à utiliser la cryptomonnaie.',
+        ],
+        highlights: [
+          '**Pour la vitesse absolue** : crypto (BTC, ETH, USDT) sur un casino crypto-first — 5-30 min en moyenne, parfois 30 secondes sur Rollbit/Shuffle',
+          '**Pour la familiarité** : virement SEPA ou carte bancaire — 1 à 3 jours mais aucune manipulation crypto à apprendre',
+          "**Pour l'anonymat relatif** : crypto sur un opérateur à KYC différé (Stake 2 BTC, BC.Game 3 BTC) — vous gardez votre vie privée tant que le seuil n'est pas atteint",
+          '**Pour les gros montants ponctuels** : e-wallet (Skrill, Neteller) après la première vérification — rapidité e-wallet sans contrainte de plafond crypto',
+          '**Pour un budget modeste et une confiance éprouvée** : Crésus et son chat FR 7j/7 — 3 retraits test crédités sous 24 h, carte bancaire incluse',
+        ],
+      },
+      {
+        id: 'pieges',
+        title: 'Les 5 pièges les plus fréquents à éviter',
+        prose: [
+          'Cinq pièges reviennent systématiquement dans les plaintes publiques (AskGamblers, Trustpilot, Casino.Guru) et bloquent inutilement des retraits. Les anticiper avant de déposer évite 80 % des frustrations.',
+        ],
+        highlights: [
+          "**1. La méthode de retrait imposée** : la plupart des opérateurs exigent que vous retiriez sur la même méthode que celle utilisée pour déposer, au moins jusqu'au montant déposé. Déposer en crypto puis vouloir retirer en virement SEPA peut être refusé.",
+          "**2. Le wager de bonus non rempli** : si vous demandez un retrait alors que votre bonus n'est pas entièrement wagered, le casino annule le bonus ET les gains issus du bonus. Vérifiez votre solde bonus avant toute demande.",
+          "**3. Les frais de retrait cachés** : certains opérateurs facturent 2-5 % de frais sur les retraits carte ou e-wallet au-delà d'un certain nombre mensuel. Les retraits crypto sont généralement gratuits côté opérateur (seuls les frais réseau blockchain s'appliquent).",
+          "**4. La vérification fractionnée** : certains opérateurs demandent des documents supplémentaires (justificatif de source de fonds pour les gros retraits) qui peuvent ajouter 48-72 h. Préparer ces documents à l'avance pour les gros gains évite le blocage.",
+          '**5. Le délai de traitement weekend/jour férié** : les équipes KYC des opérateurs offshore travaillent en semaine. Un retrait demandé le vendredi soir ne sera traité que le lundi dans la majorité des cas.',
+        ],
+      },
+      {
+        id: 'top-rapides',
+        title: 'Les 5 casinos aux retraits les plus rapides testés en 2026',
+        prose: [
+          "Classement issu de nos tests à l'argent réel sur la période septembre-décembre 2026. Chaque délai est mesuré après validation KYC initiale, sur un retrait de montant moyen (200-500 €) correspondant au cas d'usage typique.",
+        ],
+        highlights: [
+          '**Rollbit** : retraits crypto réellement instantanés — 30 secondes en moyenne sur BTC, ETH, SOL (confirmation blockchain comprise)',
+          '**Shuffle** : 5 minutes en moyenne sur crypto, licence Anjouan récente, rakeback continu 10 % en complément',
+          '**Stake** : moins de 2 heures sur toutes cryptos, support FR 24/7 pour suivre un retrait',
+          "**BC.Game** : 5 à 10 minutes sur BTC/ETH/USDT, 150+ cryptos acceptées, KYC différé jusqu'à 3 BTC",
+          '**Crésus** : moins de 24 heures toutes méthodes confondues (3 tests crédités), seul opérateur fiat du top à tenir ce délai sur carte bancaire',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Pourquoi mon retrait met-il autant de temps à être crédité ?',
+        answer:
+          "Trois raisons principales : (1) la vérification KYC n'est pas encore validée (compter 24-72 h au premier retrait), (2) votre demande arrive en dehors des heures ouvrées de l'équipe KYC (weekend, soir), ou (3) vous dépassez un plafond hebdomadaire et le retrait est étalé. Contactez le support de l'opérateur pour clarifier — un chat 7j/7 FR évite les délais supplémentaires de communication par e-mail.",
+      },
+      {
+        question: 'Puis-je retirer sur une méthode différente de celle utilisée pour déposer ?',
+        answer:
+          "Rarement. La plupart des opérateurs appliquent la règle du 'reverse withdrawal' : vous devez retirer sur la même méthode que celle utilisée pour déposer, au moins jusqu'au montant déposé. Au-delà, vous pouvez généralement choisir une autre méthode (virement SEPA par exemple). Cette règle est imposée par les obligations anti-blanchiment des prestataires de paiement.",
+      },
+      {
+        question: 'Les retraits crypto sont-ils vraiment instantanés ?',
+        answer:
+          "'Instantané' côté opérateur signifie que la transaction est émise vers la blockchain dans les secondes suivant la demande. Le délai final dépend de la confirmation blockchain : 10-30 minutes sur BTC, 1-5 minutes sur ETH et SOL, quelques secondes sur USDT TRC20. Rollbit et Shuffle annoncent des retraits en 30 secondes en pratique — c'est vrai sur SOL et USDT TRC20, un peu plus long sur BTC (10 min).",
+      },
+      {
+        question: 'Que faire si mon retrait est bloqué depuis plus de 72 heures ?',
+        answer:
+          "Première étape : vérifier dans votre espace joueur si des documents KYC supplémentaires sont demandés (le casino ne vous notifie pas toujours par e-mail). Deuxième étape : contacter le support par chat, pas par e-mail — réponse plus rapide. Troisième étape : si le blocage persiste et que l'opérateur est sous licence valide (Curaçao, MGA, Anjouan), déposer une plainte sur AskGamblers ou Casino.Guru qui médient souvent avec les opérateurs offshore.",
+      },
+      {
+        question: 'Quel est le délai de retrait le plus rapide actuellement sur le marché ?',
+        answer:
+          'Rollbit annonce et tient des retraits crypto en ~30 secondes sur BTC/ETH/SOL (blockchain comprise) — le plus rapide de notre comparatif. Shuffle suit à 5 minutes en moyenne. Pour les opérateurs fiat, Betclic (ANJ) tient le SEPA Instant sous 15 minutes (sourcé MediaPronos, mai 2026), ce qui est exceptionnel sur un opérateur agréé français.',
+      },
+      {
+        question: 'Les opérateurs ANJ sont-ils plus rapides que les offshore pour les retraits ?',
+        answer:
+          "Pas forcément. Les opérateurs ANJ (Winamax, Betclic, Unibet, PMU, PokerStars) traitent les retraits généralement en 24 à 48 heures pour la carte bancaire et le virement SEPA. Betclic se distingue avec le SEPA Instant sous 15 min. Mais aucun opérateur ANJ n'atteint la vitesse des casinos crypto offshore (30 secondes à 10 minutes). L'avantage ANJ est la protection juridique française (ANJ, séparation des fonds), pas la vitesse brute.",
+      },
+    ],
+    updatedAt: '2026-12-30',
+    nextRetest: '2027-03-30',
+  },
 ]
 
 const guideMap = new Map(guides.map((g) => [g.slug, g]))
