@@ -716,90 +716,110 @@ export const versusMatchups: VersusMatchup[] = [
     criteria: [
       {
         label: 'Bonus de bienvenue',
-        a: 'Bonus sans wager',
-        b: '1 000 € + 100 FS wager 35×',
-        winner: 'a',
-      },
-      { label: 'Catalogue', a: '1 500+ jeux', b: '5 000+ jeux', winner: 'b' },
-      {
-        label: 'Programme VIP',
-        a: 'VIP révisé accessible',
-        b: 'Cyber-City 6 niveaux, 15 % cashback',
+        a: '300 € + 100 tours (wager 40×)',
+        b: "Jusqu'à 1 000 € + 100 FS (wager 35×) + 100 FS sans wager",
         winner: 'b',
       },
-      { label: 'Application mobile', a: 'App native disponible', b: 'PWA', winner: 'a' },
-      { label: 'Délai retrait', a: '< 24 h', b: '< 24 h', winner: 'tie' },
-      { label: 'Support français', a: 'Chat FR 7j/7', b: 'Chat FR 7j/7', winner: 'tie' },
+      { label: 'Catalogue', a: '3 047 jeux', b: '5 000+ jeux', winner: 'b' },
+      {
+        label: 'Programme fidélité',
+        a: 'Missions quotidiennes + VIP révisé',
+        b: "Cyber-City 6 niveaux, cashback jusqu'à 15 %",
+        winner: 'b',
+      },
+      { label: 'RTP moyen mesuré', a: '95,8 %', b: '96,2 %', winner: 'b' },
+      { label: 'Expérience mobile', a: 'PWA, LCP 2,1 s', b: 'PWA installable', winner: 'tie' },
+      { label: 'Délai retrait', a: '24-48 h', b: '< 24 h', winner: 'b' },
+      {
+        label: 'Support français',
+        a: 'Chat FR (moins réactif la nuit)',
+        b: 'Chat FR 7j/7',
+        winner: 'b',
+      },
     ],
     sections: [
       {
         criterion: 'Conditions de bonus',
-        winner: 'a',
-        winnerLabel: 'Avantage Madnix',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
         aText:
-          "Madnix propose un bonus de bienvenue structurellement sans conditions de mise : les gains issus du bonus sont directement retirables, sans wager à remplir. Seules restrictions : mise maximale 5 €/tour pendant la période du bonus, et délai d'utilisation de 7-14 jours. Format rare sur le marché.",
+          'Madnix propose un bonus de bienvenue de 300 € + 100 tours gratuits après un premier dépôt de 20 € minimum, avec un wager de 40× sur le bonus — soit 12 000 € à miser avant de retirer les gains issus du bonus. Au-dessus de notre seuil de recommandation (35×).',
         bText:
-          "Casinozer offre un bonus de bienvenue plus élevé en nominal (jusqu'à 1 000 € + 100 Free Spins), mais avec un wager classique de 35× — soit 35 000 € à miser pour un bonus de 1 000 € entièrement débloqué. Le FS d'inscription (100 FS) est en revanche sans wager, plafonné à 250 € de gains.",
+          "Casinozer offre un bonus de bienvenue allant jusqu'à 1 000 € + 100 Free Spins avec un wager de 35× — plus accessible que celui de Madnix. Surtout, les 100 Free Spins d'inscription sont structurellement sans wager, gains directement retirables (plafond 250 €). Combinaison rare sur le marché offshore FR.",
       },
       {
         criterion: 'Catalogue de jeux',
         winner: 'b',
         winnerLabel: 'Avantage Casinozer',
         aText:
-          'Madnix propose environ 1 500 jeux via les grands studios (Pragmatic Play, NetEnt, Hacksaw Gaming). Sélection resserrée et bien curée, mais moins fournie que les concurrents sur les nouveautés.',
+          'Madnix propose 3 047 jeux précisément sourcés (juin 2026) via les grands studios (Pragmatic Play, NetEnt, Hacksaw Gaming, Microgaming, Yggdrasil). Catalogue large et bien curé, filtres par volatilité et provider efficaces. RTP moyen mesuré 95,8 %.',
         bText:
-          'Casinozer dépasse les 5 000 jeux via 66+ providers, dont une large sélection live (340 tables) et de jeux récents des studios Hacksaw, Nolimit City, Push Gaming. Un joueur qui aime explorer trouvera plus de nouveautés chez Casinozer.',
+          "Casinozer dépasse les 5 000 jeux via 66+ providers, dont une large sélection live (340 tables) et de nouveautés récentes des studios Hacksaw, Nolimit City, Push Gaming. Un joueur qui aime explorer trouvera plus de nouveautés chez Casinozer — écart d'environ 2 000 jeux au-dessus de Madnix.",
       },
       {
-        criterion: 'Programme VIP',
+        criterion: 'Programme de fidélité',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer (pour les gros volumes)',
+        aText:
+          "Madnix mise sur un système de missions quotidiennes : nouvelles missions chaque jour à minuit, points échangeables contre des bonus, progression sur 5 niveaux de fidélité. Format ludique et distinctif, apprécié par les joueurs qui veulent de l'engagement court-terme régulier.",
+        bText:
+          "Casinozer propose VIP Cyber-City, 6 niveaux progressifs (Microchip → Titan) avec cashback jusqu'à 15 % en argent réel, gestionnaire dédié aux niveaux hauts et plafond de retrait élargi à 250 000 €/mois. Programme plus structuré pour les gros volumes, plus prévisible sur le retour financier.",
+      },
+      {
+        criterion: 'Paiements et retraits',
         winner: 'b',
         winnerLabel: 'Avantage Casinozer',
         aText:
-          "Madnix a révisé récemment son programme VIP pour le rendre plus accessible — paliers transparents, avantages dès les premiers dépôts significatifs. L'offre reste moins structurée que les concurrents offshore historiques.",
+          "Madnix accepte VISA, Mastercard et Bitcoin (pas de PaySafeCard). Les délais de retrait sont de 24 à 48 heures selon la méthode. Support crypto limité au BTC — pas d'ETH ni d'USDT.",
         bText:
-          "Casinozer propose VIP Cyber-City, 6 niveaux progressifs (Microchip → Titan) avec cashback jusqu'à 15 % en argent réel, gestionnaire dédié et plafond de retrait élargi à 250 000 €/mois. Programme complet et accessible dès les premiers paliers.",
+          'Casinozer accepte VISA, Mastercard, Apple Pay, Skrill, Neteller et 3 cryptomonnaies (BTC, ETH, USDT) — gamme plus large que Madnix. Retraits moyens testés sous 24 h toutes méthodes confondues.',
       },
       {
-        criterion: 'Expérience mobile',
-        winner: 'a',
-        winnerLabel: 'Avantage Madnix',
+        criterion: 'Support client',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
         aText:
-          "Madnix dispose d'une application native (iOS et Android), avec notifications push et expérience optimisée pour le mobile. Un atout pour les joueurs qui privilégient le jeu depuis leur téléphone.",
+          "Madnix propose un chat francophone disponible mais moins réactif sur les créneaux de nuit — c'est l'un des bémols documentés. Pour un joueur qui joue tardivement, le support peut être un frein.",
         bText:
-          "Casinozer propose une PWA installable mais pas d'app native sur les stores. Qualité d'expérience correcte, mais ne match pas la fluidité d'une app dédiée.",
+          'Casinozer offre un chat francophone 7j/7 avec une disponibilité plus régulière sur toute la journée, y compris la nuit. Base de connaissances française bien structurée.',
       },
     ],
     verdictIntro:
-      'Pour un joueur qui déteste le wager et qui veut un onboarding sans friction, Madnix reste le choix le plus franc du marché. Pour un joueur régulier qui vise un catalogue large et un VIP structuré avec cashback, Casinozer prend les avantages de volume.',
+      "Casinozer l'emporte sur 6 critères, Madnix revendique les missions quotidiennes comme mécanique distinctive. Pour un joueur à la recherche d'un bonus plus accessible (wager 35× vs 40×, et 100 FS sans wager en complément), d'un catalogue plus large et d'un VIP plus structuré, Casinozer prend clairement le dessus. Madnix reste pertinent pour les joueurs qui privilégient l'engagement ludique quotidien plutôt que les paliers VIP classiques.",
     verdictA: [
-      'Vous détestez calculer un wager — le bonus Madnix est retirable directement',
-      "Vous jouez principalement depuis votre mobile — l'app native fait la différence",
-      'Vous préférez un catalogue resserré et bien curé à un catalogue tentaculaire',
+      "Vous aimez la mécanique des missions quotidiennes pour l'engagement court-terme",
+      'Vous préférez un catalogue large mais moins tentaculaire que les 5 000+ de Casinozer',
+      'Vous jouez essentiellement sur slots des grands studios (Pragmatic, NetEnt, Yggdrasil)',
     ],
     verdictB: [
-      'Vous cherchez un catalogue de 5 000+ jeux avec beaucoup de nouveautés',
-      "Le cashback jusqu'à 15 % en argent réel vous intéresse",
-      'Vous visez un programme VIP structuré avec paliers progressifs',
+      'Vous cherchez un bonus plus accessible : wager 35× + 100 FS sans wager en bonus',
+      'Vous voulez le catalogue le plus large de la comparaison (5 000+ jeux, 340 tables live)',
+      "Vous visez un programme VIP structuré avec cashback jusqu'à 15 % en argent réel",
     ],
     faq: [
       {
         question: 'Lequel convient mieux à un débutant casino en ligne ?',
         answer:
-          "Madnix. Son bonus sans wager retire la mécanique la plus complexe à comprendre pour un nouveau joueur, l'interface est plus simple, et l'app native facilite l'usage mobile. Casinozer convient mieux à un joueur qui a déjà l'expérience du wager et qui veut explorer un catalogue plus large.",
+          "Casinozer. Le wager de 35× sur son bonus principal est plus accessible que celui de Madnix (40×), et les 100 FS sans wager offerts à l'inscription permettent de retirer des gains directement sans avoir à comprendre la mécanique du wager. Le chat FR 7j/7 est également plus réactif. Madnix reste défendable pour un joueur qui a déjà l'habitude du wager et aime les missions quotidiennes de fidélité.",
       },
       {
         question: 'Puis-je utiliser les deux en parallèle ?',
         answer:
-          'Oui, aucune restriction CGU côté Madnix ou Casinozer sur la détention de comptes multiples chez différents opérateurs. Stratégie courante : Madnix pour les sessions courtes avec bonus sans wager, Casinozer pour les sessions longues sur catalogue large.',
+          'Oui, aucune restriction CGU côté Madnix ou Casinozer sur la détention de comptes multiples chez différents opérateurs. Stratégie courante : Casinozer comme compte principal pour son bonus plus accessible et son catalogue de 5 000+ jeux, Madnix en complément pour les sessions avec missions quotidiennes ou pour la variété ponctuelle.',
+      },
+      {
+        question: 'Lequel a vraiment un bonus sans conditions de mise ?',
+        answer:
+          "Casinozer. Ses 100 Free Spins offerts à l'inscription sont structurellement sans wager — les gains sont directement retirables, plafond 250 €. Son bonus de bienvenue casino complémentaire (jusqu'à 1 000 €) suit lui un wager classique de 35×. Madnix de son côté ne propose pas de bonus sans wager : son bonus de 300 € + 100 tours est soumis à un wager de 40× sur l'ensemble.",
       },
     ],
     metaTitleFr:
-      'Madnix vs Casinozer 2026 : lequel pour un bonus sans wager et un catalogue large ?',
-    metaTitleEn: 'Madnix vs Casinozer 2026: wager-free bonus or wider catalogue?',
+      'Madnix vs Casinozer 2026 : lequel choisir entre missions quotidiennes et VIP structuré ?',
+    metaTitleEn: 'Madnix vs Casinozer 2026: daily missions or structured VIP?',
     metaDescriptionFr:
-      "Madnix gagne sur le bonus (sans wager, gains retirables directement) et l'app mobile native. Casinozer prend le dessus sur le catalogue (5 000+ jeux) et le VIP Cyber-City (cashback 15 %). Comparatif sur 6 critères, 18+.",
+      "Casinozer l'emporte sur 6 des 7 critères testés : bonus plus accessible (wager 35× + 100 FS sans wager), catalogue 5 000+ jeux, VIP Cyber-City jusqu'à 15 % cashback, chat FR 7j/7 plus réactif. Madnix revendique ses missions quotidiennes distinctives. Face-à-face 2026, 18+.",
     metaDescriptionEn:
-      'Madnix wins on bonus (wager-free, winnings directly withdrawable) and native mobile app. Casinozer leads on catalogue (5,000+ games) and Cyber-City VIP (15% cashback). 6-criterion comparison, 18+.',
+      'Casinozer wins 6 out of 7 tested criteria: more accessible bonus (35× wager + 100 wager-free FS), 5,000+ game catalogue, Cyber-City VIP with up to 15% cashback, more responsive 7-day FR chat. Madnix retains its distinctive daily missions mechanic. 2026 face-off, 18+.',
   },
 
   // ── 7. Wild Sultan vs Lucky8 (deux VIP-first offshore FR) ─────────────────

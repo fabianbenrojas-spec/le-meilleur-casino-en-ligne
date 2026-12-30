@@ -87,10 +87,10 @@ const entries: AlternativesContent[] = [
           en: 'You prefer a bonus without wagering requirements',
         },
         body: {
-          fr: "Le bonus Crésus (200 € + 100 tours) est propre avec un wager raisonnable de 35×, mais il reste un bonus classique. Madnix propose des bonus structurellement sans wager : ce que vous gagnez avec le bonus est directement retirable, sans condition. L'offre monte à moins d'argent nominal mais le gain net est souvent meilleur.",
-          en: 'The Crésus bonus (€200 + 100 spins) is clean with a reasonable 35× wager, but it remains a classic bonus. Madnix offers structurally wager-free bonuses: anything you win from the bonus is directly withdrawable, no conditions attached. The headline amount is smaller but the net gain is often better.',
+          fr: "Le bonus Crésus (200 € + 100 tours) est propre avec un wager raisonnable de 35×, mais il reste un bonus classique. Casinozer propose 100 free spins structurellement sans conditions de mise à l'inscription — les gains sont directement retirables (plafond 250 €), format rare sur le marché offshore FR.",
+          en: 'The Crésus bonus (€200 + 100 spins) is clean with a reasonable 35× wager, but it remains a classic bonus. Casinozer offers 100 free spins structurally wager-free at sign-up — winnings are directly withdrawable (€250 cap), a rare format on the FR offshore market.',
         },
-        recommendedSlugs: ['madnix'],
+        recommendedSlugs: ['casinozer'],
       },
     ],
     whoShouldStay: {
@@ -145,8 +145,8 @@ const entries: AlternativesContent[] = [
           en: 'You want a larger welcome bonus',
         },
         body: {
-          fr: "Lucky8 propose un bonus de 150 % jusqu'à 450 € — correct mais modeste par rapport à la concurrence. Wild Sultan monte à 150 % jusqu'à 750 € + 140 tours gratuits, et Madnix propose un bonus sans conditions de mise qui rend les gains directement retirables.",
-          en: 'Lucky8 offers a 150% bonus up to €450 — correct but modest compared to the competition. Wild Sultan goes up to 150% up to €750 + 140 free spins, and Madnix offers a wager-free bonus making winnings directly withdrawable.',
+          fr: "Lucky8 propose un bonus de 150 % jusqu'à 450 € — correct mais modeste par rapport à la concurrence. Wild Sultan monte à 150 % jusqu'à 750 € + 140 tours gratuits, et Madnix propose un bonus nominal supérieur (300 € + 100 tours) avec un wager classique de 40×, intéressant pour qui a un budget suffisant pour dérouler les mises.",
+          en: 'Lucky8 offers a 150% bonus up to €450 — correct but modest compared to the competition. Wild Sultan goes up to 150% up to €750 + 140 free spins, and Madnix offers a higher nominal bonus (€300 + 100 spins) with a classic 40× wager, worthwhile for players with the budget to meet the wagering.',
         },
         recommendedSlugs: ['wild-sultan', 'madnix'],
       },
@@ -195,8 +195,8 @@ const entries: AlternativesContent[] = [
           en: 'Which alternative to Lucky8 for a better welcome bonus?',
         },
         answer: {
-          fr: "Wild Sultan (jusqu'à 750 € + 140 tours) et Madnix (bonus sans conditions de mise) sont les deux options qui battent clairement le 450 € de Lucky8. Le choix dépend du profil : nominal élevé avec wager classique, ou nominal modéré avec gains directement retirables.",
-          en: 'Wild Sultan (up to €750 + 140 spins) and Madnix (wager-free bonus) clearly beat the €450 Lucky8 bonus. The choice depends on profile: higher nominal with classic wager, or moderate nominal with directly withdrawable winnings.',
+          fr: "Wild Sultan (jusqu'à 750 € + 140 tours, wager 30×) et Madnix (300 € + 100 tours, wager 40×) sont les deux options qui battent clairement le 450 € de Lucky8 en nominal. Wild Sultan a le wager le plus bas du trio, Madnix a le catalogue le plus large (3 047 jeux) pour dérouler les mises du wager plus facilement. Pour un bonus réellement sans condition de mise, voir plutôt Casinozer (100 FS sans wager à l'inscription).",
+          en: 'Wild Sultan (up to €750 + 140 spins, 30× wager) and Madnix (€300 + 100 spins, 40× wager) clearly beat the €450 Lucky8 bonus in nominal terms. Wild Sultan has the lowest wager of the trio, Madnix has the widest catalogue (3,047 games) to roll wagering more easily. For a truly wager-free bonus, see Casinozer instead (100 FS wager-free at sign-up).',
         },
       },
       {
@@ -226,31 +226,31 @@ const entries: AlternativesContent[] = [
   {
     slug: 'madnix',
     whyLookElsewhere: {
-      fr: 'Madnix se démarque par son bonus sans conditions de mise — un argument fort pour qui a déjà été frustré par des wagers 40× ou 50×. Mais le format a ses limites : le bonus nominal est plus modeste, et le catalogue reste en dessous des 2 000 jeux des leaders du segment. Trois raisons concrètes peuvent justifier de regarder ailleurs.',
-      en: 'Madnix stands out with its wager-free bonus — a strong argument for anyone who has been frustrated by 40× or 50× wagering requirements. But the format has limits: the headline bonus is more modest, and the catalogue stays below the 2,000+ titles of segment leaders. Three concrete reasons may justify looking elsewhere.',
+      fr: "Madnix se démarque par un gros catalogue (3 047 jeux précisément sourcés en juin 2026) et son système de missions quotidiennes de fidélité — un argument fort pour qui aime explorer de nouveaux titres et aime la mécanique d'engagement court-terme. Mais le wager de 40× sur son bonus de bienvenue (300 € + 100 tours) reste au-dessus de notre seuil de recommandation, et le support francophone est moins réactif la nuit. Trois raisons concrètes peuvent justifier de regarder ailleurs.",
+      en: 'Madnix stands out with a large catalogue (3,047 games precisely sourced in June 2026) and its daily missions loyalty system — a strong argument for anyone who likes exploring new titles and short-term engagement mechanics. But the 40× wagering on its welcome bonus (€300 + 100 spins) remains above our recommendation threshold, and French support is less responsive at night. Three concrete reasons may justify looking elsewhere.',
     },
     topReasonsToSwitch: [
       {
         title: {
-          fr: 'Vous voulez un catalogue de jeux plus large',
-          en: 'You want a wider game catalogue',
+          fr: 'Vous voulez un wager plus accessible',
+          en: 'You want a more accessible wagering requirement',
         },
         body: {
-          fr: 'Madnix tourne autour de 1 500 jeux, suffisant mais inférieur à Crésus (2 100+) et Wild Sultan (2 000+). Si vous aimez explorer les sorties récentes des studios Hacksaw Gaming, Nolimit City ou Push Gaming, les deux alternatives couvrent mieux les nouveautés.',
-          en: 'Madnix hosts around 1,500 games, enough but below Crésus (2,100+) and Wild Sultan (2,000+). If you like exploring recent releases from Hacksaw Gaming, Nolimit City or Push Gaming, the two alternatives cover newcomers more thoroughly.',
+          fr: "Le wager de 40× sur le bonus Madnix (300 € + 100 tours) est au-dessus de notre seuil de recommandation (35×). Pour un wager plus souple à nominal comparable, Crésus (35× sur 200 € + 100 tours) et Wild Sultan (30× sur jusqu'à 750 € + 140 tours) sont les deux alternatives directes — même licence Curaçao, mêmes garanties pratiques.",
+          en: 'The 40× wager on the Madnix bonus (€300 + 100 spins) is above our recommendation threshold (35×). For a more accessible wager at comparable nominal, Crésus (35× on €200 + 100 spins) and Wild Sultan (30× on up to €750 + 140 spins) are the two direct alternatives — same Curaçao licence, same practical guarantees.',
         },
         recommendedSlugs: ['cresus', 'wild-sultan'],
       },
       {
         title: {
-          fr: 'Vous préférez un bonus nominal plus élevé',
-          en: 'You prefer a higher headline bonus',
+          fr: 'Vous préférez un bonus structurellement sans conditions de mise',
+          en: 'You prefer a structurally wager-free bonus',
         },
         body: {
-          fr: "Le bonus sans wager de Madnix est propre mais plafonné. Pour un montant nominal plus élevé avec des conditions de mise classiques (35× à 40×), Wild Sultan et Crésus offrent respectivement 750 € et 200 € + 100 tours — le gain potentiel est plus important si vous êtes à l'aise avec le wager.",
-          en: 'The Madnix wager-free bonus is clean but capped. For a higher headline amount with classic wagering (35× to 40×), Wild Sultan and Crésus offer respectively €750 and €200 + 100 spins — potential winnings are larger if you are comfortable with wagering.',
+          fr: "Le bonus Madnix est classique (wager 40×). Pour un bonus réellement sans conditions de mise à l'inscription, Casinozer propose 100 free spins wager-free avec gains directement retirables (plafond 250 €) — format rare sur le marché offshore FR.",
+          en: 'The Madnix bonus is classic (40× wager). For a truly wager-free sign-up bonus, Casinozer offers 100 free spins wager-free with winnings directly withdrawable (€250 cap) — a rare format on the FR offshore market.',
         },
-        recommendedSlugs: ['wild-sultan', 'cresus'],
+        recommendedSlugs: ['casinozer'],
       },
       {
         title: {
@@ -258,10 +258,10 @@ const entries: AlternativesContent[] = [
           en: 'You want a crypto casino with instant withdrawals',
         },
         body: {
-          fr: "Madnix accepte le Bitcoin mais reste hybride fiat/crypto. Pour une expérience 100 % crypto avec retraits sous 15 minutes et aucun KYC jusqu'à 2 BTC cumulés (soit plusieurs dizaines de milliers d'euros), Stake est la référence mondiale du segment.",
-          en: 'Madnix accepts Bitcoin but remains hybrid fiat/crypto. For a 100% crypto experience with withdrawals under 15 minutes and no KYC up to 2 BTC cumulative (tens of thousands of euros), Stake is the global benchmark in the segment.',
+          fr: "Madnix accepte le Bitcoin mais reste centré fiat. Pour une expérience 100 % crypto avec retraits sous 15 minutes et KYC différé jusqu'à 2 BTC cumulés (soit plusieurs dizaines de milliers d'euros), Stake est la référence mondiale du segment ; BC.Game propose un seuil KYC encore plus élevé (3 BTC) et un accès France sans VPN.",
+          en: 'Madnix accepts Bitcoin but stays fiat-centric. For a 100% crypto experience with withdrawals under 15 minutes and deferred KYC up to 2 BTC cumulated (tens of thousands of euros), Stake is the global segment benchmark; BC.Game offers an even higher KYC threshold (3 BTC) and France access without VPN.',
         },
-        recommendedSlugs: ['stake'],
+        recommendedSlugs: ['stake', 'bc-game'],
       },
       {
         title: {
@@ -269,25 +269,25 @@ const entries: AlternativesContent[] = [
           en: 'You are a high-roller aiming for a mature VIP programme',
         },
         body: {
-          fr: 'Le programme VIP de Madnix a été révisé récemment mais reste moins établi que ceux de Lucky8 (Privilege Club) et Wild Sultan (VIP sur invitation avec cashback 10 % instantané). Pour un volume mensuel supérieur à 2 000 € de mises, ces deux alternatives offrent un retour plus structuré.',
-          en: "Madnix's VIP programme was recently revised but remains less established than Lucky8's (Privilege Club) and Wild Sultan's (invitation-only VIP with 10% instant cashback). For a monthly wagering volume above €2,000, those two alternatives offer a more structured return.",
+          fr: 'Le programme de missions quotidiennes Madnix est ludique mais reste moins structuré pour les gros volumes que ceux de Lucky8 (Privilege Club sur invitation) et Wild Sultan (VIP sur invitation avec cashback 10 % instantané). Pour un volume mensuel supérieur à 2 000 € de mises, ces deux alternatives offrent un retour plus prévisible.',
+          en: "The Madnix daily missions programme is engaging but less structured for high volumes than Lucky8's (Privilege Club by invitation) and Wild Sultan's (invitation-only VIP with 10% instant cashback). For monthly wagering above €2,000, those two alternatives offer a more predictable return.",
         },
         recommendedSlugs: ['lucky8', 'wild-sultan'],
       },
     ],
     whoShouldStay: {
-      fr: "Madnix reste l'arme la plus efficace pour les joueurs occasionnels qui veulent éviter la mécanique du wager sans y réfléchir : vous recevez le bonus, vous jouez, vous retirez vos gains directement. Si vous jouez quelques fois par mois avec un budget sous 300 € et que vous détestez calculer un wager, Madnix reste le meilleur choix du lot.",
-      en: 'Madnix remains the most effective weapon for casual players who want to avoid wagering mechanics altogether: you get the bonus, you play, you withdraw the winnings directly. If you play a few times a month with a budget under €300 and you hate calculating wagers, Madnix remains the best pick.',
+      fr: "Madnix reste très solide pour les joueurs qui explorent régulièrement de nouveaux titres (3 047 jeux précisément sourcés en juin 2026, l'un des plus gros catalogues offshore FR) et qui apprécient la mécanique des missions quotidiennes de fidélité pour l'engagement court-terme. Si vous jouez plusieurs fois par semaine avec un budget suffisant pour dérouler le wager de 40×, et que la variété du catalogue prime sur les conditions de bonus, Madnix reste un choix défendable.",
+      en: 'Madnix remains very solid for players who regularly explore new titles (3,047 games precisely sourced in June 2026, one of the largest FR offshore catalogues) and who appreciate the daily missions loyalty mechanic for short-term engagement. If you play several times a week with a budget enough to roll the 40× wager, and variety of catalogue matters more than bonus terms, Madnix remains a defensible choice.',
     },
     faq: [
       {
         question: {
-          fr: 'Le bonus sans wager de Madnix est-il réellement sans aucune condition ?',
-          en: 'Is the Madnix wager-free bonus truly without any condition?',
+          fr: 'Le bonus de bienvenue Madnix a-t-il vraiment un wager de 40× ?',
+          en: 'Does the Madnix welcome bonus really have a 40× wager?',
         },
         answer: {
-          fr: "Le bonus est sans conditions de mise au sens strict : les gains issus du bonus sont directement retirables, sans wager à remplir. Deux restrictions résiduelles existent toutefois : une mise maximale par tour pendant la période du bonus (généralement 5 €), et un délai pour l'utiliser (7 à 14 jours selon l'offre).",
-          en: 'The bonus is wager-free in the strict sense: winnings from the bonus are directly withdrawable, no wagering to meet. Two residual restrictions still exist: a maximum bet per spin during the bonus period (generally €5), and a time window to use it (7 to 14 days depending on the offer).',
+          fr: 'Oui. Le bonus de 300 € + 100 tours est crédité après un premier dépôt de 20 € minimum, avec un wager de 40× sur le montant du bonus — soit 12 000 € cumulés à miser avant de retirer les gains issus du bonus. Les machines à sous contribuent à 100 %, les jeux de table à 10 % seulement. Délai de 30 jours. Pour un wager plus souple, Crésus (35×) et Wild Sultan (30×) sont les alternatives directes à nominal comparable.',
+          en: 'Yes. The €300 + 100 spins bonus is credited after a first deposit of at least €20, with a 40× wagering requirement on the bonus amount — i.e. €12,000 cumulated to roll before withdrawing bonus winnings. Slots contribute 100%, table games 10% only. 30-day window. For a more lenient wager, Crésus (35×) and Wild Sultan (30×) are the direct alternatives at comparable nominal.',
         },
       },
       {
@@ -296,8 +296,8 @@ const entries: AlternativesContent[] = [
           en: 'Can I use Madnix and another alternative in parallel?',
         },
         answer: {
-          fr: "Oui, aucune restriction côté Madnix. C'est même une stratégie courante : garder Madnix pour les sessions courtes avec bonus sans wager, et un autre casino (Crésus ou Wild Sultan) pour les sessions longues avec un catalogue plus large.",
-          en: "Yes, no restriction on Madnix's side. It is even a common strategy: keep Madnix for short sessions with wager-free bonus, and another casino (Crésus or Wild Sultan) for longer sessions with a wider catalogue.",
+          fr: "Oui, aucune restriction côté Madnix. C'est même une stratégie courante : garder Madnix comme compte principal pour son gros catalogue (3 047 jeux) et ses missions quotidiennes, et ouvrir Crésus ou Wild Sultan en complément pour leurs wagers plus accessibles (35× et 30×) lorsque vous voulez débloquer un bonus plus rapidement.",
+          en: "Yes, no restriction on Madnix's side. It is even a common strategy: keep Madnix as your main account for its large catalogue (3,047 games) and daily missions, and open Crésus or Wild Sultan on the side for their more accessible wagering (35× and 30×) when you want to unlock a bonus more quickly.",
         },
       },
       {
@@ -306,8 +306,8 @@ const entries: AlternativesContent[] = [
           en: 'Is Madnix more beginner-friendly than its alternatives?',
         },
         answer: {
-          fr: "Oui, essentiellement grâce au bonus sans wager qui supprime la mécanique la plus complexe à comprendre pour un nouveau joueur. L'interface est également plus simple que celle des concurrents. Pour un premier compte casino, Madnix est un choix défendable.",
-          en: 'Yes, mainly thanks to the wager-free bonus which removes the most complex mechanic for a new player to understand. The interface is also simpler than competitors. For a first casino account, Madnix is a defensible choice.',
+          fr: "Pas forcément pour un premier compte casino : le wager de 40× sur le bonus de bienvenue reste au-dessus de notre seuil de recommandation, ce qui demande déjà une bonne compréhension de la mécanique. Pour un vrai premier compte, Crésus (wager 35×, support FR 7j/7 testé 2 min, retraits < 24 h) est le choix plus direct. Madnix prend l'avantage pour un joueur qui a déjà l'habitude du wager et veut explorer un gros catalogue (3 047 jeux).",
+          en: 'Not necessarily for a first casino account: the 40× wagering on the welcome bonus is above our recommendation threshold, which already requires a good understanding of the mechanic. For a true first account, Crésus (35× wager, 7-day FR support tested at 2 min, withdrawals under 24h) is the more direct choice. Madnix takes the edge for a player already familiar with wagering who wants to explore a large catalogue (3,047 games).',
         },
       },
     ],
