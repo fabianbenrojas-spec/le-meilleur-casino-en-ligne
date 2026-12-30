@@ -29,14 +29,25 @@ export async function generateMetadata({
   const opB = operatorBySlug.get(matchup.slugB)
   if (!opA || !opB) return {}
   const isFr = locale === 'fr'
+  // Per-matchup meta overrides (set in versus-content.ts) take precedence on
+  // high-impression matchups where the generic title under-performs in CTR.
+  const defaultTitle = isFr
+    ? `${opA.name} vs ${opB.name} : lequel choisir en 2026 ?`
+    : `${opA.name} vs ${opB.name}: which to choose in 2026?`
+  const defaultDescription = isFr
+    ? `${opA.name} vs ${opB.name} : face-à-face sur le bonus, les jeux, les retraits, le support et la sécurité. Notre verdict par critère. 18+`
+    : `${opA.name} vs ${opB.name}: head-to-head on bonus, games, withdrawals, support and security. Our verdict by criterion. 18+`
+  const title = isFr ? (matchup.metaTitleFr ?? defaultTitle) : (matchup.metaTitleEn ?? defaultTitle)
+  const description = isFr
+    ? (matchup.metaDescriptionFr ?? defaultDescription)
+    : (matchup.metaDescriptionEn ?? defaultDescription)
   return {
-    title: isFr
-      ? `${opA.name} vs ${opB.name} : lequel choisir en 2026 ?`
-      : `${opA.name} vs ${opB.name}: which to choose in 2026?`,
-    description: isFr
-      ? `${opA.name} vs ${opB.name} : face-à-face sur le bonus, les jeux, les retraits, le support et la sécurité. Notre verdict par critère. 18+`
-      : `${opA.name} vs ${opB.name}: head-to-head on bonus, games, withdrawals, support and security. Our verdict by criterion. 18+`,
-    alternates: { languages: buildHreflang(`/versus/${slug}/`) },
+    title,
+    description,
+    alternates: {
+      canonical: `/versus/${slug}/`,
+      languages: buildHreflang(`/versus/${slug}/`),
+    },
   }
 }
 
