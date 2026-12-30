@@ -312,6 +312,337 @@ const entries: AlternativesContent[] = [
       },
     ],
   },
+
+  // ── Stake Casino ──────────────────────────────────────────────────────────
+  {
+    slug: 'stake',
+    whyLookElsewhere: {
+      fr: "Stake est la référence mondiale du casino crypto, mais trois limites peuvent pousser à regarder ailleurs : les restrictions géographiques régulières sur la France qui peuvent forcer à utiliser un VPN, l'absence totale de méthodes fiat (crypto exclusif), et un seuil VIP élitiste (10 000 € misés pour Bronze). Si l'un de ces points est bloquant, les alternatives ci-dessous couvrent le besoin crypto sans-KYC avec un meilleur accès France.",
+      en: 'Stake is the global reference for crypto casinos, but three limits may push you elsewhere: recurring geographic restrictions on France that may force a VPN, the complete absence of fiat methods (crypto only), and an elitist VIP threshold (€10,000 wagered for Bronze). If any is a dealbreaker, the alternatives below cover the no-KYC crypto need with better France access.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez un accès France sans VPN',
+          en: 'You want France access without a VPN',
+        },
+        body: {
+          fr: "Stake restreint parfois l'accès depuis la France, ce qui impose un VPN et expose à un blocage KYC lors d'un retrait. BC.Game accepte directement les joueurs français sans restriction géographique visible, et BitcoinPenguin est accessible depuis la France via son domaine .org principal.",
+          en: 'Stake sometimes restricts France access, forcing a VPN and risking a KYC block at withdrawal. BC.Game accepts French players directly with no visible geographic restriction, and BitcoinPenguin is accessible from France via its main .org domain.',
+        },
+        recommendedSlugs: ['bc-game', 'bitcoin-penguin'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un bonus de bienvenue structuré',
+          en: 'You want a structured welcome bonus',
+        },
+        body: {
+          fr: "Stake refuse le format bonus classique au profit des Daily Races (100 000 $/jour distribués par ranking). Les joueurs qui préfèrent un bonus garanti à l'inscription — montant fixe avec wager — trouvent mieux chez BC.Game (jusqu'à 20 000 $ sur 4 dépôts) ou BitStarz (500 € + 180 tours, hybride fiat/crypto).",
+          en: 'Stake refuses the classic bonus format in favour of Daily Races ($100,000/day distributed by ranking). Players who prefer a guaranteed sign-up bonus — fixed amount with wager — find better at BC.Game (up to $20,000 across 4 deposits) or BitStarz (€500 + 180 spins, hybrid fiat/crypto).',
+        },
+        recommendedSlugs: ['bc-game', 'bitstarz'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un casino hybride fiat et crypto',
+          en: 'You want a hybrid fiat and crypto casino',
+        },
+        body: {
+          fr: "Stake est 100 % crypto, aucune méthode fiat disponible. Pour un joueur qui veut déposer en euros par carte bancaire OU en crypto selon l'envie, BitStarz est l'une des rares plateformes à offrir les deux sans friction, avec un KYC différé jusqu'à 2 500 € cumulés.",
+          en: 'Stake is 100% crypto, no fiat method available. For a player who wants to deposit in euros by bank card OR in crypto on demand, BitStarz is one of the rare platforms that offers both without friction, with deferred KYC up to €2,500 cumulated.',
+        },
+        recommendedSlugs: ['bitstarz'],
+      },
+      {
+        title: {
+          fr: 'Vous cherchez un rakeback continu plutôt que des Daily Races',
+          en: 'You want continuous rakeback rather than Daily Races',
+        },
+        body: {
+          fr: 'Les Daily Races de Stake récompensent les gros volumes quotidiens — moins intéressant pour un joueur régulier à budget moyen. Rollbit et Shuffle proposent un rakeback continu (distribué en temps réel sur chaque mise), format plus prévisible et accessible aux volumes moyens.',
+          en: "Stake's Daily Races reward high daily volumes — less interesting for a regular player with a moderate budget. Rollbit and Shuffle offer continuous rakeback (distributed in real time on each bet), a more predictable format accessible to moderate volumes.",
+        },
+        recommendedSlugs: ['rollbit', 'shuffle'],
+      },
+    ],
+    whoShouldStay: {
+      fr: 'Si vous êtes un joueur crypto confirmé, acceptant un VPN et vigilant au KYC, et que vous valorisez les Stake Originals Provably Fair (Plinko, Mines, Crash) et les partenariats sport premium (UFC, F1), Stake reste la référence du segment. Pour un gros volume quotidien, les Daily Races 100 000 $ sont inégalées. Les alternatives ci-dessous valent le détour sur un critère précis — accès France, bonus structuré, hybride fiat — pas pour remplacer Stake globalement.',
+      en: 'If you are an experienced crypto player, comfortable with a VPN and vigilant about KYC, and you value Stake Originals Provably Fair (Plinko, Mines, Crash) and premium sports partnerships (UFC, F1), Stake remains the segment reference. For high daily volumes, the $100,000 Daily Races are unmatched. The alternatives below are worth it on a specific criterion — France access, structured bonus, hybrid fiat — not as a wholesale replacement.',
+    },
+    faq: [
+      {
+        question: {
+          fr: 'Quelle alternative à Stake pour un joueur français sans VPN ?',
+          en: 'Which alternative to Stake for a French player without VPN?',
+        },
+        answer: {
+          fr: 'BC.Game est actuellement la meilleure option : accessible directement depuis la France, 150+ cryptos acceptées, seuil KYC différé à 3 BTC (plus souple que Stake). BitcoinPenguin reste aussi accessible depuis la France, avec une focale 100 % anonymat crypto.',
+          en: 'BC.Game is currently the best option: accessible from France directly, 150+ cryptos accepted, deferred KYC up to 3 BTC (more lenient than Stake). BitcoinPenguin also stays accessible from France, with a 100% crypto anonymity focus.',
+        },
+      },
+      {
+        question: {
+          fr: 'Puis-je conserver un compte Stake et en ouvrir un autre en parallèle ?',
+          en: 'Can I keep a Stake account and open another in parallel?',
+        },
+        answer: {
+          fr: "Oui, les CGU de Stake n'interdisent pas la détention de comptes chez d'autres opérateurs. Stratégie courante : garder Stake pour les sessions crypto haut volume et les Daily Races, et ouvrir BitStarz ou BC.Game pour les bonus de bienvenue structurés ou les sessions en fiat.",
+          en: "Yes, Stake's terms do not prevent holding accounts at other operators. Common strategy: keep Stake for high-volume crypto sessions and Daily Races, and open BitStarz or BC.Game for structured welcome bonuses or fiat sessions.",
+        },
+      },
+      {
+        question: {
+          fr: 'Le seuil KYC de Stake est-il vraiment 2 BTC pour un joueur français ?',
+          en: "Is Stake's KYC threshold really 2 BTC for a French player?",
+        },
+        answer: {
+          fr: 'Le seuil nominal publié est de 2 BTC cumulés sur retraits. En pratique, le KYC peut être déclenché plus tôt si Stake détecte une IP française persistante ou un signal AML du prestataire de paiement. Pour un KYC réellement différé plus longtemps, BC.Game (3 BTC) est le meilleur candidat du segment.',
+          en: 'The nominal threshold published is 2 BTC cumulated on withdrawals. In practice, KYC can trigger earlier if Stake detects a persistent French IP or an AML signal from the payment processor. For a truly longer-deferred KYC, BC.Game (3 BTC) is the best candidate in the segment.',
+        },
+      },
+    ],
+  },
+
+  // ── BC.Game ───────────────────────────────────────────────────────────────
+  {
+    slug: 'bc-game',
+    whyLookElsewhere: {
+      fr: "BC.Game est l'un des deux plus gros casinos crypto du marché avec 8 000+ jeux et un KYC différé jusqu'à 3 BTC, mais son bonus de bienvenue complexe (étalé sur 4 dépôts avec wager 40×) et son support francophone limité peuvent décevoir les joueurs qui veulent plus de simplicité ou un chat français réellement réactif. Les alternatives ci-dessous couvrent ces besoins.",
+      en: 'BC.Game is one of the two largest crypto casinos with 8,000+ games and KYC deferred up to 3 BTC, but its complex welcome bonus (spread across 4 deposits with 40× wagering) and limited French support may disappoint players who want more simplicity or truly responsive French chat. The alternatives below cover those needs.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez un support francophone 24/7 réellement réactif',
+          en: 'You want truly responsive 24/7 French support',
+        },
+        body: {
+          fr: "BC.Game dispose d'une interface française mais le volume du support francophone est limité — les réponses sont plus précises en anglais. Pour un chat FR 24/7 testé sous 2 minutes, Stake est la référence du segment crypto ; Crésus propose l'équivalent côté fiat/hybride.",
+          en: 'BC.Game has a French interface but French support volume is limited — answers are more precise in English. For 24/7 FR chat tested under 2 minutes, Stake is the crypto-segment benchmark; Crésus offers the equivalent on the fiat/hybrid side.',
+        },
+        recommendedSlugs: ['stake', 'cresus'],
+      },
+      {
+        title: {
+          fr: 'Vous préférez un bonus de bienvenue simple',
+          en: 'You prefer a simple welcome bonus',
+        },
+        body: {
+          fr: "Le bonus BC.Game jusqu'à 20 000 $ est étalé sur 4 dépôts avec wagers distincts — complexe à optimiser. BitStarz (500 € + 180 tours en un seul bonus de bienvenue classique) et Shuffle (rakeback 10 % en continu, pas de bonus à débloquer) proposent des formats plus lisibles.",
+          en: 'The BC.Game bonus up to $20,000 is spread across 4 deposits with distinct wagers — complex to optimise. BitStarz (€500 + 180 spins in a single classic welcome bonus) and Shuffle (10% continuous rakeback, no bonus to unlock) offer more readable formats.',
+        },
+        recommendedSlugs: ['bitstarz', 'shuffle'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un casino hybride fiat et crypto',
+          en: 'You want a hybrid fiat and crypto casino',
+        },
+        body: {
+          fr: "BC.Game est centré crypto avec un support fiat limité. BitStarz accepte à la fois fiat (VISA, Mastercard, EUR) et crypto (BTC, ETH, LTC) sans friction, ce qui en fait le meilleur choix pour un joueur qui veut jongler entre les deux méthodes selon l'envie.",
+          en: 'BC.Game is crypto-centric with limited fiat support. BitStarz accepts both fiat (VISA, Mastercard, EUR) and crypto (BTC, ETH, LTC) without friction, making it the best choice for a player who wants to switch between methods on demand.',
+        },
+        recommendedSlugs: ['bitstarz'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Si vous valorisez un catalogue gigantesque (8 000+ jeux, 60+ providers), le seuil KYC différé parmi les plus souples du marché (3 BTC cumulés), l'acceptation de 150+ cryptomonnaies et l'accès France sans VPN, BC.Game reste la référence pour un joueur crypto confirmé. Les alternatives ci-dessous valent sur un critère précis, pas comme remplacement global.",
+      en: 'If you value a huge catalogue (8,000+ games, 60+ providers), one of the most lenient KYC thresholds on the market (3 BTC cumulated), acceptance of 150+ cryptocurrencies and France access without VPN, BC.Game remains the reference for an experienced crypto player. The alternatives below are worth it on a specific criterion, not as a wholesale replacement.',
+    },
+    faq: [
+      {
+        question: {
+          fr: 'BC.Game ou Stake : lequel choisir en 2026 ?',
+          en: 'BC.Game or Stake: which to choose in 2026?',
+        },
+        answer: {
+          fr: "BC.Game l'emporte sur l'accès France sans VPN, le catalogue (8 000+ vs 3 500 jeux), le nombre de cryptos (150+ vs 7) et le seuil KYC (3 BTC vs 2). Stake garde l'avantage sur le support francophone 24/7 et les Stake Originals Provably Fair. Pour un résident français, BC.Game est le choix plus pratique ; pour un puriste crypto international, Stake reste le benchmark.",
+          en: 'BC.Game wins on France access without VPN, catalogue (8,000+ vs 3,500 games), number of cryptos (150+ vs 7) and KYC threshold (3 BTC vs 2). Stake retains the edge on 24/7 French support and Stake Originals Provably Fair. For a French resident, BC.Game is the more practical choice; for an international crypto purist, Stake remains the benchmark.',
+        },
+      },
+      {
+        question: {
+          fr: 'Puis-je combiner BC.Game et un casino fiat classique en parallèle ?',
+          en: 'Can I combine BC.Game and a classic fiat casino in parallel?',
+        },
+        answer: {
+          fr: 'Oui. Stratégie courante : BC.Game pour les sessions crypto avec KYC différé, et Crésus ou Casinozer pour les sessions en euros avec bonus structuré et support francophone. Aucune restriction CGU côté BC.Game sur la détention de comptes multiples chez différents opérateurs.',
+          en: "Yes. Common strategy: BC.Game for crypto sessions with deferred KYC, and Crésus or Casinozer for euro sessions with structured bonus and French support. No restriction on BC.Game's side regarding holding multiple accounts at different operators.",
+        },
+      },
+      {
+        question: {
+          fr: 'BC.Game propose-t-il un vrai cashback ou juste un rakeback ?',
+          en: 'Does BC.Game offer real cashback or just rakeback?',
+        },
+        answer: {
+          fr: "BC.Game propose du rakeback continu (pourcentage des mises retourné en temps réel) via son programme VIP progressif, plutôt qu'un cashback hebdomadaire classique. Pour un cashback instantané à 10 % sur chaque dépôt sans palier à atteindre, Wild Sultan est la référence côté offshore FR non-crypto.",
+          en: 'BC.Game offers continuous rakeback (percentage of bets returned in real time) via its progressive VIP programme, rather than a classic weekly cashback. For 10% instant cashback on every deposit without tier threshold, Wild Sultan is the benchmark on the non-crypto offshore FR side.',
+        },
+      },
+    ],
+  },
+
+  // ── BitStarz ──────────────────────────────────────────────────────────────
+  {
+    slug: 'bitstarz',
+    whyLookElsewhere: {
+      fr: 'BitStarz est le choix équilibré du segment crypto — hybride fiat/crypto, 4 000+ jeux, réputation solide depuis 2014 — mais son wager de 40× est au-dessus de notre seuil de recommandation et son interface française reste basique. Trois raisons concrètes peuvent justifier de regarder ailleurs.',
+      en: 'BitStarz is the balanced choice of the crypto segment — hybrid fiat/crypto, 4,000+ games, solid reputation since 2014 — but its 40× wagering is above our recommendation threshold and its French interface stays basic. Three concrete reasons may justify looking elsewhere.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez un wager plus bas',
+          en: 'You want a lower wagering requirement',
+        },
+        body: {
+          fr: 'Le wager de 40× sur le bonus BitStarz est au-dessus de notre seuil de recommandation (35×). Crésus (wager 35×) et Wild Sultan (wager 30×) offrent des conditions plus accessibles à montant de bonus comparable.',
+          en: "BitStarz's 40× wager is above our recommendation threshold (35×). Crésus (35× wager) and Wild Sultan (30× wager) offer more accessible conditions at comparable bonus amounts.",
+        },
+        recommendedSlugs: ['cresus', 'wild-sultan'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez une interface française de qualité',
+          en: 'You want a quality French interface',
+        },
+        body: {
+          fr: "L'interface française de BitStarz est présente mais basique — l'expérience est clairement meilleure en anglais. Pour un casino crypto avec interface et support français de qualité, Stake (chat 24/7 FR) ou Crésus (côté fiat/hybride) sont les deux références.",
+          en: "BitStarz's French interface is present but basic — the experience is clearly better in English. For a crypto casino with quality French interface and support, Stake (24/7 FR chat) or Crésus (on the fiat/hybrid side) are the two benchmarks.",
+        },
+        recommendedSlugs: ['stake', 'cresus'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un catalogue encore plus large',
+          en: 'You want an even larger catalogue',
+        },
+        body: {
+          fr: 'Les 4 000+ jeux BitStarz restent corrects mais en dessous des leaders volume : BC.Game affiche 8 000+ titres avec 60+ providers, et Casinozer monte à 5 000+ jeux dont 340 tables live. Pour qui veut explorer les sorties récentes de tous les studios, ces deux alternatives couvrent plus largement.',
+          en: "The 4,000+ BitStarz games stay correct but below the volume leaders: BC.Game lists 8,000+ titles with 60+ providers, and Casinozer reaches 5,000+ games including 340 live tables. For those who want to explore all studios' recent releases, these two alternatives cover more broadly.",
+        },
+        recommendedSlugs: ['bc-game', 'casinozer'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "BitStarz reste l'arme la plus efficace pour un joueur qui veut le meilleur des deux mondes : hybride fiat et crypto sans friction, KYC différé jusqu'à 2 500 €, et une réputation établie depuis 2014 (distinctions AskGamblers récurrentes). Pour un joueur qui alterne dépôts carte bancaire et dépôts crypto selon l'envie, aucune autre alternative ne tient la comparaison.",
+      en: 'BitStarz remains the most effective weapon for a player who wants the best of both worlds: hybrid fiat and crypto without friction, deferred KYC up to €2,500, and a reputation established since 2014 (recurring AskGamblers distinctions). For a player who alternates bank-card and crypto deposits on demand, no other alternative holds up to the comparison.',
+    },
+    faq: [
+      {
+        question: {
+          fr: 'BitStarz accepte-t-il vraiment les joueurs français ?',
+          en: 'Does BitStarz really accept French players?',
+        },
+        answer: {
+          fr: "Oui, BitStarz accepte les joueurs français sans restriction géographique visible. L'inscription, le dépôt (fiat ou crypto) et le retrait fonctionnent depuis une IP française sans VPN. L'opérateur n'est pas agréé ANJ — vous restez hors du cadre réglementaire français — mais l'accès est direct.",
+          en: 'Yes, BitStarz accepts French players with no visible geographic restriction. Sign-up, deposit (fiat or crypto) and withdrawal work from a French IP without VPN. The operator is not ANJ-licensed — you stay outside the French regulatory framework — but access is direct.',
+        },
+      },
+      {
+        question: {
+          fr: "Le KYC différé jusqu'à 2 500 € est-il réellement appliqué ?",
+          en: 'Is the deferred KYC up to €2,500 actually applied?',
+        },
+        answer: {
+          fr: "Dans la pratique, oui. Les retraits sous 2 500 € cumulés passent sans vérification documentaire tant que le compte ne déclenche pas d'alerte AML automatique. Au-delà du seuil, BitStarz demande une pièce d'identité et un justificatif de domicile — procédure standard. Pour un seuil plus élevé (3 BTC), BC.Game est l'alternative à considérer.",
+          en: 'In practice, yes. Withdrawals under €2,500 cumulated pass without documentary verification as long as the account does not trigger an automatic AML alert. Beyond the threshold, BitStarz requests an ID and proof of address — standard procedure. For a higher threshold (3 BTC), BC.Game is the alternative to consider.',
+        },
+      },
+      {
+        question: {
+          fr: 'Peut-on jouer sur BitStarz en euros uniquement, sans crypto ?',
+          en: 'Can you play on BitStarz in euros only, without crypto?',
+        },
+        answer: {
+          fr: "Oui, BitStarz accepte VISA, Mastercard et le virement SEPA en euros. La particularité hybride de BitStarz permet justement de jouer sans toucher à la crypto si vous préférez. L'interface distingue clairement les deux modes à l'inscription.",
+          en: "Yes, BitStarz accepts VISA, Mastercard and SEPA bank transfer in euros. BitStarz's hybrid setup is precisely designed to let you play without touching crypto if you prefer. The interface clearly distinguishes both modes at sign-up.",
+        },
+      },
+    ],
+  },
+
+  // ── Shuffle ───────────────────────────────────────────────────────────────
+  {
+    slug: 'shuffle',
+    whyLookElsewhere: {
+      fr: 'Shuffle est un casino crypto jeune (2022) qui mise sur le rakeback continu plutôt que sur un bonus de bienvenue classique. Son approche séduit les joueurs crypto confirmés mais ne convient pas à tout le monde : catalogue encore modeste, pas de support francophone dédié, et historique public plus court que les leaders historiques du segment.',
+      en: 'Shuffle is a young crypto casino (2022) that bets on continuous rakeback rather than a classic welcome bonus. Its approach appeals to experienced crypto players but does not fit everyone: still-modest catalogue, no dedicated French support, and shorter public history than historic segment leaders.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez un catalogue plus large',
+          en: 'You want a wider catalogue',
+        },
+        body: {
+          fr: 'Shuffle propose environ 3 500 jeux, correct mais en dessous des leaders du segment crypto. BC.Game (8 000+ jeux, 60+ providers) et BitStarz (4 000+ jeux avec grands studios) offrent une sélection nettement plus fournie, notamment sur les nouveautés de Hacksaw Gaming, Nolimit City et Push Gaming.',
+          en: 'Shuffle offers around 3,500 games, correct but below the segment leaders. BC.Game (8,000+ games, 60+ providers) and BitStarz (4,000+ games with major studios) offer a significantly wider selection, especially on recent releases from Hacksaw Gaming, Nolimit City and Push Gaming.',
+        },
+        recommendedSlugs: ['bc-game', 'bitstarz'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un historique plus long et une réputation établie',
+          en: 'You want a longer track record and established reputation',
+        },
+        body: {
+          fr: "Shuffle a été lancé en 2022 — opérateur jeune sans l'historique AskGamblers ou Trustpilot d'un BitStarz (2014) ou d'un Stake (2017). Pour un premier compte crypto sans-KYC, les leaders historiques offrent plus de visibilité sur les plaintes et les paiements effectifs.",
+          en: 'Shuffle launched in 2022 — a young operator without the AskGamblers or Trustpilot history of a BitStarz (2014) or Stake (2017). For a first no-KYC crypto account, historic leaders offer more visibility on complaints and actual payments.',
+        },
+        recommendedSlugs: ['bitstarz', 'stake'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un support francophone dédié',
+          en: 'You want dedicated French support',
+        },
+        body: {
+          fr: "Shuffle n'a pas de support francophone dédié — l'interface et le chat sont uniquement en anglais. Pour un casino crypto avec support FR, Stake (chat 24/7 FR testé sous 2 min) reste la référence du segment, et Crésus propose l'équivalent côté fiat/hybride.",
+          en: 'Shuffle has no dedicated French support — the interface and chat are English only. For a crypto casino with FR support, Stake (24/7 FR chat tested under 2 min) remains the segment reference, and Crésus offers the equivalent on the fiat/hybrid side.',
+        },
+        recommendedSlugs: ['stake', 'cresus'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Shuffle convient à un joueur crypto confirmé qui préfère un rakeback 10 % distribué en continu plutôt qu'un bonus de bienvenue classique à débloquer, et qui n'a pas besoin de support francophone. La licence Anjouan récente et les BC Originals (Dice, Crash) distinctifs en font une option de diversification intéressante pour qui joue déjà sur Stake ou BC.Game et veut tester un nouvel entrant crédible.",
+      en: 'Shuffle suits an experienced crypto player who prefers a continuous 10% rakeback over a classic welcome bonus to unlock, and does not need French support. The recent Anjouan licence and distinctive BC Originals (Dice, Crash) make it an interesting diversification option for anyone already playing on Stake or BC.Game who wants to test a credible new entrant.',
+    },
+    faq: [
+      {
+        question: {
+          fr: 'Shuffle est-il fiable malgré son lancement récent (2022) ?',
+          en: 'Is Shuffle reliable despite its recent 2022 launch?',
+        },
+        answer: {
+          fr: "Shuffle dispose d'une licence Anjouan (OFA) valide — cadre réglementaire offshore récent mais reconnu. Les retours publics sur AskGamblers et Trustpilot sont encore peu nombreux (volume de référence faible), ce qui limite la visibilité sur les paiements effectifs à grande échelle. Pour un premier compte crypto sans-KYC, BitStarz (2014) ou Stake (2017) offrent plus d'antécédent.",
+          en: 'Shuffle holds a valid Anjouan (OFA) licence — recent but recognised offshore regulatory framework. Public feedback on AskGamblers and Trustpilot is still limited (small reference volume), which restricts visibility on actual large-scale payments. For a first no-KYC crypto account, BitStarz (2014) or Stake (2017) offer more track record.',
+        },
+      },
+      {
+        question: {
+          fr: 'Comment fonctionne le rakeback 10 % de Shuffle ?',
+          en: "How does Shuffle's 10% rakeback work?",
+        },
+        answer: {
+          fr: "Le rakeback de 10 % est appliqué en temps réel sur chaque mise placée, crédité directement sur le solde réel sans wager à remplir. C'est l'un des rares opérateurs crypto à offrir ce format sans palier VIP préalable à atteindre. Format proche de celui de Rollbit, et nettement différent du cashback hebdomadaire variable de Lucky8.",
+          en: "The 10% rakeback is applied in real time on every placed bet, credited directly to the real balance with no wagering to meet. Shuffle is one of the rare crypto operators to offer this format without a prior VIP tier to reach. Format similar to Rollbit's, and clearly different from Lucky8's variable weekly cashback.",
+        },
+      },
+      {
+        question: {
+          fr: 'Puis-je combiner Shuffle et un autre casino crypto en parallèle ?',
+          en: 'Can I combine Shuffle and another crypto casino in parallel?',
+        },
+        answer: {
+          fr: 'Oui, aucune restriction CGU côté Shuffle. Stratégie courante : Shuffle pour le rakeback continu sur un volume régulier, Stake ou BC.Game pour un gros bonus occasionnel ou des Daily Races, BitStarz pour les sessions en fiat.',
+          en: "Yes, no restriction on Shuffle's side. Common strategy: Shuffle for continuous rakeback on a regular volume, Stake or BC.Game for an occasional large bonus or Daily Races, BitStarz for fiat sessions.",
+        },
+      },
+    ],
+  },
 ]
 
 /** Map slug → enriched alternatives content for O(1) lookup. */
