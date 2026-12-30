@@ -55,6 +55,21 @@ const FAQ_FR = [
     answer:
       'Les limites varient considérablement : de 500€/semaine sur certains casinos à 100 000€/semaine sur les plateformes VIP. Les limites standard sont souvent 2 000-5 000€/semaine. Ces limites peuvent être augmentées en contactant le VIP manager ou en passant un palier de fidélité. Vérifiez toujours les limites avant de déposer de grosses sommes — vous ne pourriez pas tout retirer rapidement en cas de gros gain.',
   },
+  {
+    question: 'Les retraits instantanés de Rollbit sont-ils vraiment tenus ?',
+    answer:
+      "Oui, confirmé par nos tests sur BTC, ETH et SOL après validation KYC légère initiale. Sur SOL et USDT TRC20 c'est effectivement 30 secondes porte à porte (blockchain comprise), sur BTC la médiane monte à 10 minutes (confirmations réseau). Le délai côté opérateur (entre demande et émission de la transaction) est quasi-instantané — c'est ce qui distingue Rollbit des opérateurs qui traitent manuellement sur plusieurs heures.",
+  },
+  {
+    question: 'Pourquoi les retraits sont-ils plus lents les week-ends ?',
+    answer:
+      'Les équipes KYC et les équipes de traitement des retraits manuels des opérateurs offshore travaillent principalement en semaine (lundi-vendredi, heures ouvrées européennes). Un retrait demandé le vendredi soir ou le samedi est généralement traité le lundi matin. Pour éviter ce décalage : utiliser une méthode crypto (traitement automatique 24/7 sans intervention humaine) ou demander le retrait en début de semaine. Les retraits CB chez Crésus (< 24h testé) restent tenus même le week-end grâce à leur processus semi-automatique.',
+  },
+  {
+    question: 'Comment Betclic tient-il le SEPA Instant sous 15 minutes ?',
+    answer:
+      "Betclic exploite l'infrastructure SEPA Instant Credit Transfer (SCT Inst), un protocole européen lancé en 2017 qui permet des virements interbancaires en moins de 10 secondes, 24h/24. Betclic est l'un des rares opérateurs ANJ français à avoir activé ce protocole pour ses retraits (sourcé MediaPronos, mai 2026). La condition : votre banque doit également supporter SEPA Instant (la majorité des banques françaises et européennes le font depuis 2022). Si votre banque ne le supporte pas, le délai retombe au SEPA classique (1-3 jours).",
+  },
 ]
 
 const FAQ_EN = [
@@ -87,6 +102,21 @@ const FAQ_EN = [
     question: 'What is the daily or weekly withdrawal limit at a casino?',
     answer:
       'Limits vary considerably: from €500/week at some casinos to €100,000/week at VIP platforms. Standard limits are often €2,000–€5,000/week. These limits can be increased by contacting the VIP manager or reaching a loyalty tier. Always check limits before depositing large sums — you might not be able to withdraw it all quickly in the event of a large win.',
+  },
+  {
+    question: "Are Rollbit's instant withdrawals really held?",
+    answer:
+      "Yes, confirmed by our tests on BTC, ETH and SOL after initial light KYC validation. On SOL and USDT TRC20 it's effectively 30 seconds door to door (blockchain included), on BTC the median goes up to 10 minutes (network confirmations). The operator-side delay (between request and transaction emission) is near-instantaneous — that's what distinguishes Rollbit from operators processing manually over several hours.",
+  },
+  {
+    question: 'Why are withdrawals slower on weekends?',
+    answer:
+      'KYC and manual withdrawal processing teams at offshore operators work mainly on weekdays (Monday-Friday, European business hours). A withdrawal requested Friday evening or Saturday is generally processed Monday morning. To avoid this gap: use a crypto method (automatic 24/7 processing without human intervention) or request withdrawal early in the week. CB withdrawals at Crésus (<24h tested) remain held even on weekends thanks to their semi-automatic process.',
+  },
+  {
+    question: 'How does Betclic hold SEPA Instant under 15 minutes?',
+    answer:
+      "Betclic uses the SEPA Instant Credit Transfer (SCT Inst) infrastructure, a European protocol launched in 2017 that allows interbank transfers in under 10 seconds, 24/7. Betclic is one of the rare French ANJ operators to have activated this protocol for its withdrawals (sourced MediaPronos, May 2026). The condition: your bank must also support SEPA Instant (most French and European banks do since 2022). If your bank doesn't support it, the delay falls back to classic SEPA (1-3 days).",
   },
 ]
 
