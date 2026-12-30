@@ -45,48 +45,97 @@ interface GuideData {
 const guides: GuideData[] = [
   {
     slug: 'legalite',
-    title: 'Légalité des casinos en ligne en France — tout comprendre',
-    titleEn: 'Online Casino Legality in France — everything you need to know',
+    title: 'Légalité des casinos en ligne en France — guide complet 2026',
+    titleEn: 'Online Casino Legality in France — complete 2026 guide',
     description:
-      "Casino en ligne et loi française : ce qui est autorisé, le rôle de l'ANJ, et les risques réels pour les joueurs.",
+      "Casino en ligne et loi française : ce que l'ANJ autorise, le statut des opérateurs offshore, les risques réels pour les joueurs français et la jurisprudence applicable en 2026.",
     eyebrow: 'Guide juridique',
     tldr: [
-      "Jouer sur un casino étranger n'est pas illégal pour un particulier en France.",
-      "Seuls les opérateurs sans licence ANJ sont dans l'illégalité — pas les joueurs.",
-      'Vos gains aux jeux de hasard ne sont pas imposables en France.',
+      "Jouer sur un casino offshore n'est pas une infraction pour le joueur particulier français — c'est l'opérateur qui porte la responsabilité réglementaire.",
+      "L'ANJ n'agrée que 3 verticales en ligne : poker, paris sportifs, paris hippiques. Les jeux de casino (slots, roulette, blackjack) ne sont pas autorisés en ligne en France.",
+      'Les gains occasionnels aux jeux de hasard ne sont pas imposables (doctrine BOI-RSA-CHAMP-10-10-20), mais les comptes offshore doivent être déclarés (formulaire 3916).',
     ],
-    readTime: 5,
-    difficulty: 'Débutant',
+    readTime: 9,
+    difficulty: 'Intermédiaire',
     topic: 'legal',
     iconPath: 'M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z',
     sections: [
       {
         id: 'cadre',
-        title: 'Le cadre légal français',
+        title: 'Le cadre légal français — ce que la loi dit vraiment',
         prose: [
-          "En France, les jeux d'argent en ligne sont régulés par l'Autorité Nationale des Jeux (ANJ). Cependant, cette régulation ne couvre pas les casinos en ligne — seulement les paris sportifs, le poker et les pronostics hippiques.",
-          "Les casinos en ligne opèrent donc dans un vide juridique partiel pour les joueurs français. Il n'est pas illégal pour un particulier d'y jouer, mais les opérateurs sans licence française n'ont pas le droit de proposer activement leurs services en France.",
+          "En France, les jeux d'argent en ligne sont régulés par **l'Autorité Nationale des Jeux (ANJ)**, créée en 2020 pour remplacer l'ARJEL. Cette régulation découle de la loi du 12 mai 2010 qui a ouvert partiellement le marché à la concurrence, mais sur un périmètre strict.",
+          "L'ANJ n'agrée que trois verticales en ligne : **le poker, les paris sportifs et les paris hippiques**. Les jeux de casino proprement dits — machines à sous, roulette, blackjack, baccarat, casino live — sont **exclus du périmètre ANJ**. Un opérateur français ne peut tout simplement pas obtenir d'agrément pour les proposer, et ne peut donc pas les commercialiser légalement en France.",
+          "Les casinos physiques (environ 200 établissements répartis sur le territoire) restent eux encadrés par le Code de la sécurité intérieure et le Ministère de l'Intérieur, mais leur régime ne s'étend pas au numérique. Un projet de loi casino en ligne a été évoqué fin 2023 puis retiré sous pression du lobby casino physique — aucun calendrier de réouverture n'est publié en 2026.",
         ],
       },
       {
-        id: 'risques',
-        title: 'Les risques réels',
+        id: 'operateurs-anj',
+        title: "Les 5 opérateurs agréés ANJ — qui ils sont, ce qu'ils peuvent",
         prose: [
-          "Jouer sur un casino étranger sans licence ANJ comporte des risques concrets : protection légale moindre en cas de litige, absence de garantie sur les fonds déposés, et aucun mécanisme d'auto-exclusion national.",
-          'Les casinos que nous référençons disposent tous de licences valides (Curaçao, Malta Gaming Authority) et appliquent des standards stricts en matière de jeu responsable.',
+          'Cinq opérateurs détiennent un agrément ANJ actif pour le marché français en 2026 : **Winamax, Betclic, Unibet, PMU et PokerStars**. Chacun couvre un ou plusieurs des 3 verticales autorisées, jamais les jeux de casino.',
+          'Un opérateur agréé ANJ peut publier son logo ANJ en pied de page, afficher son numéro de licence (format FR-ANJ-AAAA-NNNN), proposer ses services directement sur un .fr, et faire de la publicité télévisée dans le cadre des horaires et messages de prévention imposés.',
+          "La liste officielle est **publiée sur anj.fr** et mise à jour dès qu'un agrément est délivré, renouvelé ou retiré. Avant de déposer sur un site qui se présente comme français, cette vérification est la plus fiable.",
         ],
         highlights: [
-          "Pas d'infraction pénale pour le joueur particulier",
-          "Recours juridique limité en cas de litige avec l'opérateur",
-          "Les gains ne sont pas soumis à l'impôt en France (jeux de hasard)",
+          'Winamax : poker + sport + hippique depuis un compte unique',
+          'Betclic : sport + hippique, retraits SEPA Instant testés sous 15 min',
+          'Unibet : sport + poker + hippique, seul ANJ à accepter Skrill en retrait',
+          'PMU : hippique (formats exclusifs Quinté+, Pick 5), sport, poker',
+          'PokerStars : poker avec liquidité ESPT (France-Espagne-Portugal)',
         ],
       },
       {
-        id: 'conseils',
-        title: 'Nos recommandations pratiques',
+        id: 'offshore',
+        title: "Les opérateurs offshore — pourquoi c'est accessible, pourquoi c'est différent",
         prose: [
-          "Pour minimiser les risques, privilégiez les opérateurs détenteurs d'une licence MGA (Malta Gaming Authority) — l'une des plus strictes au monde — ou d'une licence Curaçao récente avec accès aux outils de jeu responsable.",
-          "Vérifiez toujours que le casino dispose d'un processus KYC rigoureux et d'outils d'auto-exclusion fonctionnels avant de déposer.",
+          "Les opérateurs offshore (Curaçao, Malta Gaming Authority, Anjouan, Isle of Man) proposent des jeux de casino et des paris accessibles depuis la France. Ils ne détiennent pas d'agrément ANJ et n'ont pas le droit de commercialiser activement leurs services sur le territoire français.",
+          "**Le code de la sécurité intérieure sanctionne l'opérateur, pas le joueur résident** (articles L320-1 et suivants). Aucune condamnation de joueur particulier n'a été prononcée à ce titre à ce jour pour avoir déposé ou joué sur un opérateur offshore depuis la France.",
+          "La différence pratique tient dans les recours : en cas de litige avec un opérateur offshore, le joueur ne peut pas saisir l'ANJ et doit se tourner vers le régulateur du pays de licence (Curaçao GCB, MGA Malte, Anjouan OFA). Le délai de résolution est variable, et certains régulateurs sont plus actifs que d'autres sur la protection du joueur.",
+        ],
+        highlights: [
+          "Pas d'infraction pénale pour le joueur résident français",
+          'Pas de recours ANJ en cas de litige — compétence du régulateur étranger',
+          "Pas de plafonds d'auto-exclusion harmonisés comme sur les opérateurs ANJ (à activer manuellement)",
+          'Les PSP (prestataires de paiement) peuvent refuser certaines transactions vers des opérateurs offshore selon leur politique AML',
+        ],
+      },
+      {
+        id: 'fiscalite-synthese',
+        title: "Fiscalité des gains — ce qu'il faut retenir",
+        prose: [
+          "La doctrine fiscale française (**BOI-RSA-CHAMP-10-10-20**) exclut les gains aux jeux de hasard du champ de l'impôt sur le revenu pour un joueur particulier. Que vous gagniez 500 € ou 50 000 € en jouant occasionnellement, vous n'avez rien à déclarer au titre de ces gains — ni impôt, ni prélèvements sociaux.",
+          "Trois exceptions à connaître : **l'activité habituelle et significative** (requalification possible en BNC, notamment pour le poker professionnel, cf. arrêt Conseil d'État 21 juin 2018 n°412124), **les plus-values crypto** si vous convertissez les gains retirés en Bitcoin vers des euros (art. 150 VH bis du CGI, flat tax 30 %), et **la déclaration obligatoire des comptes à l'étranger** (art. 1649 A, formulaire 3916, amende 1 500 € par compte non déclaré).",
+          'Pour le détail complet des exceptions et les cas pratiques (poker pro, crypto, déclaration), consultez notre guide dédié fiscalité.',
+        ],
+        highlights: [
+          'Gains occasionnels : non imposables, aucune déclaration',
+          "Comptes casino à l'étranger : déclaration obligatoire formulaire 3916",
+          'Poker à activité régulière : requalification possible en BNC, imposition + cotisations',
+          'Gains retirés en crypto : plus-value imposable à la conversion euros (flat tax 30 %)',
+        ],
+      },
+      {
+        id: 'protection-joueur',
+        title: "Protection du joueur — ce que l'ANJ garantit, ce que l'offshore ne garantit pas",
+        prose: [
+          "Sur un opérateur ANJ, le joueur bénéficie de **plusieurs garanties structurelles** : séparation des fonds joueurs des fonds propres de l'opérateur (vos dépôts ne peuvent pas être utilisés pour l'exploitation), plafonds de mise et de dépôt personnalisables, outils d'auto-exclusion harmonisés avec le fichier national des interdits de jeu, et messages de prévention obligatoires à chaque session.",
+          "**Sur un opérateur offshore, aucune de ces garanties n'est juridiquement assurée au niveau français**. Les meilleurs opérateurs offshore proposent des outils équivalents (limites de dépôt, auto-exclusion, cooldown, reality check) mais c'est à l'initiative de l'opérateur, pas une obligation réglementaire opposable.",
+          '**En cas de problème de jeu**, le numéro français **Joueurs Info Service (09 74 75 13 13)** reste accessible à tous, quelle que soit la plateforme sur laquelle vous jouez. Appel non surtaxé, 8 h à 2 h, 7 j/7.',
+        ],
+      },
+      {
+        id: 'comment-verifier',
+        title: "Comment vérifier qu'un opérateur est fiable — la checklist",
+        prose: [
+          "Que l'opérateur soit ANJ ou offshore, 5 critères permettent de faire un premier tri avant tout dépôt. Aucun ne dispense de lire les CGU, mais ils écartent la majorité des opérateurs à risque.",
+        ],
+        highlights: [
+          'La licence est **vérifiable sur le registre du régulateur**, pas juste mentionnée en footer (anj.fr pour ANJ, curacao-egaming.com, authorisation.mga.org.mt, etc.)',
+          'Les CGU sont **accessibles, à jour, et documentent les plafonds, délais et exclusions sans ambiguïté**',
+          "Le support client **répond en moins d'une heure en journée** sur une question factuelle posée avant inscription",
+          'Les retraits testés par la communauté (AskGamblers, Casino.Guru, Trustpilot) montrent un **taux de résolution élevé** et des délais cohérents avec les CGU affichées',
+          'Les outils de **jeu responsable** (limites de dépôt, auto-exclusion) sont accessibles depuis le profil, pas enfouis dans des menus cachés ou soumis à validation support',
         ],
       },
     ],
@@ -94,16 +143,36 @@ const guides: GuideData[] = [
       {
         question: 'Est-il illégal de jouer dans un casino en ligne en France ?',
         answer:
-          "Non, il n'est pas illégal pour un joueur particulier de jouer sur un casino en ligne opérant sous licence étrangère. L'illégalité concerne les opérateurs qui ne respectent pas le cadre ANJ, pas les joueurs.",
+          "Non, pas pour le joueur particulier. Le code de la sécurité intérieure sanctionne l'opérateur qui propose des jeux de casino en ligne à des joueurs français sans agrément ANJ — pas le joueur résident qui y participe. Aucune condamnation de joueur n'a été prononcée à ce titre à ce jour pour avoir joué sur un opérateur offshore depuis la France.",
       },
       {
-        question: 'Dois-je déclarer mes gains au fisc ?',
+        question: "Comment vérifier qu'un casino est bien agréé ANJ ?",
         answer:
-          "En France, les gains issus de jeux de hasard ne sont pas soumis à l'impôt sur le revenu pour les particuliers. Cette règle s'applique également aux casinos en ligne.",
+          "La liste officielle des opérateurs agréés est publiée sur anj.fr et mise à jour à chaque délivrance, renouvellement ou retrait d'agrément. Les 5 opérateurs ANJ actifs en 2026 sont Winamax, Betclic, Unibet, PMU et PokerStars — tous les autres opérateurs présents en France sont offshore. Le logo ANJ et le numéro de licence (FR-ANJ-AAAA-NNNN) doivent figurer en bas de chaque page.",
+      },
+      {
+        question: 'Les casinos en ligne vont-ils être légalisés en France ?',
+        answer:
+          "Un projet d'extension de l'agrément ANJ aux jeux de casino en ligne a été évoqué fin 2023 par Bercy puis retiré sous pression du lobby des casinos physiques (environ 200 établissements, environ 10 000 emplois directs). Aucun calendrier de réouverture n'est publié en 2026. La situation réglementaire peut évoluer — à revérifier périodiquement.",
+      },
+      {
+        question: 'Que risque-t-on vraiment en jouant sur un casino offshore ?',
+        answer:
+          "Trois risques concrets côté joueur : (1) pas de recours ANJ en cas de litige, obligation de se tourner vers le régulateur étranger (Curaçao GCB, MGA Malte, etc.) ; (2) les outils de jeu responsable ne sont pas juridiquement garantis, à activer manuellement ; (3) un PSP peut refuser une transaction vers un opérateur offshore selon sa politique AML. En pratique, les opérateurs offshore sérieux proposent des garanties équivalentes, mais c'est à leur initiative — pas une obligation.",
+      },
+      {
+        question: 'Dois-je déclarer mes gains ou mon compte casino offshore au fisc ?',
+        answer:
+          "Les gains occasionnels aux jeux de hasard ne sont pas imposables en France (doctrine BOI-RSA-CHAMP-10-10-20). En revanche, les comptes casino à l'étranger doivent être déclarés via le formulaire 3916, indépendamment de l'existence de gains, sous peine d'une amende de 1 500 € par compte non déclaré (10 000 € pour un pays non-coopératif). Les plus-values crypto à la conversion vers euros sont imposables séparément (flat tax 30 %). Voir notre guide fiscalité pour le détail.",
+      },
+      {
+        question: 'Quelle différence entre licence Curaçao, MGA Malte et Anjouan ?',
+        answer:
+          "La Malta Gaming Authority (MGA) est historiquement la plus stricte des trois (audits réguliers, obligations KYC plus poussées, protection joueur plus harmonisée avec les standards européens). Curaçao a modernisé son cadre en 2023-2024 avec le Curaçao Gaming Control Board (GCB) qui remplace progressivement les anciens maîtres-licences. Anjouan (OFA) a ouvert son cadre iGaming en 2024, plus récent et moins éprouvé mais parfaitement valide juridiquement. Le choix de licence est un indicateur de maturité, pas une garantie absolue — vérifier la réputation publique de l'opérateur reste indispensable.",
       },
     ],
-    updatedAt: '2026-06-07',
-    nextRetest: '2026-09-01',
+    updatedAt: '2026-12-30',
+    nextRetest: '2027-06-01',
   },
   {
     slug: 'methodologie',
