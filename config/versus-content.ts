@@ -697,6 +697,12 @@ export const versusMatchups: VersusMatchup[] = [
           'Le bonus est étalé sur les 4 premiers dépôts avec un wager 40× par tranche. Pour atteindre les 20 000 $ cumulés, vous devez déposer et wager des montants significatifs à chaque palier. Ce format convient aux joueurs réguliers avec un budget conséquent ; pour un budget sous 500 €, seul le bonus du premier dépôt sera réellement exploitable.',
       },
     ],
+    metaTitleFr: 'Stake vs BC.Game 2026 : le duel des deux leaders crypto sans-KYC',
+    metaTitleEn: 'Stake vs BC.Game 2026: the two no-KYC crypto leaders compared',
+    metaDescriptionFr:
+      "BC.Game l'emporte sur 6 des 9 critères testés : catalogue 2× plus large (8 000 vs 3 500 jeux), 150+ cryptos acceptées, seuil KYC plus souple (3 BTC vs 2) et accès France sans VPN. Stake garde l'avantage sur le support francophone 24/7. Face-à-face 2026, 18+.",
+    metaDescriptionEn:
+      'BC.Game wins 6 out of 9 tested criteria: 2× larger catalogue (8,000 vs 3,500 games), 150+ cryptos accepted, more lenient KYC threshold (3 BTC vs 2) and France access without VPN. Stake retains the edge on 24/7 French support. Full 2026 face-off, 18+.',
   },
 
   // ── 6. Madnix vs Casinozer (deux offshore FR grand public) ────────────────
@@ -787,6 +793,13 @@ export const versusMatchups: VersusMatchup[] = [
           'Oui, aucune restriction CGU côté Madnix ou Casinozer sur la détention de comptes multiples chez différents opérateurs. Stratégie courante : Madnix pour les sessions courtes avec bonus sans wager, Casinozer pour les sessions longues sur catalogue large.',
       },
     ],
+    metaTitleFr:
+      'Madnix vs Casinozer 2026 : lequel pour un bonus sans wager et un catalogue large ?',
+    metaTitleEn: 'Madnix vs Casinozer 2026: wager-free bonus or wider catalogue?',
+    metaDescriptionFr:
+      "Madnix gagne sur le bonus (sans wager, gains retirables directement) et l'app mobile native. Casinozer prend le dessus sur le catalogue (5 000+ jeux) et le VIP Cyber-City (cashback 15 %). Comparatif sur 6 critères, 18+.",
+    metaDescriptionEn:
+      'Madnix wins on bonus (wager-free, winnings directly withdrawable) and native mobile app. Casinozer leads on catalogue (5,000+ games) and Cyber-City VIP (15% cashback). 6-criterion comparison, 18+.',
   },
 
   // ── 7. Wild Sultan vs Lucky8 (deux VIP-first offshore FR) ─────────────────
@@ -893,6 +906,12 @@ export const versusMatchups: VersusMatchup[] = [
           "Le cashback est appliqué instantanément sur chaque dépôt, crédité sur le solde réel (pas sur un solde bonus séparé). Aucun wager à remplir pour l'utiliser. Seule limite résiduelle : un plafond mensuel qui dépend du palier VIP du compte. Format parmi les plus avantageux actuellement observés sur le segment offshore FR.",
       },
     ],
+    metaTitleFr: 'Wild Sultan vs Lucky8 2026 : le match des deux programmes VIP offshore FR',
+    metaTitleEn: 'Wild Sultan vs Lucky8 2026: the two VIP-first offshore programmes compared',
+    metaDescriptionFr:
+      "Wild Sultan l'emporte sur 6 des 7 critères VIP testés : bonus d'entrée 750 € (vs 450 €), cashback 10 % instantané à chaque dépôt, gestionnaire VIP dédié d'entrée. Lucky8 garde l'avantage sur le plafond de retrait VIP (levé sur confirmation). Face-à-face 2026, 18+.",
+    metaDescriptionEn:
+      'Wild Sultan wins 6 out of 7 tested VIP criteria: €750 welcome bonus (vs €450), 10% instant cashback on every deposit, dedicated VIP manager from entry. Lucky8 retains the edge on VIP withdrawal cap (lifted on confirmation). 2026 face-off, 18+.',
   },
 ]
 
