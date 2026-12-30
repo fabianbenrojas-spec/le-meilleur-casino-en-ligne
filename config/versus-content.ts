@@ -1423,6 +1423,399 @@ export const versusMatchups: VersusMatchup[] = [
     metaDescriptionEn:
       'Stake wins 4 out of 7 tested criteria: 2017 track record, 7 cryptos, reference Stake Originals, 24/7 FR chat tested 2 min. Shuffle leads on France access without VPN and 10% continuous rakeback accessible to all volumes. 2026 face-off, 18+.',
   },
+
+  // ── 12. Cresus vs Stake (fiat leader vs crypto benchmark) ─────────────────
+  {
+    slug: 'cresus-vs-stake',
+    slugA: 'cresus',
+    slugB: 'stake',
+    winner: 'a',
+    intro:
+      "Deux philosophies d'opérateur radicalement différentes : Crésus incarne le fiat leader offshore FR (note 9,2 — notre pick n°1) avec cartes bancaires, chat FR 7j/7 et bonus de bienvenue classique ; Stake incarne le crypto benchmark mondial (note 7,5) avec KYC différé, Daily Races et retraits crypto sous 2 heures. Face-à-face sur 7 critères pour choisir entre le confort fiat et la vitesse crypto.",
+    criteria: [
+      { label: 'Note globale', a: '9,2 / 10', b: '7,5 / 10', winner: 'a' },
+      {
+        label: 'Bonus de bienvenue',
+        a: '200 € + 100 tours (wager 35×)',
+        b: 'Pas de bonus — Daily Races 100 000 $/j',
+        winner: 'tie',
+      },
+      {
+        label: 'Méthodes de paiement',
+        a: 'VISA, MC, BTC, PaySafeCard',
+        b: '7 cryptos exclusivement',
+        winner: 'tie',
+      },
+      {
+        label: 'Délai de retrait testé',
+        a: '< 24 h toutes méthodes',
+        b: '< 2 h en crypto',
+        winner: 'b',
+      },
+      {
+        label: 'KYC',
+        a: 'Standard dès inscription',
+        b: "Différé jusqu'à 2 BTC cumulés",
+        winner: 'b',
+      },
+      {
+        label: 'Support français',
+        a: 'Chat FR 7j/7 testé 2 min',
+        b: 'Chat FR 24/7 testé 2 min',
+        winner: 'tie',
+      },
+      {
+        label: 'Catalogue',
+        a: '2 100+ jeux',
+        b: 'Stake Originals + ~5 000 jeux slots',
+        winner: 'b',
+      },
+    ],
+    sections: [
+      {
+        criterion: 'Philosophie et public cible',
+        winner: 'tie',
+        winnerLabel: 'Profils différents',
+        aText:
+          "Crésus est conçu pour le joueur FR grand public qui veut une expérience familière : dépôt par carte bancaire, bonus de bienvenue classique à transformer, interface éditoriale sobre, support francophone immédiat. Le compte s'ouvre en 2 minutes, le premier dépôt se fait sans manipulation crypto.",
+        bText:
+          "Stake est pensé pour le joueur crypto-natif qui veut la vitesse brute et l'anonymat relatif avant KYC. Pas de bonus de bienvenue classique mais des Daily Races qui favorisent les très gros volumes quotidiens. L'ouverture de compte prend 30 secondes mais présuppose que vous avez déjà un wallet crypto approvisionné.",
+      },
+      {
+        criterion: 'Vitesse de retrait',
+        winner: 'b',
+        winnerLabel: 'Avantage Stake',
+        aText:
+          "Crésus traite les retraits en moins de 24 heures toutes méthodes confondues — 3 tests validés, carte bancaire incluse. C'est le meilleur délai du segment fiat offshore FR, mais cela reste mesuré en heures, pas en minutes.",
+        bText:
+          'Stake traite les retraits crypto en moins de 2 heures sur toutes les cryptos acceptées (BTC, ETH, LTC, DOGE, XRP, SOL, USDT). Sur USDT TRC20, le délai tombe fréquemment sous 5 minutes. Pour un joueur qui veut encaisser rapidement, Stake est mécaniquement devant.',
+      },
+      {
+        criterion: 'KYC et vie privée',
+        winner: 'b',
+        winnerLabel: 'Avantage Stake',
+        aText:
+          "Crésus impose un KYC standard dès l'inscription : pièce d'identité et justificatif de domicile validés sous 24 à 72 heures. Processus habituel du segment fiat, mais vous êtes identifié dès le départ.",
+        bText:
+          "Stake fonctionne en KYC différé jusqu'à 2 BTC de volume cumulé (dépôts + retraits). En pratique, cela signifie que vous pouvez jouer plusieurs milliers d'euros sans jamais présenter de document. Au-delà du seuil, la vérification devient obligatoire, mais la fenêtre d'anonymat relatif est réelle.",
+      },
+      {
+        criterion: 'Support et interface francophones',
+        winner: 'tie',
+        winnerLabel: 'Match nul',
+        aText:
+          'Chat FR 7j/7 avec temps de réponse moyen de 2 minutes, questions pièges résolues précisément en français. Interface intégralement traduite, blog FR actif, mentions légales en français.',
+        bText:
+          "Chat FR 24/7 avec temps de réponse moyen de 2 minutes — c'est l'un des rares crypto-first à offrir cette couverture. Interface entièrement traduite en français, support e-mail FR disponible. Qualité équivalente à Crésus sur ce critère.",
+      },
+      {
+        criterion: 'Bonus et récompenses',
+        winner: 'tie',
+        winnerLabel: 'Profils différents',
+        aText:
+          'Crésus accueille avec 200 € + 100 tours dès 20 € déposés, wager 35×. Format classique prévisible : 7 000 € de mises à rouler pour débloquer les 200 €. Idéal pour un joueur occasionnel qui veut tester avec une bankroll gonflée.',
+        bText:
+          'Stake refuse le bonus de bienvenue. Les récompenses passent par les Daily Races (100 000 $ distribués par ranking de mise chaque jour) et la Tombola hebdomadaire (75 000 $/semaine). Format qui favorise les très gros volumes quotidiens, peu intéressant pour un joueur occasionnel à budget moyen.',
+      },
+    ],
+    verdictIntro:
+      "Crésus garde la pole position pour un joueur FR grand public qui veut le confort fiat et une expérience éprouvée (note 9,2 vs 7,5). Stake prend l'avantage si la vitesse de retrait crypto, le KYC différé ou les Stake Originals sont vos critères centraux. Les deux ne s'adressent pas au même profil — choix d'écosystème avant tout.",
+    verdictA: [
+      'Vous voulez le casino le plus noté du site (9,2/10) pour un premier compte',
+      'Vous préférez déposer par carte bancaire et éviter toute manipulation crypto',
+      'Un bonus de bienvenue classique à transformer vous motive plus que des Daily Races',
+    ],
+    verdictB: [
+      'Vous êtes crypto-natif avec un wallet déjà approvisionné en BTC ou USDT',
+      "Vous voulez retirer en moins de 2 heures et bénéficier du KYC différé jusqu'à 2 BTC",
+      'Les Stake Originals de référence (Plinko, Mines, Crash) comptent dans votre choix',
+    ],
+    faq: [
+      {
+        question: 'Crésus ou Stake pour un premier compte casino ?',
+        answer:
+          'Crésus. Son approche fiat classique (dépôt carte bancaire, bonus de bienvenue, chat FR 7j/7) est beaucoup plus accessible pour un premier compte. Note 9,2/10 contre 7,5, retraits toutes méthodes sous 24 h testés 3 fois. Stake devient pertinent dans un deuxième temps, pour un joueur déjà crypto-natif qui diversifie vers le segment crypto-first.',
+      },
+      {
+        question: 'Puis-je conserver un compte sur les deux en parallèle ?',
+        answer:
+          'Oui, Crésus et Stake sont deux opérateurs indépendants. Stratégie courante : Crésus comme compte principal fiat pour le quotidien, Stake comme compte crypto secondaire pour les sessions à forte vélocité ou quand la vitesse de retrait est critique. Les deux ont un wager 35× équivalent sur leurs offres principales.',
+      },
+      {
+        question: 'Est-il possible de retirer les Daily Races de Stake sans wager ?',
+        answer:
+          "Oui — les gains issus des Daily Races et de la Tombola hebdomadaire sont crédités en argent réel directement sur le solde, sans conditions de mise. C'est un vrai avantage mécanique sur un bonus de bienvenue classique avec wager 35×. Le prérequis : atteindre le ranking nécessaire sur la Daily Race, ce qui demande un volume de mises significatif (plusieurs milliers d'euros par jour pour un top 100).",
+      },
+      {
+        question: 'La protection juridique est-elle différente entre les deux ?',
+        answer:
+          "Aucun des deux n'est agréé ANJ (France) — vous êtes hors du cadre réglementaire français dans les deux cas. Crésus opère sous licence Curaçao, Stake aussi (avec un historique public de 2017 et un GGR estimé à 4 milliards de dollars en 2025 selon iGB Affiliate). La différence juridique est marginale : les deux dépendent du même cadre offshore avec les mêmes recours limités en cas de litige majeur.",
+      },
+    ],
+    metaTitleFr: 'Crésus vs Stake 2026 : le confort fiat vs le benchmark crypto',
+    metaTitleEn: 'Crésus vs Stake 2026: fiat comfort vs the crypto benchmark',
+    metaDescriptionFr:
+      "Crésus garde la pole position pour un premier compte FR avec sa note 9,2 vs 7,5, son dépôt carte bancaire et son chat FR 7j/7 testé 2 min. Stake prend l'avantage sur la vitesse de retrait (< 2 h crypto), le KYC différé jusqu'à 2 BTC et les Stake Originals. Face-à-face 2026, 18+.",
+    metaDescriptionEn:
+      'Crésus keeps pole position for a first FR account with its 9.2 vs 7.5 rating, card deposits and 7-day FR chat tested 2 min. Stake takes the edge on withdrawal speed (<2h crypto), KYC deferred up to 2 BTC and reference Stake Originals. 2026 face-off, 18+.',
+  },
+
+  // ── 13. Lucky8 vs Casinozer (deux classiques FR grand public) ─────────────
+  {
+    slug: 'lucky8-vs-casinozer',
+    slugA: 'lucky8',
+    slugB: 'casinozer',
+    winner: 'a',
+    intro:
+      "Deux classiques offshore FR grand public — Lucky8 (note 8,9) et Casinozer (note 8,3). Lucky8 joue la carte de la régularité (cashback hebdomadaire 10 %, wager 35×, chat FR 7j/7), Casinozer joue la carte du volume et de l'offre hybride (100 FS sans wager + 1 000 € + 100 FS wager 35×, catalogue 5 000+ jeux, VIP Cyber-City 15 %). Face-à-face sur 7 critères concrets.",
+    criteria: [
+      { label: 'Note globale', a: '8,9 / 10', b: '8,3 / 10', winner: 'a' },
+      {
+        label: 'Bonus de bienvenue',
+        a: '100 € + 100 tours (wager 35×)',
+        b: '100 FS sans wager + 1 000 € + 100 FS (wager 35×)',
+        winner: 'b',
+      },
+      { label: 'Catalogue', a: '1 800+ jeux', b: '5 000+ jeux + 340 tables live', winner: 'b' },
+      {
+        label: 'Fidélité',
+        a: 'Cashback hebdo 10 % sans wager',
+        b: "VIP Cyber-City jusqu'à 15 % cashback",
+        winner: 'tie',
+      },
+      {
+        label: 'Support français',
+        a: 'Chat FR 7j/7 testé 2 min',
+        b: 'Chat FR 7j/7',
+        winner: 'tie',
+      },
+      {
+        label: 'Méthodes de paiement',
+        a: 'VISA, MC, BTC, PaySafeCard',
+        b: 'VISA, MC, Skrill, Neteller, Apple Pay, BTC, ETH, USDT',
+        winner: 'b',
+      },
+      {
+        label: 'Plafond de retrait',
+        a: 'Levé sur invitation Privilege Club',
+        b: '250 000 €/mois sur paliers VIP hauts',
+        winner: 'b',
+      },
+    ],
+    sections: [
+      {
+        criterion: 'Bonus de bienvenue',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
+        aText:
+          'Lucky8 propose 100 € + 100 tours gratuits avec wager 35×, sans code promo. Nominal modeste mais wager parmi les plus accessibles du segment — 3 500 € de mises à rouler pour débloquer les 100 €. Format classique prévisible.',
+        bText:
+          "Casinozer propose deux offres cumulables : 100 Free Spins sans wager à l'inscription (gains retirables directement, plafond 250 €) ET un bonus de bienvenue casino jusqu'à 1 000 € + 100 FS complémentaires avec wager 35×. La combinaison bonus structuré + format sans wager est rare sur le marché offshore FR.",
+      },
+      {
+        criterion: 'Catalogue de jeux',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
+        aText:
+          "Lucky8 propose environ 1 800 jeux via les grands studios (Pragmatic Play, NetEnt, Play'n GO). Sélection correcte mais clairement inférieure aux leaders volume. RTP moyen mesuré 96,1 %.",
+        bText:
+          'Casinozer dépasse 5 000 jeux via 66+ fournisseurs, dont 340 tables live et une large sélection de nouveautés Hacksaw, Nolimit City, Push Gaming. Catalogue 2,7× plus large que Lucky8 — idéal pour qui aime explorer en permanence.',
+      },
+      {
+        criterion: 'Programme de fidélité',
+        winner: 'tie',
+        winnerLabel: 'Match nul (profils différents)',
+        aText:
+          'Lucky8 verse un cashback hebdomadaire de 10 % sur les pertes nettes de la semaine (minimum 20 € de pertes pour déclencher), crédité en argent réel sans conditions de mise. Plus le Privilege Club sur invitation pour les comptes à fort volume. Format financier automatique et prévisible.',
+        bText:
+          "Casinozer propose VIP Cyber-City, 6 niveaux progressifs (Microchip → Titan) avec cashback jusqu'à 15 % en argent réel, gestionnaire dédié et plafond de retrait élargi à 250 000 €/mois. Programme plus structuré et plus généreux sur le cashback nominal, mais nécessite de progresser dans les paliers.",
+      },
+      {
+        criterion: 'Méthodes de paiement',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
+        aText:
+          "Lucky8 accepte VISA, Mastercard, BTC et PaySafeCard — gamme correcte avec option prepaid et crypto, mais pas d'e-wallet (ni Skrill, ni Neteller, ni Apple Pay).",
+        bText:
+          "Casinozer accepte une gamme nettement plus large : VISA, Mastercard, Skrill, Neteller, Apple Pay, BTC, ETH et USDT. Pour un joueur qui veut la flexibilité maximale (e-wallet + crypto + mobile wallet), c'est le plus complet du marché offshore FR.",
+      },
+      {
+        criterion: 'Support client',
+        winner: 'tie',
+        winnerLabel: 'Match nul',
+        aText:
+          'Chat francophone 7j/7 avec temps de réponse mesuré à 2 minutes. Base de connaissances FR bien structurée.',
+        bText:
+          "Chat francophone 7j/7 également réactif, base de connaissances FR bien structurée. Qualité équivalente sur ce critère, pas d'écart significatif mesuré.",
+      },
+    ],
+    verdictIntro:
+      "Casinozer gagne sur 4 critères techniques (bonus avec 100 FS sans wager, catalogue, méthodes de paiement, plafond VIP). Lucky8 l'emporte sur la note globale (8,9 vs 8,3) et garde un avantage sur la simplicité du cashback hebdomadaire. Le choix dépend de votre profil : simplicité et régularité (Lucky8) vs volume et flexibilité (Casinozer).",
+    verdictA: [
+      'Vous appréciez un cashback hebdomadaire 10 % automatique sans conditions de mise',
+      'Vous préférez un bonus de bienvenue simple à un format cumulable plus complexe',
+      'Un catalogue de 1 800+ jeux vous suffit pour vos sessions habituelles',
+    ],
+    verdictB: [
+      "Vous voulez 100 FS sans wager à l'inscription (gains retirables directement)",
+      'Un catalogue 5 000+ jeux et 340 tables live sont des critères centraux',
+      "Vous visez un programme VIP structuré avec cashback jusqu'à 15 % en argent réel",
+    ],
+    faq: [
+      {
+        question: 'Lucky8 ou Casinozer : lequel pour un premier compte offshore FR ?',
+        answer:
+          'Lucky8. Note globale supérieure (8,9 vs 8,3), cashback hebdomadaire automatique sans wager dès 20 € de pertes, approche éditoriale sobre. Casinozer convient mieux à un deuxième compte pour diversifier vers un catalogue plus large ou tester son VIP Cyber-City. Les deux ont le même wager 35× sur leurs offres principales, aucun compromis majeur à faire.',
+      },
+      {
+        question: 'Les 100 FS sans wager de Casinozer sont-ils vraiment retirables ?',
+        answer:
+          "Oui, à condition de valider le KYC avant le premier retrait. Les gains issus des 100 FS d'inscription sont crédités sur le solde réel sans wager, plafonnés à 250 €. Format rare sur le marché offshore FR — seul Casinozer et quelques Originals crypto (Rollbit, Shuffle) proposent du vraiment sans wager à l'inscription.",
+      },
+      {
+        question: 'Puis-je conserver un compte chez les deux en parallèle ?',
+        answer:
+          'Oui, Lucky8 et Casinozer sont deux opérateurs indépendants. Stratégie courante : Lucky8 comme compte principal pour le cashback hebdomadaire automatique et la régularité, Casinozer en complément pour profiter des 100 FS sans wager, des sessions sur son catalogue étendu et du VIP Cyber-City si votre volume le justifie.',
+      },
+    ],
+    metaTitleFr: 'Lucky8 vs Casinozer 2026 : la régularité contre le volume',
+    metaTitleEn: 'Lucky8 vs Casinozer 2026: consistency vs volume',
+    metaDescriptionFr:
+      "Lucky8 garde la pole position sur la note globale (8,9 vs 8,3) et la simplicité du cashback hebdomadaire 10 % automatique. Casinozer prend l'avantage sur 4 critères techniques : 100 FS sans wager, catalogue 5 000+ jeux, VIP Cyber-City 15 %, méthodes de paiement. Face-à-face sur 7 critères, 18+.",
+    metaDescriptionEn:
+      'Lucky8 keeps pole position on overall rating (8.9 vs 8.3) and the simplicity of the 10% weekly cashback. Casinozer takes the edge on 4 technical criteria: 100 wager-free FS, 5,000+ game catalogue, 15% Cyber-City VIP, payment methods. 7-criterion face-off, 18+.',
+  },
+
+  // ── 14. BC.Game vs Rollbit (deux crypto-first au-delà de Stake) ───────────
+  {
+    slug: 'bc-game-vs-rollbit',
+    slugA: 'bc-game',
+    slugB: 'rollbit',
+    winner: 'a',
+    intro:
+      'Deux crypto-first au-delà de Stake — BC.Game (note 7,7) avec son catalogue massif et ses 150+ cryptos acceptées, Rollbit (note 7,8) avec ses retraits réellement instantanés (30 secondes) et son modèle sans bonus. Face-à-face sur 7 critères pour choisir entre le volume BC.Game et la vitesse pure Rollbit.',
+    criteria: [
+      { label: 'Note globale', a: '7,7 / 10', b: '7,8 / 10', winner: 'b' },
+      {
+        label: 'Cryptomonnaies acceptées',
+        a: "150+ (toutes les majeures et beaucoup d'altcoins)",
+        b: '4 (BTC, ETH, USDT, SOL)',
+        winner: 'a',
+      },
+      {
+        label: 'Bonus de bienvenue',
+        a: 'Bonus étalé sur 4 dépôts (wager 40×)',
+        b: 'Pas de bonus — rakeback continu',
+        winner: 'tie',
+      },
+      {
+        label: 'Vitesse de retrait',
+        a: '5-10 min sur BTC/ETH/USDT',
+        b: '~30 secondes blockchain comprise',
+        winner: 'b',
+      },
+      {
+        label: 'KYC',
+        a: "Différé jusqu'à 3 BTC cumulés",
+        b: "Différé (léger à l'inscription)",
+        winner: 'a',
+      },
+      {
+        label: 'Catalogue',
+        a: '8 000+ jeux',
+        b: '~4 000 jeux + Originals propriétaires',
+        winner: 'a',
+      },
+      {
+        label: 'Support français',
+        a: 'Interface FR, chat FR limité',
+        b: 'Anglais principalement',
+        winner: 'a',
+      },
+    ],
+    sections: [
+      {
+        criterion: 'Modèle économique',
+        winner: 'tie',
+        winnerLabel: 'Profils différents',
+        aText:
+          "BC.Game propose un bonus de bienvenue classique étalé sur les 4 premiers dépôts, avec wager 40×. Format progressif qui demande un engagement de plusieurs dépôts pour maximiser l'offre. Convient à un joueur régulier qui compte faire plusieurs dépôts dans la durée.",
+        bText:
+          'Rollbit refuse par principe le bonus de bienvenue. Son modèle repose exclusivement sur le rakeback (environ 10 % par défaut, modulable selon le niveau VIP) et les rewards distribués en continu sur chaque mise éligible, sans wager. Format accessible à tous les niveaux de volume, financièrement plus prévisible pour un joueur régulier.',
+      },
+      {
+        criterion: 'Vitesse de retrait',
+        winner: 'b',
+        winnerLabel: 'Avantage Rollbit',
+        aText:
+          'BC.Game traite les retraits crypto en 5 à 10 minutes en moyenne sur BTC, ETH et USDT. Délai excellent pour un généraliste crypto, mais mesurable et dépendant du traitement opérateur.',
+        bText:
+          "Rollbit annonce et tient des retraits en 30 secondes en moyenne sur BTC, ETH et SOL — blockchain comprise. Sur USDT TRC20 et SOL, le délai tombe quasi systématiquement sous 30 secondes porte à porte. C'est le benchmark du marché sur ce critère, sans équivalent chez les généralistes.",
+      },
+      {
+        criterion: 'Catalogue et choix de cryptos',
+        winner: 'a',
+        winnerLabel: 'Avantage BC.Game',
+        aText:
+          "BC.Game affiche 8 000+ jeux via 80+ fournisseurs, et accepte 150+ cryptomonnaies — toutes les majeures (BTC, ETH, USDT) mais aussi un très large éventail d'altcoins (DOGE, SHIB, TRX, BNB, DAI et bien d'autres). Pour un collectionneur de cryptos ou un détenteur d'altcoins spécifiques, c'est le plus complet du marché.",
+        bText:
+          "Rollbit propose environ 4 000 jeux et n'accepte que 4 cryptos (BTC, ETH, USDT, SOL). Le choix est volontairement restreint pour maximiser la fiabilité et la rapidité des traitements sur chaque chaîne. Si vous ne détenez qu'une de ces 4 cryptos majeures, c'est largement suffisant.",
+      },
+      {
+        criterion: 'KYC et vie privée',
+        winner: 'a',
+        winnerLabel: 'Avantage BC.Game',
+        aText:
+          "BC.Game applique un KYC différé jusqu'à 3 BTC de volume cumulé (dépôts + retraits), l'un des seuils les plus élevés du marché crypto. En pratique, cela permet des volumes de plusieurs dizaines de milliers d'euros sans jamais présenter de document.",
+        bText:
+          "Rollbit applique également un KYC différé, avec un seuil de déclenchement plus discret que BC.Game. La vérification peut être demandée plus tôt, notamment sur un retrait inhabituel ou un volume soudainement important. Pour maximiser la fenêtre d'anonymat relatif, BC.Game est devant.",
+      },
+      {
+        criterion: 'Expérience francophone',
+        winner: 'a',
+        winnerLabel: 'Avantage BC.Game',
+        aText:
+          "BC.Game propose une interface traduite en français, même si le volume du support francophone reste limité (les réponses les plus précises viennent en anglais). C'est néanmoins plus accessible que du tout-anglais pour un joueur FR qui ne maîtrise pas l'anglais technique.",
+        bText:
+          "Rollbit opère quasi exclusivement en anglais — ni interface FR dédiée, ni support francophone. Pour un joueur FR, c'est un vrai frein par rapport à BC.Game ou Stake (qui tient un chat FR 24/7).",
+      },
+    ],
+    verdictIntro:
+      "BC.Game l'emporte sur 4 critères (cryptos acceptées, catalogue, KYC différé, francophonie), Rollbit sur 2 (note marginalement supérieure, vitesse de retrait extrême). Pour un joueur crypto FR qui cherche le volume maximal et l'acceptation d'altcoins, BC.Game est devant. Pour un joueur anglophone qui ne vise que la vitesse de retrait absolue, Rollbit garde son avantage structurel.",
+    verdictA: [
+      "Vous voulez l'acceptation de 150+ cryptomonnaies, altcoins inclus",
+      'Vous voulez un catalogue de 8 000+ jeux pour varier les sessions',
+      "Vous cherchez le KYC différé le plus élevé du marché (jusqu'à 3 BTC)",
+    ],
+    verdictB: [
+      'La vitesse de retrait absolue (30 secondes) est votre critère numéro 1',
+      'Vous préférez le rakeback continu à un bonus de bienvenue à transformer',
+      "Vous êtes à l'aise avec une interface et un support exclusivement anglophones",
+    ],
+    faq: [
+      {
+        question: 'BC.Game ou Rollbit pour un joueur crypto francophone débutant ?',
+        answer:
+          "BC.Game. Son interface est traduite en français, son KYC différé jusqu'à 3 BTC est le plus élevé du marché, et son bonus de bienvenue étalé sur 4 dépôts offre une entrée progressive. Rollbit devient intéressant dans un deuxième temps, une fois que vous êtes à l'aise avec le vocabulaire crypto en anglais et que la vitesse de retrait extrême devient votre priorité.",
+      },
+      {
+        question: 'Puis-je cumuler un compte BC.Game et un compte Rollbit ?',
+        answer:
+          'Oui, aucune restriction CGU côté BC.Game ou Rollbit sur la détention de comptes multiples chez différents opérateurs. Stratégie courante : BC.Game comme compte principal pour le volume de catalogue et les altcoins, Rollbit comme compte secondaire pour la vitesse de retrait extrême sur BTC/ETH/USDT quand vous voulez encaisser instantanément.',
+      },
+      {
+        question: 'Les Rollbit Originals sont-ils vraiment distinctifs ?',
+        answer:
+          "Oui — Rollbot, X-Roulette et X-Crash sont des jeux propriétaires développés par Rollbit avec des mécaniques spécifiques et un RTP affiché 97-99 %. Vous ne les trouverez pas chez BC.Game, qui privilégie l'intégration de catalogues externes massifs plutôt que le développement maison. Pour un joueur qui cherche l'effet 'jeu signature', c'est un vrai différenciateur.",
+      },
+    ],
+    metaTitleFr: 'BC.Game vs Rollbit 2026 : le volume crypto contre la vitesse pure',
+    metaTitleEn: 'BC.Game vs Rollbit 2026: crypto volume vs pure speed',
+    metaDescriptionFr:
+      "BC.Game gagne sur 4 critères : acceptation de 150+ cryptos, catalogue 8 000+ jeux, KYC différé jusqu'à 3 BTC, interface FR. Rollbit prend l'avantage sur la vitesse de retrait (30 secondes) et son modèle rakeback sans bonus. Face-à-face crypto 2026, 18+.",
+    metaDescriptionEn:
+      'BC.Game wins on 4 criteria: 150+ crypto acceptance, 8,000+ game catalogue, KYC deferred up to 3 BTC, FR interface. Rollbit takes the edge on withdrawal speed (30 seconds) and its rakeback-no-bonus model. 2026 crypto face-off, 18+.',
+  },
 ]
 
 export const versusMatchupBySlug = new Map(versusMatchups.map((m) => [m.slug, m]))
