@@ -274,6 +274,21 @@ const reviews: ReviewData[] = [
         answer:
           'Oui, les tournois Lucky8 sont entièrement accessibles depuis le navigateur mobile. Inscriptions, classements et récompenses sont disponibles dans la section « Tournois » du menu mobile.',
       },
+      {
+        question: 'Lucky8 ou Crésus Casino : lequel choisir ?',
+        answer:
+          "Les deux opérateurs sont indépendants et sous licence Curaçao. Crésus propose un bonus d'inscription plus généreux (200 € + 100 tours vs 100 € + 100 tours) et des retraits testés sous 24 h, ce qui en fait le choix par défaut pour un premier compte. Lucky8 se distingue par son cashback hebdomadaire à 10 % sans wager et son programme VIP Privilege Club sur invitation — intéressant pour un joueur régulier qui vise un statut structuré.",
+      },
+      {
+        question: "Lucky8 est-il agréé par l'ANJ ?",
+        answer:
+          "Non. Lucky8 opère sous licence Curaçao, pas sous licence française ANJ. Les seuls opérateurs agréés ANJ pour le marché français sont Winamax, Betclic, Unibet, PMU et PokerStars, et aucun ne propose de jeux de casino (slots, roulette, blackjack) : l'ANJ ne couvre que le poker, les paris sportifs et les paris hippiques. Les joueurs français peuvent utiliser Lucky8 sans infraction côté joueur — la responsabilité réglementaire est portée par l'opérateur.",
+      },
+      {
+        question: 'Comment entrer dans le Privilege Club de Lucky8 ?',
+        answer:
+          "Le Privilege Club fonctionne sur invitation uniquement — Lucky8 identifie lui-même les comptes éligibles selon un critère de volume d'activité (mises cumulées, fréquence, ancienneté). Il n'y a pas de seuil chiffré publié, mais dans la pratique un volume mensuel de mises supérieur à 2 000-3 000 € active généralement le radar après 2-3 mois d'activité régulière. Une fois dedans, les avantages incluent cashback bonifié, retraits prioritaires et gestionnaire dédié.",
+      },
     ],
     pourQui: {
       idealSi: [
@@ -405,6 +420,21 @@ const reviews: ReviewData[] = [
         answer:
           'Oui. À titre de comparaison : un wager de 30× sur 500 € signifie 15 000 € de mises à jouer. Un wager de 40× sur 100 € signifie 4 000 €. Wild Sultan est plus intéressant pour les joueurs qui déposent des montants significatifs.',
       },
+      {
+        question: 'Wild Sultan ou Lucky8 : lequel a le meilleur programme VIP ?',
+        answer:
+          "Les deux fonctionnent sur invitation. Wild Sultan offre un cashback instantané de 10 % sur chaque dépôt (crédité sur le solde réel sans wager) et un gestionnaire VIP dédié dès l'entrée dans le programme. Lucky8 (Privilege Club) propose un cashback hebdomadaire variable selon le palier et un plafond de retrait levé pour les comptes confirmés. Pour un volume mensuel de 2 000-3 000 €, Wild Sultan a l'avantage sur la rétention immédiate ; pour un très gros joueur qui retire ponctuellement plus de 10 000 €/semaine, Lucky8 reprend la main sur le plafond.",
+      },
+      {
+        question: "Wild Sultan est-il agréé par l'ANJ ?",
+        answer:
+          "Non. Wild Sultan opère sous licence Curaçao 8048/JAZ, pas sous licence française ANJ. Les seuls opérateurs agréés ANJ (Winamax, Betclic, Unibet, PMU, PokerStars) ne couvrent que le poker, les paris sportifs et les paris hippiques — aucun ne propose de jeux de casino (slots, roulette, blackjack). Les joueurs français peuvent utiliser Wild Sultan sans que cela constitue une infraction pour eux ; c'est l'opérateur qui porte la responsabilité réglementaire de ne pas être agréé ANJ.",
+      },
+      {
+        question: 'Quelle alternative à Wild Sultan si je veux un support francophone 24/7 ?',
+        answer:
+          'Wild Sultan limite son support FR aux horaires 10h-22h. Pour un chat français en continu (24/7 ou 7j/7 toute la journée), Crésus (chat FR 7j/7 avec temps moyen de 2 min testé) et Casinozer (chat FR 7j/7) sont les deux alternatives directes. Les deux restent sous licence Curaçao, logique éditoriale similaire.',
+      },
     ],
     pourQui: {
       idealSi: [
@@ -532,6 +562,21 @@ const reviews: ReviewData[] = [
         question: 'Le wager de 40× est-il acceptable chez Madnix ?',
         answer:
           'Il est dans la fourchette haute que nous acceptons encore de recommander. Si vous êtes sensible aux conditions de bonus, Wild Sultan (30×) ou Tortuga (30×) sont plus avantageux. Madnix compense par son catalogue exceptionnel.',
+      },
+      {
+        question: 'Madnix ou Cresus Casino : lequel choisir ?',
+        answer:
+          "Les deux sont sous licence Curaçao et acceptent les joueurs français. Madnix a l'avantage sur le volume du catalogue (3 047 jeux vs 2 100 chez Cresus) et sur ses missions de fidélité quotidiennes. Cresus reprend la main sur le bonus (200 € + 100 tours à wager 35× vs 300 € + 100 tours à wager 40× chez Madnix — à montant comparable, le wager Cresus est plus accessible), le délai de retrait testé sous 24 h, et le support francophone 7j/7 avec temps de réponse sous 2 min. Pour un premier compte casino, Cresus est plus direct ; pour un joueur régulier qui aime explorer un gros catalogue, Madnix sort devant.",
+      },
+      {
+        question: "Madnix est-il agréé par l'ANJ ?",
+        answer:
+          "Non. Madnix opère sous licence Curaçao, pas sous licence française ANJ. Les seuls opérateurs agréés ANJ pour le marché français (Winamax, Betclic, Unibet, PMU, PokerStars) ne couvrent que le poker, les paris sportifs et les paris hippiques — aucun ne propose de jeux de casino (slots, roulette, blackjack). Les joueurs français peuvent utiliser Madnix sans que cela constitue une infraction pour eux ; c'est l'opérateur qui porte la responsabilité réglementaire de ne pas être agréé ANJ.",
+      },
+      {
+        question: 'Comment débloquer le bonus de bienvenue Madnix avec un wager de 40× ?',
+        answer:
+          'Le bonus de 300 € + 100 tours est crédité après un premier dépôt de 20 € minimum. Le wager de 40× sur le montant du bonus signifie que vous devez miser 12 000 € cumulés avant de pouvoir retirer les gains issus du bonus. Les machines à sous contribuent à 100 % au wager, les jeux de table souvent à 10 % seulement — prévoyez donc de jouer essentiellement sur slots pour débloquer dans un délai raisonnable. Le délai total est de 30 jours. Si le wager vous rebute, Wild Sultan (30×) ou Tortuga (30×) sont des alternatives sous licence Curaçao avec des conditions plus souples.',
       },
     ],
     pourQui: {
