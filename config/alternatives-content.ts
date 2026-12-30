@@ -643,6 +643,257 @@ const entries: AlternativesContent[] = [
       },
     ],
   },
+
+  // ── Wild Sultan ───────────────────────────────────────────────────────────
+  {
+    slug: 'wild-sultan',
+    whyLookElsewhere: {
+      fr: "Wild Sultan est l'un des piliers du segment offshore FR, avec un wager parmi les plus bas du marché (30×) et une spécialisation crypto affirmée. Trois limites peuvent justifier de regarder ailleurs : son interface principalement anglophone, son support parfois lent et son choix de méthodes de paiement fiat plus réduit que la concurrence.",
+      en: 'Wild Sultan is one of the pillars of the FR offshore segment, with one of the lowest wagers on the market (30×) and a clear crypto focus. Three limits may justify looking elsewhere: its mainly English interface, its sometimes slow support, and a more limited choice of fiat payment methods than competitors.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez une interface et un support 100 % francophones',
+          en: 'You want a fully French interface and support',
+        },
+        body: {
+          fr: "L'interface Wild Sultan est en grande partie en anglais, et le support francophone est documenté comme parfois lent. Pour un chat FR 7j/7 testé sous 2 minutes, Crésus et Casinozer sont les deux alternatives directes — même cadre offshore, support français nativement intégré.",
+          en: 'The Wild Sultan interface is largely in English, and the French support is documented as sometimes slow. For 7-day FR chat tested under 2 minutes, Crésus and Casinozer are the two direct alternatives — same offshore framework, natively integrated French support.',
+        },
+        recommendedSlugs: ['cresus', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez plus de méthodes de paiement fiat',
+          en: 'You want more fiat payment methods',
+        },
+        body: {
+          fr: 'Wild Sultan accepte VISA et crypto (BTC, ETH), mais peu de méthodes fiat alternatives. Pour un éventail plus large (Mastercard, Skrill, Neteller, PaySafeCard), Crésus et Casinozer offrent une gamme complète sans rogner sur la rapidité de retrait.',
+          en: 'Wild Sultan accepts VISA and crypto (BTC, ETH), but few alternative fiat methods. For a wider range (Mastercard, Skrill, Neteller, PaySafeCard), Crésus and Casinozer offer a full range without compromising on withdrawal speed.',
+        },
+        recommendedSlugs: ['cresus', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un catalogue plus large',
+          en: 'You want a wider catalogue',
+        },
+        body: {
+          fr: 'Wild Sultan propose environ 1 500 jeux via les grands studios. Pour un catalogue plus fourni avec plus de nouveautés récentes des studios Hacksaw Gaming, Nolimit City et Push Gaming, Madnix (3 047 jeux) et Casinozer (5 000+ jeux) couvrent plus largement.',
+          en: 'Wild Sultan offers around 1,500 games via major studios. For a wider catalogue with more recent releases from Hacksaw Gaming, Nolimit City and Push Gaming, Madnix (3,047 games) and Casinozer (5,000+ games) cover more broadly.',
+        },
+        recommendedSlugs: ['madnix', 'casinozer'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez une licence européenne (MGA Malte)',
+          en: 'You want a European licence (MGA Malta)',
+        },
+        body: {
+          fr: "Wild Sultan opère sous licence Curaçao. Pour la protection juridique d'une licence européenne (MGA Malte, l'une des plus strictes au monde), Dublinbet est la seule alternative directe du catalogue — spécialiste live casino depuis 2010 avec un cadre réglementaire plus protecteur.",
+          en: 'Wild Sultan operates under a Curaçao licence. For the legal protection of a European licence (MGA Malta, one of the strictest in the world), Dublinbet is the only direct alternative in the catalogue — live casino specialist since 2010 with a more protective regulatory framework.',
+        },
+        recommendedSlugs: ['dublinbet'],
+      },
+    ],
+    whoShouldStay: {
+      fr: 'Wild Sultan reste une référence pour les joueurs qui valorisent le wager parmi les plus bas du marché (30× vs 35× ou 40× chez la concurrence) et une approche crypto-first pour les retraits (BTC et ETH acceptés). Le sélect live casino premium et la sélection resserrée mais qualitative conviennent aux joueurs qui préfèrent la qualité au volume brut du catalogue.',
+      en: 'Wild Sultan remains a reference for players who value one of the lowest wagers on the market (30× vs 35× or 40× at competitors) and a crypto-first approach to withdrawals (BTC and ETH accepted). The curated premium live casino and tight but quality selection suit players who prefer quality to raw catalogue volume.',
+    },
+    faq: [
+      {
+        question: {
+          fr: 'Quelle alternative à Wild Sultan pour un support FR 7j/7 réellement réactif ?',
+          en: 'Which alternative to Wild Sultan for truly responsive 7-day FR support?',
+        },
+        answer: {
+          fr: 'Crésus (chat FR 7j/7 testé sous 2 minutes de temps de réponse moyen) et Casinozer (chat FR 24/7 avec base de connaissances FR complète) sont les deux alternatives directes. Les deux restent sous licence Curaçao avec la même logique éditoriale offshore.',
+          en: 'Crésus (7-day FR chat tested under 2 minutes average response time) and Casinozer (24/7 FR chat with full FR knowledge base) are the two direct alternatives. Both stay under Curaçao licence with the same offshore editorial logic.',
+        },
+      },
+      {
+        question: {
+          fr: 'Wild Sultan ou Lucky8 : lequel pour un programme VIP ?',
+          en: 'Wild Sultan or Lucky8: which for a VIP programme?',
+        },
+        answer: {
+          fr: "Les deux programmes VIP fonctionnent sur invitation. Wild Sultan a l'avantage historique sur le wager (30×) et sur l'approche crypto-first. Lucky8 reprend la main sur le programme Privilege Club avec un cashback hebdomadaire structuré et un plafond de retrait levé pour les comptes VIP confirmés. Voir notre face-à-face /versus/wild-sultan-vs-lucky8/ pour le détail.",
+          en: 'Both VIP programmes work by invitation. Wild Sultan has the historical edge on wagering (30×) and on the crypto-first approach. Lucky8 takes back the lead on the Privilege Club programme with structured weekly cashback and a withdrawal cap lifted for confirmed VIP accounts. See our /versus/wild-sultan-vs-lucky8/ face-off for the details.',
+        },
+      },
+      {
+        question: {
+          fr: 'Puis-je conserver un compte Wild Sultan et un autre casino en parallèle ?',
+          en: 'Can I keep a Wild Sultan account and another casino in parallel?',
+        },
+        answer: {
+          fr: 'Oui, aucune restriction CGU côté Wild Sultan. Stratégie courante : garder Wild Sultan pour les sessions crypto rapides avec wager bas, et ouvrir Crésus ou Casinozer en complément pour le support FR étendu et les méthodes de paiement fiat plus variées.',
+          en: "Yes, no restriction on Wild Sultan's side. Common strategy: keep Wild Sultan for fast crypto sessions with low wagering, and open Crésus or Casinozer on the side for extended FR support and more varied fiat payment methods.",
+        },
+      },
+    ],
+  },
+
+  // ── Casinozer ─────────────────────────────────────────────────────────────
+  {
+    slug: 'casinozer',
+    whyLookElsewhere: {
+      fr: "Casinozer est l'un des rares opérateurs du marché à combiner 100 FS sans wager à l'inscription, un gros catalogue (5 000+ jeux) et un VIP Cyber-City structuré avec cashback jusqu'à 15 %. Deux limites peuvent justifier de regarder ailleurs : l'absence d'application native sur les stores (PWA uniquement) et les délais de retrait fiat qui peuvent s'allonger pour les montants importants.",
+      en: 'Casinozer is one of the rare market operators to combine 100 wager-free FS at sign-up, a large catalogue (5,000+ games) and a structured Cyber-City VIP with cashback up to 15%. Two limits may justify looking elsewhere: the absence of native app on the stores (PWA only) and fiat withdrawal delays that can stretch for large amounts.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez une application mobile native sur les stores',
+          en: 'You want a native mobile app on the stores',
+        },
+        body: {
+          fr: "Casinozer propose une PWA installable mais pas d'application native téléchargeable depuis l'App Store ou Google Play. BitStarz est l'une des rares alternatives du catalogue à offrir une app native iOS officielle, pour une expérience mobile plus fluide et notifications push intégrées.",
+          en: 'Casinozer offers an installable PWA but no native app downloadable from the App Store or Google Play. BitStarz is one of the rare alternatives in the catalogue offering an official native iOS app, for a smoother mobile experience and integrated push notifications.',
+        },
+        recommendedSlugs: ['bitstarz'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un wager encore plus bas sur le bonus principal',
+          en: 'You want an even lower wager on the main bonus',
+        },
+        body: {
+          fr: "Le bonus de bienvenue casino Casinozer est à 35× — accessible, mais pas le minimum du marché. Wild Sultan (30× sur son bonus) a un wager plus bas. Si l'écart compte pour vous, c'est une alternative directe à considérer, même licence Curaçao.",
+          en: 'The Casinozer casino welcome bonus is at 35× — accessible, but not the market minimum. Wild Sultan (30× on its bonus) has a lower wager. If the gap matters to you, it is a direct alternative to consider, same Curaçao licence.',
+        },
+        recommendedSlugs: ['wild-sultan'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez des retraits fiat garantis sous 24 h quelle que soit la somme',
+          en: 'You want fiat withdrawals guaranteed under 24h regardless of the amount',
+        },
+        body: {
+          fr: 'Les retraits fiat Casinozer sont fiables sous 24 h pour les montants standards, mais les avis Trustpilot signalent des délais plus longs sur les très gros retraits. Crésus (3 retraits test crédités en moins de 24 h toutes méthodes confondues, cartes bancaires incluses) offre la plus forte régularité du segment.',
+          en: 'Casinozer fiat withdrawals are reliable within 24h for standard amounts, but Trustpilot reviews report longer delays on very large withdrawals. Crésus (3 test withdrawals credited in under 24h all methods combined, bank cards included) offers the strongest consistency in the segment.',
+        },
+        recommendedSlugs: ['cresus'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Casinozer reste un choix fort pour qui veut un combo rare sur le marché offshore FR : 100 FS sans wager à l'inscription (gains retirables directement plafond 250 €), catalogue de 5 000+ jeux avec 340 tables live, VIP Cyber-City 6 niveaux avec cashback jusqu'à 15 % en argent réel, et chat FR 7j/7. Pour un joueur qui veut un casino complet sans compromis majeur, Casinozer fait partie des 2-3 références du segment.",
+      en: 'Casinozer remains a strong choice for anyone wanting a rare combo on the FR offshore market: 100 wager-free FS at sign-up (winnings directly withdrawable, €250 cap), catalogue of 5,000+ games with 340 live tables, 6-tier Cyber-City VIP with cashback up to 15% in real money, and 7-day FR chat. For a player who wants a complete casino without major compromise, Casinozer is among the 2-3 references in the segment.',
+    },
+    faq: [
+      {
+        question: {
+          fr: 'Le bonus 100 FS sans wager de Casinozer est-il vraiment sans aucune condition ?',
+          en: 'Is the Casinozer 100 wager-free FS bonus really without any condition?',
+        },
+        answer: {
+          fr: "Les gains issus des 100 FS d'inscription sont directement retirables, sans wager à remplir. Deux restrictions résiduelles : le plafond de gains à 250 €, et la vérification KYC obligatoire avant le premier retrait. Le bonus de bienvenue casino complémentaire (jusqu'à 1 000 € + 100 FS supplémentaires) suit lui un wager classique de 35×.",
+          en: 'The winnings from the 100 FS at sign-up are directly withdrawable, no wagering to meet. Two residual restrictions: the €250 cap on winnings, and mandatory KYC verification before the first withdrawal. The complementary casino welcome bonus (up to €1,000 + 100 additional FS) follows a classic 35× wager.',
+        },
+      },
+      {
+        question: {
+          fr: 'Casinozer ou Crésus Casino : lequel choisir ?',
+          en: 'Casinozer or Crésus Casino: which to choose?',
+        },
+        answer: {
+          fr: "Les deux sont des références du segment offshore FR avec support francophone 7j/7. Crésus a l'avantage sur les retraits (3 tests crédités sous 24 h, cartes incluses) et le programme VIP automatique à 5 paliers. Casinozer prend le dessus sur le catalogue (5 000+ jeux vs 2 100+), le bonus 100 FS sans wager à l'inscription et le cashback VIP jusqu'à 15 %. Pour un premier compte, Crésus reste le choix par défaut ; Casinozer convient mieux à un joueur qui vise un catalogue tentaculaire ou un programme VIP structuré.",
+          en: 'Both are references of the FR offshore segment with 7-day French support. Crésus has the edge on withdrawals (3 tests credited under 24h, cards included) and the automatic 5-tier VIP programme. Casinozer leads on catalogue (5,000+ games vs 2,100+), the 100 wager-free FS at sign-up and the up-to-15% VIP cashback. For a first account, Crésus remains the default choice; Casinozer better suits a player aiming at a tentacular catalogue or a structured VIP programme.',
+        },
+      },
+      {
+        question: {
+          fr: 'Puis-je conserver Casinozer et un autre casino en parallèle ?',
+          en: 'Can I keep Casinozer and another casino in parallel?',
+        },
+        answer: {
+          fr: 'Oui, aucune restriction CGU. Stratégie courante : Casinozer comme compte principal pour son catalogue large et son VIP Cyber-City, Crésus en complément pour la régularité des retraits fiat sur les gros montants, ou Wild Sultan pour un wager encore plus bas sur les bonus occasionnels.',
+          en: 'Yes, no restriction. Common strategy: Casinozer as main account for its wide catalogue and Cyber-City VIP, Crésus on the side for fiat withdrawal consistency on large amounts, or Wild Sultan for an even lower wager on occasional bonuses.',
+        },
+      },
+    ],
+  },
+
+  // ── Dublinbet ─────────────────────────────────────────────────────────────
+  {
+    slug: 'dublinbet',
+    whyLookElsewhere: {
+      fr: "Dublinbet est la seule alternative sous licence MGA Malte du catalogue — cadre réglementaire européen le plus protecteur du marché. Spécialiste live casino depuis 2010 avec un catalogue de 2 000+ jeux et un wager raisonnable de 35×. Trois limites peuvent justifier de regarder ailleurs : l'absence totale de méthodes crypto, un catalogue de slots moins vaste que la concurrence, et une interface moins moderne que les opérateurs récents.",
+      en: 'Dublinbet is the only alternative under MGA Malta licence in the catalogue — the most protective European regulatory framework on the market. Live casino specialist since 2010 with a 2,000+ game catalogue and a reasonable 35× wager. Three limits may justify looking elsewhere: complete absence of crypto methods, a less vast slots catalogue than competitors, and a less modern interface than recent operators.',
+    },
+    topReasonsToSwitch: [
+      {
+        title: {
+          fr: 'Vous voulez payer ou retirer en cryptomonnaie',
+          en: 'You want to pay or withdraw in cryptocurrency',
+        },
+        body: {
+          fr: "Dublinbet n'accepte aucune méthode crypto — VISA, Mastercard, Skrill et PaySafeCard uniquement. Pour un casino hybride fiat/crypto sous licence étrangère reconnue, Casinozer accepte BTC, ETH et USDT en plus des méthodes fiat classiques. Pour une expérience 100 % crypto, Stake ou BC.Game sont les références.",
+          en: 'Dublinbet accepts no crypto method — only VISA, Mastercard, Skrill and PaySafeCard. For a hybrid fiat/crypto casino under a recognised foreign licence, Casinozer accepts BTC, ETH and USDT in addition to classic fiat methods. For a 100% crypto experience, Stake or BC.Game are the references.',
+        },
+        recommendedSlugs: ['casinozer', 'stake', 'bc-game'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez un catalogue de slots plus vaste',
+          en: 'You want a wider slots catalogue',
+        },
+        body: {
+          fr: 'Dublinbet se positionne comme spécialiste live, avec un catalogue de slots plus modeste (2 000+ jeux). Pour une sélection plus large avec les sorties récentes des studios premium (Hacksaw Gaming, Nolimit City, Push Gaming), Madnix (3 047 jeux), Casinozer (5 000+) ou BC.Game (8 000+) couvrent mieux.',
+          en: 'Dublinbet positions itself as a live specialist, with a more modest slots catalogue (2,000+ games). For a wider selection with recent releases from premium studios (Hacksaw Gaming, Nolimit City, Push Gaming), Madnix (3,047 games), Casinozer (5,000+) or BC.Game (8,000+) cover better.',
+        },
+        recommendedSlugs: ['madnix', 'casinozer', 'bc-game'],
+      },
+      {
+        title: {
+          fr: 'Vous voulez une interface et une UX plus modernes',
+          en: 'You want a more modern interface and UX',
+        },
+        body: {
+          fr: 'Dublinbet est opérationnel depuis 2010 et son interface reflète cette ancienneté — fonctionnelle mais moins polishée que les opérateurs récents. Pour une UX plus moderne avec design premium, Crésus (refonte 2024) et Casinozer (design 2023) offrent une expérience plus actuelle.',
+          en: 'Dublinbet has been operational since 2010 and its interface reflects that age — functional but less polished than recent operators. For a more modern UX with premium design, Crésus (2024 redesign) and Casinozer (2023 design) offer a more current experience.',
+        },
+        recommendedSlugs: ['cresus', 'casinozer'],
+      },
+    ],
+    whoShouldStay: {
+      fr: "Dublinbet reste le choix n°1 du catalogue pour qui privilégie la protection juridique avant tout : la licence MGA Malte impose les obligations les plus strictes du marché européen (séparation fonds joueurs, audits réguliers, procédure de litige structurée), ce qu'aucun opérateur Curaçao ne peut égaler en termes de recours. Pour un joueur qui mise régulièrement des montants significatifs au live casino, le combo licence MGA + spécialisation live premium depuis 2010 reste incomparable sur le marché offshore FR.",
+      en: 'Dublinbet remains the catalogue n°1 choice for anyone prioritising legal protection above all: the MGA Malta licence imposes the strictest obligations on the European market (player funds segregation, regular audits, structured dispute procedure), which no Curaçao operator can match in terms of recourse. For a player who regularly wagers significant amounts at live casino, the MGA licence + premium live specialisation since 2010 combo remains unmatched on the FR offshore market.',
+    },
+    faq: [
+      {
+        question: {
+          fr: "Qu'apporte concrètement la licence MGA Malte par rapport à Curaçao ?",
+          en: 'What does the MGA Malta licence concretely bring compared to Curaçao?',
+        },
+        answer: {
+          fr: "La MGA (Malta Gaming Authority) impose des obligations plus strictes : séparation obligatoire des fonds joueurs des fonds propres de l'opérateur, audits techniques indépendants semestriels, procédure de litige structurée avec arbitrage européen possible, et respect intégral de la directive AMLD5 européenne. Curaçao est en train de moderniser son cadre (GCB depuis 2024) mais reste moins strict historiquement. Pour un joueur qui mise des montants significatifs, le niveau de recours MGA est tangible en cas de litige.",
+          en: "The MGA (Malta Gaming Authority) imposes stricter obligations: mandatory segregation of player funds from the operator's own funds, half-yearly independent technical audits, structured dispute procedure with possible European arbitration, and full compliance with the European AMLD5 directive. Curaçao is modernising its framework (GCB since 2024) but remains historically less strict. For a player wagering significant amounts, the MGA recourse level is tangible in the event of a dispute.",
+        },
+      },
+      {
+        question: {
+          fr: 'Dublinbet accepte-t-il les joueurs français ?',
+          en: 'Does Dublinbet accept French players?',
+        },
+        answer: {
+          fr: "Oui, Dublinbet accepte les joueurs français directement sans restriction géographique visible. L'opérateur n'est pas agréé ANJ et opère sous licence MGA Malte — vous restez hors du cadre réglementaire français, mais l'accès est direct pour l'inscription, les dépôts et les retraits.",
+          en: 'Yes, Dublinbet accepts French players directly with no visible geographic restriction. The operator is not ANJ-licensed and operates under MGA Malta — you stay outside the French regulatory framework, but access is direct for registration, deposits and withdrawals.',
+        },
+      },
+      {
+        question: {
+          fr: 'Quelle alternative à Dublinbet si je veux conserver la protection MGA ?',
+          en: 'Which alternative to Dublinbet if I want to keep MGA protection?',
+        },
+        answer: {
+          fr: "Dublinbet est actuellement le seul opérateur MGA de notre catalogue. Les autres alternatives restent toutes sous licence Curaçao ou Anjouan — cadres offshore moins stricts. Si la licence MGA est pour vous un critère non-négociable, Dublinbet reste le choix du lot. À noter que la plupart des opérateurs MGA ont restreint le marché français ces dernières années, ce qui explique la rareté de l'offre.",
+          en: 'Dublinbet is currently the only MGA operator in our catalogue. Other alternatives all stay under Curaçao or Anjouan licence — less strict offshore frameworks. If the MGA licence is a non-negotiable criterion for you, Dublinbet remains the choice of the lot. Note that most MGA operators have restricted the French market in recent years, explaining the scarcity of the offer.',
+        },
+      },
+    ],
+  },
 ]
 
 /** Map slug → enriched alternatives content for O(1) lookup. */
