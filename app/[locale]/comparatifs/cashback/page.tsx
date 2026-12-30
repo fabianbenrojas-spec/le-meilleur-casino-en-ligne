@@ -55,6 +55,21 @@ const FAQ_FR = [
     answer:
       "Généralement oui, mais avec des restrictions. Pendant que vous soldez un bonus de bienvenue, le cashback peut ne pas s'appliquer. Une fois le bonus soldé, le cashback s'applique normalement. Certains casinos offrent le cashback dès le premier jour, d'autres attendent que le statut de joueur actif soit établi.",
   },
+  {
+    question: 'Quels opérateurs proposent le meilleur cashback automatique sans wager ?',
+    answer:
+      "Trois opérateurs se distinguent sur notre comparatif. Lucky8 verse 10 % de cashback hebdomadaire sur les pertes nettes, crédité directement en argent réel sans conditions de mise (minimum 20 € de pertes pour déclencher). Horus Casino verse 8 % mensuel sans wager dès le deuxième mois. Casinozer VIP Cyber-City monte jusqu'à 15 % cashback en argent réel sur les paliers hauts. Ces trois formats sont financièrement prévisibles et constituent un avantage mécanique durable par rapport aux bonus de bienvenue à wager.",
+  },
+  {
+    question: 'Comment le cashback impacte-t-il mon RTP effectif à long terme ?',
+    answer:
+      "Un cashback de X % sur les pertes nettes augmente mécaniquement votre RTP effectif de X % × (1 - RTP). Exemple concret : avec un RTP moyen de 96 % sur les slots et un cashback de 10 % sans wager, votre RTP effectif passe à 96 % + 10 % × 4 % = 96,4 %. Sur 10 000 € de mises cumulées, c'est 40 € de pertes évitées par rapport à un joueur sans cashback. C'est l'un des rares leviers qui réduit durablement l'avantage mathématique de la maison — plus intéressant qu'un bonus unique de 200 € avec wager 35×.",
+  },
+  {
+    question: "Le cashback s'applique-t-il aux pertes en live casino ou seulement aux slots ?",
+    answer:
+      "Varie fortement selon les opérateurs. Lucky8 et Horus Casino appliquent le cashback sur toutes les pertes nettes, slots et live confondus. D'autres opérateurs excluent le live casino du calcul (car la marge opérateur sur Evolution Gaming est moins élevée). Avant d'activer, vérifier précisément les conditions : certaines mentions comme 'cashback hors jeux live' ou 'cashback slots uniquement' sont fréquentes dans les CGU et modifient radicalement la valeur réelle de l'offre pour un joueur de blackjack ou de roulette live.",
+  },
 ]
 
 const FAQ_EN = [
@@ -87,6 +102,21 @@ const FAQ_EN = [
     question: 'Can you combine cashback with a welcome bonus?',
     answer:
       'Generally yes, but with restrictions. While you are clearing a welcome bonus, cashback may not apply. Once the bonus is cleared, cashback applies normally. Some casinos offer cashback from day one, others wait until active player status is established.',
+  },
+  {
+    question: 'Which operators offer the best automatic wager-free cashback?',
+    answer:
+      'Three operators stand out in our comparison. Lucky8 pays 10% weekly cashback on net losses, credited directly in real money with no wagering requirements (minimum €20 in losses to trigger). Horus Casino pays 8% monthly without wager from the second month. Casinozer VIP Cyber-City goes up to 15% real-money cashback on high tiers. These three formats are financially predictable and constitute a durable mechanical advantage over welcome bonuses with wager.',
+  },
+  {
+    question: 'How does cashback impact my long-term effective RTP?',
+    answer:
+      "X% cashback on net losses mechanically increases your effective RTP by X% × (1 - RTP). Concrete example: with an average 96% RTP on slots and 10% wager-free cashback, your effective RTP rises to 96% + 10% × 4% = 96.4%. Over €10,000 of cumulative wagers, that's €40 of losses avoided compared to a player without cashback. One of the rare levers that durably reduces the house's mathematical edge — more interesting than a one-off €200 bonus with 35× wager.",
+  },
+  {
+    question: 'Does cashback apply to live casino losses or only slots?',
+    answer:
+      "Varies significantly by operator. Lucky8 and Horus Casino apply cashback on all net losses, slots and live combined. Other operators exclude live casino from the calculation (as operator margin on Evolution Gaming is lower). Before activating, carefully check terms: wording like 'cashback excluding live games' or 'slots-only cashback' is common in T&Cs and radically modifies the real value of the offer for a live blackjack or roulette player.",
   },
 ]
 

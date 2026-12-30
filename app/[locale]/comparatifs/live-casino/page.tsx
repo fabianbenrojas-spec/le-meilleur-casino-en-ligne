@@ -55,6 +55,21 @@ const FAQ_FR = [
     answer:
       "Oui — l'Infinite Blackjack (Evolution Gaming) permet à un nombre illimité de joueurs de participer à la même partie. C'est la solution pour éviter les tables complètes pendant les heures de pointe. Chaque joueur prend ses propres décisions (tirer, rester, doubler) sur la même main initiale du croupier. Le RTP est de 99,51% avec la stratégie de base — parmi les plus élevés de tout le casino live.",
   },
+  {
+    question: 'Quels casinos proposent le plus grand catalogue de tables live ?',
+    answer:
+      "Casinozer domine notre comparatif avec 340 tables live actives (Evolution, Pragmatic Live, Playtech Live, Ezugi), couvrant tous les classiques (blackjack, roulette, baccarat, poker) et tous les game shows Evolution. Dublinbet est le spécialiste historique du live avec un catalogue blackjack particulièrement riche et plusieurs tables en français dédiées. Lucky8 propose une sélection correcte d'environ 100 tables centrée sur les formats populaires. Pour un joueur live exclusif, Casinozer et Dublinbet sont devant les généralistes.",
+  },
+  {
+    question: 'Les tables françaises en live casino sont-elles faciles à trouver ?',
+    answer:
+      "Oui mais variable selon les opérateurs. Evolution Gaming et Pragmatic Live maintiennent des tables francophones sur leurs créneaux européens (généralement 14h-2h heure française), notamment en roulette et blackjack. Les horaires exacts dépendent du volume de joueurs. Vegadream se distingue par un fort investissement sur le live FR avec interface 100 % francophone. Pour la roulette française spécifiquement, la plupart des opérateurs proposent Live French Roulette d'Evolution — à ne pas confondre avec la roulette européenne classique qui reste la plus répandue.",
+  },
+  {
+    question: 'Un retrait après une grosse session live casino est-il traité normalement ?',
+    answer:
+      "Oui — les gains live sont traités comme n'importe quels gains casino, sans délai supplémentaire lié au type de jeu. En revanche, un retrait significatif après une grosse session (plusieurs milliers d'euros) peut déclencher une vérification de sécurité additionnelle sur certains opérateurs, notamment si c'est votre première grosse victoire. Préparer en amont les documents KYC (identité + justificatif de domicile + preuve de méthode de paiement) permet d'absorber cette vérification sans bloquer le retrait.",
+  },
 ]
 
 const FAQ_EN = [
@@ -87,6 +102,21 @@ const FAQ_EN = [
     question: 'Are there unlimited live blackjack tables?',
     answer:
       'Yes — Infinite Blackjack (Evolution Gaming) allows an unlimited number of players to participate in the same game. Each player makes their own decisions on the same initial dealer hand. The RTP is 99.51% with basic strategy — among the highest in the entire live casino.',
+  },
+  {
+    question: 'Which casinos offer the largest live table catalogue?',
+    answer:
+      'Casinozer dominates our comparison with 340 active live tables (Evolution, Pragmatic Live, Playtech Live, Ezugi), covering all classics (blackjack, roulette, baccarat, poker) and all Evolution game shows. Dublinbet is the historical live specialist with a particularly rich blackjack catalogue and several dedicated French tables. Lucky8 offers a decent selection of around 100 tables centred on popular formats. For an exclusive live player, Casinozer and Dublinbet are ahead of generalists.',
+  },
+  {
+    question: 'Are French-language live casino tables easy to find?',
+    answer:
+      "Yes but varies by operator. Evolution Gaming and Pragmatic Live maintain French-speaking tables on their European slots (generally 2pm-2am French time), notably in roulette and blackjack. Exact schedules depend on player volume. Vegadream stands out with strong investment in French live with a 100% French-language interface. For French Roulette specifically, most operators offer Evolution's Live French Roulette — not to be confused with the classic European roulette which remains the most widespread.",
+  },
+  {
+    question: 'Is a withdrawal after a big live casino session processed normally?',
+    answer:
+      "Yes — live gains are processed like any casino winnings, with no additional delay linked to the game type. However, a significant withdrawal after a big session (several thousand euros) can trigger an additional security verification at some operators, especially if it's your first big win. Preparing KYC documents in advance (ID + proof of address + payment method proof) absorbs this verification without blocking the withdrawal.",
   },
 ]
 
