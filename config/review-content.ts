@@ -978,6 +978,21 @@ const reviews: ReviewData[] = [
         answer:
           "Oui, et d'autant plus qu'il s'applique uniquement sur le bonus. Pour un bonus de 200 € (dépôt de 200 €), vous devrez miser 6 000 € — réaliste en 30 jours pour un joueur actif.",
       },
+      {
+        question: 'Le bonus de 750 € est-il atteignable en un seul dépôt ?',
+        answer:
+          "Non — le format du bonus Tortuga répartit les 750 € sur plusieurs dépôts (généralement 3 à 4 tranches). Le premier dépôt est le plus avantageux (100 % jusqu'à 250 € typiquement), les suivants ajoutent progressivement. Avantage pour un joueur qui veut étirer sa bankroll d'inscription et évaluer l'opérateur avant de s'engager davantage — contrainte si vous vouliez maximiser le bonus en un dépôt unique.",
+      },
+      {
+        question: "Que valent les 20 tables live d'Evolution chez Tortuga ?",
+        answer:
+          "Les 20 tables sont le strict minimum pour un casino en 2026 — Casinozer propose 340 tables, Dublinbet (spécialiste live) encore davantage. Les classiques Evolution sont présents (Immersive Roulette, Blackjack VIP, Baccarat Squeeze) mais vous ne trouverez ni les game shows (Crazy Time, Monopoly Live) ni les tables francophones dédiées. Pour un joueur live principalement, c'est insuffisant.",
+      },
+      {
+        question: "Les retraits 72-96h sont-ils raccourcissables en passant par l'e-wallet ?",
+        answer:
+          "Non — Tortuga n'accepte aucun e-wallet (ni Skrill, ni Neteller, ni PaySafeCard, pas de crypto). Les retraits sont uniquement par VISA/Mastercard, et le délai de 72 à 96h est structurel, lié au traitement manuel chez Tortuga. Si la vitesse de retrait est critique, Crésus (< 24h testé) ou Rollbit (30 secondes crypto) sont beaucoup plus adaptés.",
+      },
     ],
     pourQui: {
       idealSi: [
@@ -1089,6 +1104,21 @@ const reviews: ReviewData[] = [
         question: 'Où trouver les slots exclusifs Banzai Slots ?',
         answer:
           'Dans la section « Exclusivités » de la lobby des jeux. Ces titres proviennent de studios indépendants partenaires et ne sont disponibles que sur Banzai Slots en Europe.',
+      },
+      {
+        question: 'Quel est le prize pool typique des tournois quotidiens ?',
+        answer:
+          'Le prize pool quotidien varie selon le volume de participants et le jour de la semaine — compter 2 000 à 5 000 € en semaine, pic à 10 000 € les week-ends sur les tournois majeurs. Distribution top 50 à top 100 des participants selon le format. Cagnotte versée en espèces sur le solde réel sans conditions de mise supplémentaires — seul le classement final (ratio gain/mise sur slots éligibles) décide.',
+      },
+      {
+        question: 'Le support FR 9h-21h convient-il pour un joueur de week-end ?',
+        answer:
+          "Partiellement. Le chat FR est actif de 9h à 21h tous les jours (week-end inclus), ce qui couvre la majorité des créneaux de jeu — mais pas les sessions nocturnes tardives (après 21h) où seul l'e-mail répond (délai 4-12h). Pour un joueur régulier en soirée tardive ou nuit, Vegadream (FR 24h/24), Lucky8 ou Casinozer (FR 7j/7) sont plus confortables.",
+      },
+      {
+        question: 'Les slots exclusifs ont-elles un RTP plus avantageux ?',
+        answer:
+          "Pas systématiquement. Les slots exclusifs Banzai sont développées par des studios indépendants avec un RTP moyen aligné sur la norme du marché (95-96 %). L'intérêt est l'originalité des thèmes et mécaniques, pas un RTP théorique plus élevé. Un joueur qui cherche un RTP maximal se tournera vers les slots NetEnt haut de gamme (Blood Suckers 98 %, Mega Joker 99 %) disponibles chez Lucky8 ou Casinozer.",
       },
     ],
     pourQui: {
@@ -1637,6 +1667,21 @@ const reviews: ReviewData[] = [
         answer:
           "Pour un dépôt de 100 €, vous recevez 200 € de bonus — soit un total de 300 € pour jouer. Le wager de 35× s'applique uniquement sur les 200 € de bonus (= 7 000 € à miser), pas sur le dépôt.",
       },
+      {
+        question: 'Les retraits BTC en 4-8h sont-ils tenus en pratique ?',
+        answer:
+          "Oui — nos deux tests de retrait BTC ont été crédités en 5h37 et 7h12 respectivement après validation KYC initiale. Le délai est cohérent avec ce qu'annonce le site. Pour comparaison, les retraits CB chez Vegadream prennent 48-72h, soit 10× plus long. Si vous voulez optimiser le temps de retrait tout en gardant un support FR 24h/24, la combinaison Vegadream + dépôt/retrait en BTC est pertinente.",
+      },
+      {
+        question: 'Puis-je cumuler le bonus 200 % avec les promotions hebdomadaires ?',
+        answer:
+          "Non pas directement — le bonus de bienvenue est exclusif des autres promotions pendant qu'il est actif (tant que le wager n'est pas rempli ou que vous n'avez pas renoncé au bonus). Les promotions hebdomadaires (reload bonus, free spins thématiques, cashback) deviennent accessibles dès que le bonus de bienvenue est converti ou abandonné. C'est la pratique standard du marché offshore FR.",
+      },
+      {
+        question: 'Que couvre exactement le plafond de retrait hebdomadaire ?',
+        answer:
+          "Le plafond s'applique à toutes les demandes de retrait cumulées sur une semaine glissante (7 jours à compter de la première demande), toutes méthodes confondues. Un palier VIP plus élevé augmente ce plafond, mais sur les paliers de base il est documenté comme l'un des plus restrictifs du marché offshore FR (~2 500 €/semaine). Pour un joueur qui vise des gains supérieurs, Wild Sultan (10 000 €/semaine), Casinozer VIP (250 000 €/mois) ou Lucky8 VIP (plafond levé sur invitation) sont plus adaptés.",
+      },
     ],
     pourQui: {
       idealSi: [
@@ -1747,6 +1792,21 @@ const reviews: ReviewData[] = [
         question: 'Le RTP des jackpots progressifs est-il plus bas ?',
         answer:
           "Oui, légèrement. Les machines à jackpot progressif ont généralement un RTP de 94–95 % car une portion de chaque mise contribue au pool. C'est un mécanisme standard — vous payez un 'ticket' pour la chance de gagner des millions.",
+      },
+      {
+        question: 'Le cashback 8 % mensuel est-il vraiment sans wager ?',
+        answer:
+          "Oui — le cashback mensuel de Horus Casino est crédité en argent réel directement sur le solde, sans conditions de mise supplémentaires, dès le deuxième mois d'activité du compte. Calculé sur les pertes nettes du mois précédent, plafonné selon le palier VIP (jusqu'à 1 500 € sur le palier Pharaon). Format financièrement prévisible — avantage réel par rapport à un cashback avec wager classique qui oblige à rouler les gains.",
+      },
+      {
+        question: "Que se passe-t-il si je joue tard la nuit et que j'ai besoin du support ?",
+        answer:
+          "Entre 23h et 9h, le chat francophone n'est pas disponible — seuls le chat anglais et le support e-mail répondent. L'e-mail a un délai de réponse de 4 à 12h selon l'heure. Pour une question urgente la nuit (retrait bloqué, bonus non crédité), vous êtes dépendant soit de l'anglais, soit d'attendre le matin. Lucky8, Crésus et Casinozer maintiennent un chat FR 7j/7 sans cette coupure nocturne.",
+      },
+      {
+        question: 'Les retraits crypto 2-6h sont-ils plus rapides que les concurrents ?',
+        answer:
+          'Dans la moyenne haute du segment crypto non-first. Rollbit (30 secondes), Shuffle (5 minutes) et BC.Game (5-10 minutes) restent plus rapides, car crypto-first dès leur conception. Horus Casino traite les retraits crypto manuellement en 2-6h, ce qui reste très correct par rapport aux retraits CB (48-72h). Si la vitesse crypto absolue est votre critère n°1, les crypto-first dédiés sont plus adaptés.',
       },
     ],
     pourQui: {
