@@ -1060,6 +1060,369 @@ export const versusMatchups: VersusMatchup[] = [
     metaDescriptionEn:
       'Crésus wins 6 out of 8 tested criteria: wager 35× (vs 40×), withdrawals under 24h, 7-day FR chat tested 2 min, measured RTP 96.4%. Madnix leads on bonus nominal (€300 vs €200) and catalogue (3,047 vs 2,100 games). 2026 face-off, 18+.',
   },
+
+  // ── 9. Lucky8 vs Madnix (deux offshore FR grand public, note 8,9 vs 8,5) ──
+  {
+    slug: 'lucky8-vs-madnix',
+    slugA: 'lucky8',
+    slugB: 'madnix',
+    winner: 'a',
+    intro:
+      "Deux offshore FR grand public, tous deux sous licence Curaçao, tous deux avec un support francophone. Lucky8 est noté 8,9 chez nous, Madnix 8,5 — un écart modéré que ce face-à-face décortique sur 7 critères concrets après tests à l'argent réel.",
+    criteria: [
+      { label: 'Note globale', a: '8,9 / 10', b: '8,5 / 10', winner: 'a' },
+      { label: 'Bonus de bienvenue', a: '100 € + 100 tours', b: '300 € + 100 tours', winner: 'b' },
+      { label: 'Conditions de mise', a: '35×', b: '40×', winner: 'a' },
+      { label: 'Catalogue', a: '1 800+ jeux', b: '3 047 jeux', winner: 'b' },
+      { label: 'RTP moyen', a: '96,1 %', b: '95,8 %', winner: 'a' },
+      { label: 'Fidélité', a: 'Cashback hebdo 10 %', b: 'Missions quotidiennes', winner: 'tie' },
+      {
+        label: 'Support français',
+        a: 'Chat FR 7j/7',
+        b: 'Chat FR (moins réactif la nuit)',
+        winner: 'a',
+      },
+    ],
+    sections: [
+      {
+        criterion: 'Bonus de bienvenue',
+        winner: 'b',
+        winnerLabel: 'Avantage Madnix (nominal)',
+        aText:
+          'Lucky8 propose un bonus de 100 € + 100 tours gratuits avec wager 35×, sans code promo. Nominal modeste mais wager parmi les plus accessibles du segment : 3 500 € de mises à rouler pour débloquer le bonus de 100 €.',
+        bText:
+          'Madnix propose un bonus de 300 € + 100 tours avec wager 40× — nominal 3× supérieur à Lucky8 mais wager plus élevé : 12 000 € de mises à rouler pour débloquer le bonus de 300 €. Pour un budget suffisant, le gain net potentiel est plus important.',
+      },
+      {
+        criterion: 'Catalogue de jeux',
+        winner: 'b',
+        winnerLabel: 'Avantage Madnix',
+        aText:
+          "Lucky8 propose environ 1 800 jeux via les grands studios (Pragmatic Play, NetEnt, Play'n GO). Sélection correcte mais inférieure aux leaders du segment offshore FR. RTP moyen 96,1 %, légèrement au-dessus de Madnix.",
+        bText:
+          'Madnix affiche 3 047 jeux précisément sourcés (juin 2026) via Pragmatic, NetEnt, Hacksaw, Microgaming, Yggdrasil — catalogue 70 % plus large que Lucky8. Idéal pour qui aime explorer les nouveautés récentes. RTP moyen 95,8 %.',
+      },
+      {
+        criterion: 'Programme de fidélité',
+        winner: 'tie',
+        winnerLabel: 'Match nul (profils différents)',
+        aText:
+          'Lucky8 verse un cashback hebdomadaire de 10 % sur les pertes nettes de la semaine (minimum 20 € de pertes pour déclencher), crédité directement en argent réel sans conditions de mise. Plus le Privilege Club sur invitation pour les comptes à fort volume. Format financier prévisible.',
+        bText:
+          "Madnix mise sur un système de missions quotidiennes : nouvelles missions à minuit, points échangeables contre des bonus, progression sur 5 niveaux de fidélité. Format ludique et distinctif, apprécié pour l'engagement court-terme régulier.",
+      },
+      {
+        criterion: 'Support client',
+        winner: 'a',
+        winnerLabel: 'Avantage Lucky8',
+        aText:
+          'Lucky8 propose un chat francophone 7j/7 avec un temps de réponse moyen mesuré à 2 minutes. Base de connaissances FR bien structurée.',
+        bText:
+          "Madnix propose un chat francophone disponible mais moins réactif sur les créneaux de nuit — c'est l'un des bémols documentés chez Madnix. Pour un joueur qui joue tardivement, Lucky8 reste plus fiable.",
+      },
+      {
+        criterion: 'Expérience mobile',
+        winner: 'tie',
+        winnerLabel: 'Match nul',
+        aText:
+          "Site mobile responsive bien optimisé, section tournois accessible en 1 clic. Pas d'application native.",
+        bText:
+          "Site mobile immersif optimisé avec LCP mesuré à 2,1 s en 4G. Les missions quotidiennes sont accessibles en 1 clic depuis la home mobile. Pas d'application native.",
+      },
+    ],
+    verdictIntro:
+      "Lucky8 l'emporte sur 4 critères (note globale, wager, RTP, support), Madnix sur 2 (nominal du bonus, volume du catalogue). Pour un joueur régulier qui vise le cashback hebdomadaire et un support francophone constant, Lucky8 reste devant. Madnix prend l'avantage si l'exploration du gros catalogue ou le nominal du bonus sont vos priorités.",
+    verdictA: [
+      'Vous appréciez un cashback hebdomadaire 10 % sans conditions de mise',
+      'Vous préférez un wager plus accessible (35× vs 40×)',
+      "Vous jouez tardivement et avez besoin d'un support FR constant",
+    ],
+    verdictB: [
+      'Vous cherchez un bonus nominal plus élevé (300 € vs 100 €)',
+      'Vous aimez explorer un catalogue large (3 047 jeux vs 1 800+)',
+      'La mécanique des missions quotidiennes vous engage plus que le cashback classique',
+    ],
+    faq: [
+      {
+        question: 'Lucky8 ou Madnix pour un premier compte casino ?',
+        answer:
+          'Lucky8. Son wager 35× (vs 40× chez Madnix) est plus accessible, son cashback hebdomadaire 10 % sans conditions de mise garantit un retour régulier, et son chat FR 7j/7 testé sous 2 minutes reste réactif à toute heure. Madnix devient intéressant dans un deuxième temps, pour le volume du catalogue (3 047 jeux vs 1 800+) ou pour les joueurs qui aiment la mécanique de missions quotidiennes.',
+      },
+      {
+        question: 'Puis-je conserver un compte chez les deux ?',
+        answer:
+          "Oui, Lucky8 et Madnix sont deux opérateurs indépendants (groupes distincts). Aucune restriction CGU sur la détention de comptes multiples chez différents opérateurs. Stratégie courante : garder Lucky8 pour le cashback hebdomadaire et les tournois slots, Madnix en complément pour l'exploration du gros catalogue.",
+      },
+      {
+        question: 'Lequel a le programme VIP le plus mature ?',
+        answer:
+          'Les deux fonctionnent sur des logiques différentes. Lucky8 structure sa fidélité autour du cashback hebdomadaire 10 % automatique et du Privilege Club sur invitation (programme VIP mature pour les comptes à fort volume). Madnix mise sur les missions quotidiennes et la progression sur 5 niveaux — plus ludique mais moins structuré pour les gros volumes. Pour un volume mensuel > 2 000 €, Lucky8 reste plus prévisible financièrement.',
+      },
+    ],
+    metaTitleFr: 'Lucky8 vs Madnix 2026 : cashback hebdomadaire ou catalogue large ?',
+    metaTitleEn: 'Lucky8 vs Madnix 2026: weekly cashback or wider catalogue?',
+    metaDescriptionFr:
+      "Lucky8 l'emporte sur 4 des 7 critères testés : wager 35× (vs 40×), cashback hebdo 10 % sans wager, support FR 7j/7 testé 2 min, note 8,9/10. Madnix capte sur le nominal du bonus (300 € vs 100 €) et le catalogue (3 047 vs 1 800+). Face-à-face 2026, 18+.",
+    metaDescriptionEn:
+      'Lucky8 wins 4 out of 7 tested criteria: 35× wager (vs 40×), 10% weekly cashback without wagering, 7-day FR chat tested 2 min, 8.9/10 rating. Madnix leads on bonus nominal (€300 vs €100) and catalogue (3,047 vs 1,800+). 2026 face-off, 18+.',
+  },
+
+  // ── 10. Cresus vs Casinozer (deux leaders offshore FR grand public) ───────
+  {
+    slug: 'cresus-vs-casinozer',
+    slugA: 'cresus',
+    slugB: 'casinozer',
+    winner: 'a',
+    intro:
+      "Les deux références offshore FR grand public du marché — Cresus (notre pick n°1, note 9,2) et Casinozer (note 8,3). Face-à-face sur 7 critères après tests à l'argent réel pour savoir lequel choisir en 2026.",
+    criteria: [
+      { label: 'Note globale', a: '9,2 / 10', b: '8,3 / 10', winner: 'a' },
+      {
+        label: 'Bonus de bienvenue',
+        a: '200 € + 100 tours (wager 35×)',
+        b: '100 FS sans wager + 1 000 € + 100 FS (wager 35×)',
+        winner: 'b',
+      },
+      { label: 'Catalogue', a: '2 100+ jeux', b: '5 000+ jeux + 340 live', winner: 'b' },
+      {
+        label: 'Programme VIP',
+        a: '5 paliers automatique',
+        b: 'Cyber-City 6 niveaux, cashback 15 %',
+        winner: 'b',
+      },
+      {
+        label: 'Délai de retrait testé',
+        a: '< 24 h (3 tests, CB inclus)',
+        b: '< 24 h standards (variable sur gros montants)',
+        winner: 'a',
+      },
+      {
+        label: 'Support français',
+        a: 'Chat FR 7j/7 testé 2 min',
+        b: 'Chat FR 7j/7',
+        winner: 'tie',
+      },
+      {
+        label: 'Paiements',
+        a: 'VISA, MC, BTC, PaySafeCard',
+        b: 'VISA, MC, Skrill, Neteller, Apple Pay, BTC, ETH, USDT',
+        winner: 'b',
+      },
+    ],
+    sections: [
+      {
+        criterion: 'Bonus de bienvenue',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
+        aText:
+          'Crésus accueille avec 200 € + 100 tours gratuits dès 20 € déposés, wager 35× sans code promo. Nominal modéré avec wager accessible : 7 000 € de mises à rouler pour débloquer les 200 €. Format classique et prévisible.',
+        bText:
+          "Casinozer propose deux offres cumulables : 100 Free Spins sans wager à l'inscription (gains directement retirables, plafond 250 €) ET un bonus de bienvenue casino jusqu'à 1 000 € + 100 FS complémentaires avec wager 35×. La combinaison bonus structuré + format sans wager est rare sur le marché offshore FR.",
+      },
+      {
+        criterion: 'Catalogue de jeux',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
+        aText:
+          "Crésus propose 2 100+ jeux via tous les grands studios (Pragmatic, NetEnt, Play'n GO, Hacksaw, Nolimit City). Catalogue curé et complet pour un joueur moyen, mais plus modeste que les leaders volume. RTP moyen mesuré 96,4 %.",
+        bText:
+          'Casinozer dépasse 5 000 jeux via 66+ fournisseurs, dont 340 tables live et une large sélection de nouveautés Hacksaw, Nolimit City, Push Gaming. Catalogue 2,5× plus large que Crésus — idéal pour qui aime explorer en permanence.',
+      },
+      {
+        criterion: 'Retraits et paiements',
+        winner: 'a',
+        winnerLabel: 'Avantage Crésus (régularité)',
+        aText:
+          'Trois demandes de retrait test créditées en moins de 24 h, cartes bancaires incluses. Retraits crypto quasi instantanés. Accepte VISA, Mastercard, BTC, ETH et PaySafeCard — gamme avec option prepaid.',
+        bText:
+          'Casinozer accepte une gamme plus large (VISA, MC, Skrill, Neteller, Apple Pay, BTC, ETH, USDT) et traite les retraits standards sous 24 h. En revanche, les avis Trustpilot signalent des délais plus longs sur les très gros retraits. Pour la régularité, Crésus reste devant.',
+      },
+      {
+        criterion: 'Programme VIP',
+        winner: 'b',
+        winnerLabel: 'Avantage Casinozer',
+        aText:
+          'Crésus propose un programme VIP à 5 paliers (Bronze → Diamant), automatique : points accumulés sur chaque mise, échangeables en bonus ou cashback. Le palier Diamant débloque gestionnaire dédié et retraits prioritaires.',
+        bText:
+          "Casinozer propose VIP Cyber-City, 6 niveaux progressifs (Microchip → Titan) avec cashback jusqu'à 15 % en argent réel, gestionnaire dédié et plafond de retrait élargi à 250 000 €/mois. Programme plus structuré et plus généreux sur le cashback que celui de Crésus.",
+      },
+      {
+        criterion: 'Support client',
+        winner: 'tie',
+        winnerLabel: 'Match nul',
+        aText:
+          'Chat francophone 7j/7 avec temps de réponse moyen mesuré à 2 minutes. Questions pièges résolues précisément en français.',
+        bText:
+          'Chat francophone 7j/7 avec base de connaissances FR bien structurée. Qualité équivalente, légèrement moins mesurée côté temps de réponse mais sans écart significatif.',
+      },
+    ],
+    verdictIntro:
+      "Casinozer gagne sur 4 critères techniques (bonus avec 100 FS sans wager, catalogue, VIP, méthodes de paiement). Crésus l'emporte sur 2 critères (note globale, régularité des retraits), avec une qualité globale qui le maintient en pick n°1 pour un premier compte. Le choix dépend de votre priorité : confiance éprouvée vs volume d'offre.",
+    verdictA: [
+      'Vous voulez le casino le plus noté du site (9,2/10) et une approche sobre Wirecutter',
+      'Les retraits testés sous 24 h toutes méthodes confondues sont une priorité',
+      'Vous préférez un programme VIP automatique simple et prévisible',
+    ],
+    verdictB: [
+      "Vous voulez 100 FS sans wager à l'inscription (gains retirables directement)",
+      'Le catalogue tentaculaire (5 000+ jeux + 340 live) est un critère majeur',
+      "Vous visez un programme VIP structuré avec cashback jusqu'à 15 % en argent réel",
+    ],
+    faq: [
+      {
+        question: 'Crésus ou Casinozer : lequel pour un premier compte casino ?',
+        answer:
+          'Crésus. Note globale supérieure (9,2 vs 8,3), régularité des retraits éprouvée sur 3 tests, approche Wirecutter sobre et transparente. Casinozer convient mieux à un deuxième compte pour diversifier vers un catalogue plus large ou tester son VIP Cyber-City. Les deux ont le même wager 35×, aucun compromis majeur à faire.',
+      },
+      {
+        question: 'Les 100 FS sans wager de Casinozer sont-ils vraiment retirables ?',
+        answer:
+          "Oui, à condition de valider le KYC avant le premier retrait. Les gains issus des 100 FS d'inscription sont crédités sur le solde réel sans wager, plafonnés à 250 €. Format rare sur le marché offshore FR — seul Casinozer et quelques Originals crypto (Rollbit, Shuffle) proposent du vraiment sans wager à l'inscription.",
+      },
+      {
+        question: 'Puis-je conserver un compte chez les deux en parallèle ?',
+        answer:
+          "Oui, Crésus et Casinozer sont deux opérateurs indépendants. Stratégie courante : garder Crésus comme compte principal pour sa régularité et son bonus d'inscription propre, ouvrir Casinozer en complément pour profiter des 100 FS sans wager et pour les sessions sur son catalogue étendu quand vous voulez varier.",
+      },
+    ],
+    metaTitleFr: 'Crésus vs Casinozer 2026 : notre pick n°1 vs le catalogue le plus large',
+    metaTitleEn: 'Crésus vs Casinozer 2026: our n°1 pick vs the widest catalogue',
+    metaDescriptionFr:
+      "Crésus garde la pole position sur la note (9,2 vs 8,3) et la régularité des retraits testés. Casinozer prend les avantages techniques : 100 FS sans wager à l'inscription, catalogue 5 000+ jeux, VIP Cyber-City cashback 15 %. Face-à-face sur 7 critères, 18+.",
+    metaDescriptionEn:
+      'Crésus keeps the pole position on rating (9.2 vs 8.3) and tested withdrawal consistency. Casinozer takes the technical edges: 100 wager-free FS at sign-up, 5,000+ game catalogue, Cyber-City VIP with 15% cashback. 7-criterion face-off, 18+.',
+  },
+
+  // ── 11. Stake vs Shuffle (deux crypto Originals sans-KYC) ─────────────────
+  {
+    slug: 'stake-vs-shuffle',
+    slugA: 'stake',
+    slugB: 'shuffle',
+    winner: 'a',
+    intro:
+      "Deux casinos crypto-first avec Originals Provably Fair, KYC différé jusqu'à 2 BTC cumulés et retraits rapides. Stake est le benchmark mondial fondé en 2017, Shuffle est le challenger jeune (2022) qui mise sur le rakeback continu. Face-à-face sur 7 critères.",
+    criteria: [
+      { label: 'Note globale', a: '7,5 / 10', b: '7,6 / 10', winner: 'b' },
+      {
+        label: 'Historique',
+        a: 'Fondé 2017, benchmark mondial',
+        b: 'Fondé 2022, opérateur jeune',
+        winner: 'a',
+      },
+      {
+        label: 'Cryptomonnaies acceptées',
+        a: '7 (BTC, ETH, LTC, DOGE, XRP, SOL, USDT)',
+        b: '5 (BTC, ETH, USDT, LTC, SOL)',
+        winner: 'a',
+      },
+      {
+        label: 'Récompense',
+        a: 'Daily Races 100 000 $/j + Tombola 75k$/sem.',
+        b: 'Rakeback 10 % continu',
+        winner: 'tie',
+      },
+      {
+        label: 'Originals Provably Fair',
+        a: 'Stake Originals de référence (Plinko, Crash)',
+        b: 'Shuffle Originals (Dice, Crash, Plinko)',
+        winner: 'a',
+      },
+      {
+        label: 'Support francophone',
+        a: 'Chat FR 24/7 testé 2 min',
+        b: 'Chat anglais uniquement',
+        winner: 'a',
+      },
+      {
+        label: 'Accès France',
+        a: 'Restrictions possibles, VPN parfois requis',
+        b: 'Direct, sans VPN',
+        winner: 'b',
+      },
+    ],
+    sections: [
+      {
+        criterion: 'Récompense et modèle économique',
+        winner: 'tie',
+        winnerLabel: 'Match nul (profils différents)',
+        aText:
+          'Stake refuse le bonus de bienvenue classique. Les récompenses passent par les Daily Races (100 000 $/jour distribués par ranking de mise) et la Tombola hebdomadaire (75 000 $/semaine). Format qui favorise les très gros volumes quotidiens, moins intéressant pour un joueur régulier à budget moyen.',
+        bText:
+          'Shuffle propose un rakeback 10 % distribué en continu sur chaque mise éligible, crédité directement sur le solde réel sans wager. Format accessible à tous les niveaux de volume, plus prévisible. Pour un joueur régulier à budget moyen, Shuffle est mécaniquement plus intéressant.',
+      },
+      {
+        criterion: 'Originals Provably Fair',
+        winner: 'a',
+        winnerLabel: 'Avantage Stake',
+        aText:
+          'Stake Originals (Plinko, Mines, Crash, Dice, Limbo, Drill, Moles) sont la référence historique du segment Provably Fair. Développés depuis 2017, vérifiables sur la blockchain via hash cryptographique, RTP affiché 97-99 % selon le titre. Plinko et Crash sont les jeux maison les plus joués au monde dans cette mécanique.',
+        bText:
+          "Shuffle Originals (Shuffle Dice, Shuffle Crash, Shuffle Plinko) utilisent la même technologie Provably Fair avec vérification blockchain. Catalogue plus réduit, et l'ancienneté historique de Stake donne un signal de confiance supplémentaire difficile à égaler pour un opérateur lancé en 2022.",
+      },
+      {
+        criterion: 'Support et interface',
+        winner: 'a',
+        winnerLabel: 'Avantage Stake',
+        aText:
+          "Stake propose un chat 24/7 en français avec un temps de réponse testé sous 2 minutes. Interface entièrement traduite en français. C'est le critère où Stake garde clairement l'avantage sur tout le segment crypto.",
+        bText:
+          "Shuffle n'a ni interface ni support francophone — tout est en anglais uniquement. Pour un joueur FR qui ne maîtrise pas l'anglais, c'est un frein important par rapport à Stake ou au segment fiat FR.",
+      },
+      {
+        criterion: 'Accès depuis la France',
+        winner: 'b',
+        winnerLabel: 'Avantage Shuffle',
+        aText:
+          "Stake restreint parfois l'accès depuis la France selon les périodes, ce qui peut imposer un VPN et exposer à un blocage KYC lors d'un retrait. La situation est variable, à vérifier au moment de l'inscription.",
+        bText:
+          "Shuffle accepte les joueurs français directement sans restriction géographique visible. Pas de VPN requis pour l'inscription, le dépôt ou le retrait. Avantage structurel pour un résident FR en 2026.",
+      },
+      {
+        criterion: 'Historique et réputation publique',
+        winner: 'a',
+        winnerLabel: 'Avantage Stake',
+        aText:
+          'Fondé en 2017, Stake a généré un GGR estimé à 4 milliards de dollars en 2025 (source iGB Affiliate). Partenariats sport premium (UFC sponsor officiel, Stake F1 Team, Drake ambassadeur). Historique public bien documenté sur AskGamblers et Trustpilot.',
+        bText:
+          "Shuffle a été lancé en 2022 — opérateur jeune sans l'historique public d'un Stake. Les retours sur AskGamblers et Trustpilot sont encore peu nombreux (volume de référence faible), ce qui limite la visibilité sur les paiements effectifs à grande échelle. Pour un premier compte crypto, l'ancienneté de Stake est un critère.",
+      },
+    ],
+    verdictIntro:
+      "Stake l'emporte sur 4 critères (historique, cryptos, Originals, support FR), Shuffle sur 2 (note marginalement supérieure, accès France sans VPN). Pour un joueur crypto confirmé à l'aise en anglais qui diversifie au-delà des leaders historiques, Shuffle est un ajout intéressant. Pour un premier compte crypto avec support francophone et ancienneté éprouvée, Stake reste le benchmark.",
+    verdictA: [
+      'Vous valorisez un support francophone 24/7 et une interface mature',
+      'Les Stake Originals de référence (Plinko, Crash, Dice) comptent dans votre choix',
+      "L'ancienneté (2017) et les partenariats sport premium sont des signaux de confiance",
+    ],
+    verdictB: [
+      'Vous résidez en France et voulez jouer sans VPN',
+      'Vous préférez un rakeback 10 % continu à des Daily Races réservées aux gros volumes',
+      "Vous êtes à l'aise avec une interface et un support exclusivement anglophones",
+    ],
+    faq: [
+      {
+        question: 'Stake ou Shuffle pour un premier compte crypto sans-KYC ?',
+        answer:
+          'Stake. Son historique long (2017), son support francophone 24/7 testé sous 2 minutes, et ses Stake Originals de référence en font le choix par défaut. Shuffle devient intéressant dans un deuxième temps, pour diversifier vers un opérateur qui accepte directement les joueurs français sans VPN et qui propose un rakeback continu plus accessible.',
+      },
+      {
+        question: 'Puis-je conserver un compte sur les deux ?',
+        answer:
+          'Oui, aucune restriction CGU côté Stake ou Shuffle sur la détention de comptes multiples chez différents opérateurs. Stratégie courante : Stake comme compte principal pour les gros volumes et les Daily Races, Shuffle en complément pour le rakeback continu sur les sessions régulières moins intenses.',
+      },
+      {
+        question: 'Les Shuffle Originals sont-ils vraiment comparables aux Stake Originals ?',
+        answer:
+          "Mécaniquement oui — même technologie Provably Fair avec vérification blockchain, même format de jeux (Dice, Crash, Plinko). La différence tient dans l'ancienneté : les Stake Originals existent depuis 2017 et sont massivement joués, ce qui en fait les références de facto du segment. Les Shuffle Originals sont plus récents, le volume de joueurs et donc les RTP effectifs sont moins stabilisés.",
+      },
+    ],
+    metaTitleFr: 'Stake vs Shuffle 2026 : le benchmark crypto vs le challenger Anjouan',
+    metaTitleEn: 'Stake vs Shuffle 2026: the crypto benchmark vs the Anjouan challenger',
+    metaDescriptionFr:
+      "Stake l'emporte sur 4 des 7 critères testés : historique 2017, 7 cryptos, Stake Originals de référence, support FR 24/7 testé 2 min. Shuffle capte sur l'accès France sans VPN et son rakeback 10 % continu accessible à tous les volumes. Face-à-face 2026, 18+.",
+    metaDescriptionEn:
+      'Stake wins 4 out of 7 tested criteria: 2017 track record, 7 cryptos, reference Stake Originals, 24/7 FR chat tested 2 min. Shuffle leads on France access without VPN and 10% continuous rakeback accessible to all volumes. 2026 face-off, 18+.',
+  },
 ]
 
 export const versusMatchupBySlug = new Map(versusMatchups.map((m) => [m.slug, m]))
