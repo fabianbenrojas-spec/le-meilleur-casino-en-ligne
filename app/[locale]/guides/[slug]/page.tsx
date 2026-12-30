@@ -361,6 +361,117 @@ const guides: GuideData[] = [
     updatedAt: '2026-06-07',
     nextRetest: '2026-09-01',
   },
+  {
+    slug: 'fiscalite',
+    title: 'Fiscalité des gains au casino en ligne — règles 2026 pour les joueurs français',
+    titleEn: 'Online casino winnings tax — 2026 rules for French players',
+    description:
+      "Les gains de casino sont-ils imposables en France ? Jeux de hasard, pro du poker, crypto, déclaration des comptes à l'étranger : le cadre fiscal appliqué en 2026.",
+    eyebrow: 'Guide fiscal',
+    tldr: [
+      'Les gains occasionnels aux jeux de hasard ne sont pas imposables en France — règle stable confirmée par la doctrine fiscale (BOI-RSA-CHAMP-10-10-20).',
+      "Trois exceptions : activité habituelle, revenus crypto, et obligation de déclarer les comptes à l'étranger même sans gain (formulaire 3916).",
+      "Les gains du poker peuvent être requalifiés en revenu imposable dès que l'activité devient régulière et significative.",
+    ],
+    readTime: 8,
+    difficulty: 'Intermédiaire',
+    topic: 'legal',
+    iconPath: 'M3 3h18v4H3zm0 6h18v12H3zm4 4h10m-10 4h6',
+    sections: [
+      {
+        id: 'principe',
+        title: 'Le principe : gains de hasard = non imposables',
+        prose: [
+          "Le droit fiscal français distingue strictement les revenus d'activité (imposables) et les gains de hasard (non imposables). La doctrine de l'administration fiscale, confirmée par le Bulletin Officiel BOI-RSA-CHAMP-10-10-20, exclut les gains aux jeux de hasard du champ de l'impôt sur le revenu pour un joueur particulier.",
+          "Concrètement : si vous gagnez 500 €, 5 000 € ou 50 000 € en jouant occasionnellement sur un casino en ligne (ANJ ou offshore), vous n'avez rien à déclarer au titre de ces gains. Ni impôt sur le revenu, ni prélèvements sociaux. La règle vaut pour les machines à sous, la roulette, le blackjack, le baccarat et toute forme de pari lié au hasard pur.",
+        ],
+        highlights: [
+          'Aucune déclaration à faire pour des gains occasionnels, quel que soit le montant unitaire',
+          'Règle identique pour les opérateurs ANJ et les opérateurs offshore (Curaçao, MGA, Anjouan)',
+          'Les pertes au casino ne sont pas déductibles non plus (logique symétrique)',
+        ],
+      },
+      {
+        id: 'exceptions',
+        title: 'Les trois exceptions à connaître',
+        prose: [
+          "La règle du non-imposition connaît trois exceptions principales, qu'un joueur régulier doit comprendre pour éviter un redressement fiscal.",
+        ],
+        highlights: [
+          'Activité habituelle et significative : le fisc peut requalifier vos gains en BNC (bénéfices non commerciaux) si vous jouez de façon régulière, avec un volume élevé et une stratégie structurée — typique du poker professionnel',
+          'Revenus en cryptomonnaie : si vos gains sont retirés en Bitcoin ou autre crypto puis convertis en euros, la plus-value réalisée lors de la conversion est imposable séparément (régime des actifs numériques, art. 150 VH bis du CGI)',
+          "Obligation déclarative des comptes à l'étranger : tout compte casino ouvert hors France doit être déclaré via le formulaire 3916, même s'il n'y a aucun gain — oubli puni d'une amende de 1 500 € par compte non déclaré (10 000 € pour un pays non-coopératif)",
+        ],
+      },
+      {
+        id: 'poker-pro',
+        title: 'Le cas spécifique du poker',
+        prose: [
+          "Le poker est le seul jeu casino où l'habileté peut prendre le pas sur le hasard, et la jurisprudence fiscale française l'a reconnu depuis l'arrêt du Conseil d'État du 21 juin 2018 (n° 412124). Un joueur de poker dont l'activité est régulière, structurée et génère des revenus substantiels peut être considéré comme exerçant une activité professionnelle — donc imposable.",
+          "Les critères retenus par l'administration : fréquence des sessions, participation à des tournois majeurs, revenus récurrents sur plusieurs années, caractère quasi-exclusif de cette activité. Un joueur qui tire la majeure partie de ses revenus du poker en ligne doit déclarer ces revenus en BNC et payer l'impôt + cotisations sociales dessus.",
+        ],
+      },
+      {
+        id: 'crypto',
+        title: 'Fiscalité des gains retirés en cryptomonnaie',
+        prose: [
+          'Les casinos crypto (Stake, BitcoinPenguin, BC.Game) paient en Bitcoin, Ethereum, USDT ou autres. Côté fiscal, le gain de casino lui-même reste non imposable, mais la conversion ultérieure de la crypto en euros peut déclencher une plus-value imposable.',
+          "Depuis 2019, les plus-values sur actifs numériques sont imposées à 30 % (12,8 % impôt + 17,2 % prélèvements sociaux) pour les particuliers occasionnels — flat tax identique à celle des revenus mobiliers. Un seuil d'exonération de 305 € par an s'applique sur le total des cessions, à vérifier chaque année dans la doctrine en vigueur.",
+        ],
+        highlights: [
+          "Le gain casino retiré en crypto n'est pas imposable au moment du retrait",
+          'La conversion crypto → euros peut déclencher une plus-value (régime art. 150 VH bis)',
+          'Garder une trace des cours de conversion à chaque opération pour calculer la plus-value nette',
+          'Les échanges crypto → crypto ne déclenchent pas la plus-value (régime différé)',
+        ],
+      },
+      {
+        id: 'declaration-comptes',
+        title: "Déclaration obligatoire des comptes casino à l'étranger",
+        prose: [
+          "Depuis 2019, l'article 1649 A du Code général des impôts impose la déclaration de tout compte ouvert à l'étranger, y compris les comptes de jeu en ligne. Cette obligation est indépendante du régime d'imposition des gains : vous devez déclarer le compte même s'il est vide, même s'il n'a jamais généré de gain.",
+          "La déclaration passe par le formulaire 3916 (ou 3916-bis pour les crypto), à joindre à la déclaration de revenus annuelle. Les sanctions en cas d'oubli sont significatives : 1 500 € par compte non déclaré, 10 000 € si le compte est dans un État non-coopératif. Les opérateurs offshore (Curaçao, Anjouan) rentrent dans cette obligation.",
+        ],
+        highlights: [
+          "Formulaire 3916 pour un compte casino classique à l'étranger",
+          "Formulaire 3916-bis pour un compte sur plateforme d'échange crypto",
+          'Déclaration à renouveler chaque année si le compte reste ouvert',
+          "Un compte ANJ français (Winamax, Betclic, Unibet, PMU, PokerStars) n'entre pas dans cette obligation",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Dois-je déclarer mes gains de casino en ligne en France ?',
+        answer:
+          "Non pour les gains occasionnels aux jeux de hasard — ni impôt sur le revenu, ni prélèvements sociaux. Oui pour les comptes casino à l'étranger (formulaire 3916, obligation indépendante des gains). Oui si vos gains proviennent d'une activité habituelle et structurée (requalification en BNC possible, surtout pour le poker).",
+      },
+      {
+        question:
+          'Quelle est la différence entre un joueur occasionnel et un joueur professionnel aux yeux du fisc ?',
+        answer:
+          "Le fisc ne fixe pas de seuil chiffré précis. Les critères appréciés sont : la fréquence (quotidienne vs occasionnelle), le volume (comparaison avec vos autres revenus), l'organisation (comptabilité, stratégie structurée), et la part de ces revenus dans votre budget total. Un joueur dont le casino représente l'essentiel du revenu annuel s'expose à une requalification, même sans numéro SIRET.",
+      },
+      {
+        question: 'Les gains en Bitcoin retirés depuis Stake sont-ils imposables ?',
+        answer:
+          "Le gain casino en lui-même n'est pas imposable au moment du retrait. En revanche, si vous convertissez le Bitcoin en euros ultérieurement, la plus-value entre le cours d'acquisition (jour du retrait casino) et le cours de cession (jour du retrait euros) est imposée à 30 % (flat tax actifs numériques, art. 150 VH bis du CGI), sous réserve du seuil d'exonération annuel.",
+      },
+      {
+        question: 'Que risque-t-on à ne pas déclarer son compte Stake ou Crésus ?',
+        answer:
+          "L'amende forfaitaire pour oubli de déclaration d'un compte casino à l'étranger est de 1 500 € par compte, portée à 10 000 € si le compte est dans un État non-coopératif. Les sanctions peuvent s'empiler sur plusieurs années en cas de redressement rétroactif. Les contrôles se sont intensifiés depuis 2023 avec l'échange automatique d'informations fiscales (norme CRS) auquel la plupart des juridictions offshore adhèrent.",
+      },
+      {
+        question:
+          "Un casino ANJ (Winamax, Betclic) a-t-il les mêmes obligations qu'un casino offshore ?",
+        answer:
+          "Côté joueur, non. Les opérateurs ANJ sont français, donc les comptes n'entrent pas dans l'obligation de déclaration du formulaire 3916. Les gains restent non imposables dans les mêmes conditions. Un joueur qui ne joue que chez des ANJ n'a aucune démarche fiscale particulière à faire tant qu'il reste dans le cadre occasionnel.",
+      },
+    ],
+    updatedAt: '2026-12-30',
+    nextRetest: '2027-06-01',
+  },
 ]
 
 const guideMap = new Map(guides.map((g) => [g.slug, g]))
