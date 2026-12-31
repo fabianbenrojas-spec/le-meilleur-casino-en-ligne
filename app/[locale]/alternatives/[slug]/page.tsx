@@ -28,8 +28,8 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? `Les meilleures alternatives à ${op.name} en 2026`
-      : `Best ${op.name} Alternatives 2026`,
+      ? `Les meilleures alternatives à ${op.name} en 2027`
+      : `Best ${op.name} Alternatives 2027`,
     description: isFr
       ? `${alternatives_count(slug)} alternatives à ${op.name} testées et notées. Trouvez le casino qui vous correspond mieux. 18+ Jeu responsable.`
       : `Top alternatives to ${op.name} tested with real money. Find the casino that suits you better. 18+`,
@@ -97,7 +97,7 @@ export default async function AlternativePage({
             <em className="italic text-green">
               {isFr ? `alternatives à ${op.name}` : `alternatives to ${op.name}`}
             </em>
-            {isFr ? ' en 2026' : ' in 2026'}
+            {isFr ? ' en 2027' : ' in 2027'}
           </h1>
           <p className="m-0 max-w-[62ch] text-[17px] leading-[1.55] text-ink-2">
             {isFr

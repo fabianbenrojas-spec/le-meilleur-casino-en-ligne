@@ -121,8 +121,8 @@ export const versusMatchups: VersusMatchup[] = [
       'Le cashback hebdomadaire vous intéresse',
       'Vous privilégiez un support ultra-réactif',
     ],
-    metaTitleFr: "Crésus vs Lucky8 2026 : notre verdict après tests à l'argent réel",
-    metaTitleEn: 'Crésus vs Lucky8 2026: our verdict after real-money testing',
+    metaTitleFr: "Crésus vs Lucky8 2027 : notre verdict après tests à l'argent réel",
+    metaTitleEn: 'Crésus vs Lucky8 2027: our verdict after real-money testing',
     metaDescriptionFr:
       "Crésus l'emporte sur 6 des 9 critères testés : bonus doublé (200 € vs 100 €), retraits sous 24 h, crypto accepté, catalogue de 2 100+ jeux. Lucky8 reprend la main sur le support. Comparatif détaillé critère par critère, 18+.",
     metaDescriptionEn:
@@ -258,7 +258,7 @@ export const versusMatchups: VersusMatchup[] = [
     ],
     faq: [
       {
-        question: 'Winamax ou Betclic : lequel choisir en 2026 ?',
+        question: 'Winamax ou Betclic : lequel choisir en 2027 ?',
         answer:
           "Le choix dépend de votre pratique. Si vous priorisez le poker ou les cotes sport les plus compétitives ANJ, Winamax est la référence historique du marché français depuis 2010. Si vous valorisez l'excellence opérationnelle — retrait SEPA Instant testé en moins de 15 minutes, live chat 7j/7, app refondue 4,7/5 iOS — Betclic prend l'avantage en juin 2026. Les deux opérateurs sont agréés ANJ depuis 2010 et offrent le même niveau de fiabilité et de protection des joueurs.",
       },
@@ -447,7 +447,7 @@ export const versusMatchups: VersusMatchup[] = [
     slugB: 'casinozer',
     winner: 'b',
     intro:
-      "Stake et Casinozer sont les deux références du casino crypto offshore en 2026 — mais leurs positionnements n'ont rien en commun. Stake est la plateforme crypto mondiale fondée en 2017 : 100 % blockchain, 7 cryptomonnaies, Stake Originals Provably Fair, partenariats UFC et Stake F1 Team. L'accès depuis la France peut nécessiter un VPN — Stake n'est pas agréé ANJ. Casinozer est le casino crypto-first accessible depuis la France sans VPN : 100 FS sans wager, gains retirables immédiatement, VIP Cyber-City 6 niveaux jusqu'à 15 % de cashback. Nous les avons comparés sur 6 critères — bonus, crypto, jeux Provably Fair, fidélité, accès France et UX mobile.",
+      "Stake et Casinozer sont les deux références du casino crypto offshore en 2027 — mais leurs positionnements n'ont rien en commun. Stake est la plateforme crypto mondiale fondée en 2017 : 100 % blockchain, 7 cryptomonnaies, Stake Originals Provably Fair, partenariats UFC et Stake F1 Team. L'accès depuis la France peut nécessiter un VPN — Stake n'est pas agréé ANJ. Casinozer est le casino crypto-first accessible depuis la France sans VPN : 100 FS sans wager, gains retirables immédiatement, VIP Cyber-City 6 niveaux jusqu'à 15 % de cashback. Nous les avons comparés sur 6 critères — bonus, crypto, jeux Provably Fair, fidélité, accès France et UX mobile.",
     criteria: [
       { label: 'Note éditoriale', a: '7,5 / 10', b: '8,3 / 10', winner: 'b' },
       { label: 'Licence', a: 'Curaçao eGaming', b: 'Curaçao', winner: 'tie' },
@@ -577,7 +577,7 @@ export const versusMatchups: VersusMatchup[] = [
       {
         question: 'Comment fonctionne le bonus 100 FS sans wager de Casinozer ?',
         answer:
-          "À l'inscription, vous activez 100 Free Spins sur des slots sélectionnées par Casinozer. Les gains issus de ces tours gratuits sont crédités sur votre solde réel sans condition de mise — pas de wager x30 ou x40 à débloquer. Vous pouvez retirer immédiatement après vérification KYC, avec un plafond de 250 €. C'est l'un des rares bonus 100 % sans wager disponibles sur le marché casino crypto offshore en 2026.",
+          "À l'inscription, vous activez 100 Free Spins sur des slots sélectionnées par Casinozer. Les gains issus de ces tours gratuits sont crédités sur votre solde réel sans condition de mise — pas de wager x30 ou x40 à débloquer. Vous pouvez retirer immédiatement après vérification KYC, avec un plafond de 250 €. C'est l'un des rares bonus 100 % sans wager disponibles sur le marché casino crypto offshore en 2027.",
       },
       {
         question: 'Les deux opérateurs sont-ils légaux pour un visiteur français ?',
@@ -594,7 +594,7 @@ export const versusMatchups: VersusMatchup[] = [
     slugB: 'bc-game',
     winner: 'b',
     intro:
-      'Les deux plus gros casinos crypto accessibles aux joueurs français, tous deux sous licence Curaçao, tous deux avec KYC différé. Face-à-face sur ce qui compte vraiment pour un joueur crypto en 2026 : catalogue, seuil KYC, support français et conditions de bonus.',
+      'Les deux plus gros casinos crypto accessibles aux joueurs français, tous deux sous licence Curaçao, tous deux avec KYC différé. Face-à-face sur ce qui compte vraiment pour un joueur crypto en 2027 : catalogue, seuil KYC, support français et conditions de bonus.',
     criteria: [
       { label: 'Note globale', a: '7,5 / 10', b: '8,1 / 10', winner: 'b' },
       { label: 'Taille du catalogue', a: '3 500+ jeux', b: '8 000+ jeux', winner: 'b' },
@@ -645,7 +645,7 @@ export const versusMatchups: VersusMatchup[] = [
         winner: 'b',
         winnerLabel: 'Avantage BC.Game',
         aText:
-          "Stake applique un KYC différé jusqu'à 2 BTC de retrait cumulé (environ 130 000 € fin 2026). Au-delà, vérification d'identité complète. Le seuil est l'un des plus élevés du marché.",
+          "Stake applique un KYC différé jusqu'à 2 BTC de retrait cumulé (environ 130 000 € fin 2027). Au-delà, vérification d'identité complète. Le seuil est l'un des plus élevés du marché.",
         bText:
           "BC.Game monte la barre à 3 BTC cumulés — seuil parmi les plus souples actuellement observés sur un opérateur de cette taille. Pour un joueur crypto qui privilégie la discrétion jusqu'à un niveau de jeu élevé, l'écart est tangible.",
       },
@@ -665,7 +665,7 @@ export const versusMatchups: VersusMatchup[] = [
         aText:
           "Stake restreint certaines juridictions dont la France sur certaines périodes. L'accès peut nécessiter un VPN, ce qui expose à un blocage KYC lors d'un retrait. La situation évolue — à vérifier au moment de l'inscription.",
         bText:
-          "BC.Game accepte les joueurs français directement sans restriction géographique visible. L'inscription et le dépôt se font sans VPN. Pour un résident français en 2026, c'est un critère pratique important.",
+          "BC.Game accepte les joueurs français directement sans restriction géographique visible. L'inscription et le dépôt se font sans VPN. Pour un résident français en 2027, c'est un critère pratique important.",
       },
     ],
     verdictIntro:
@@ -697,12 +697,12 @@ export const versusMatchups: VersusMatchup[] = [
           'Le bonus est étalé sur les 4 premiers dépôts avec un wager 40× par tranche. Pour atteindre les 20 000 $ cumulés, vous devez déposer et wager des montants significatifs à chaque palier. Ce format convient aux joueurs réguliers avec un budget conséquent ; pour un budget sous 500 €, seul le bonus du premier dépôt sera réellement exploitable.',
       },
     ],
-    metaTitleFr: 'Stake vs BC.Game 2026 : le duel des deux leaders crypto sans-KYC',
-    metaTitleEn: 'Stake vs BC.Game 2026: the two no-KYC crypto leaders compared',
+    metaTitleFr: 'Stake vs BC.Game 2027 : le duel des deux leaders crypto sans-KYC',
+    metaTitleEn: 'Stake vs BC.Game 2027: the two no-KYC crypto leaders compared',
     metaDescriptionFr:
-      "BC.Game l'emporte sur 6 des 9 critères testés : catalogue 2× plus large (8 000 vs 3 500 jeux), 150+ cryptos acceptées, seuil KYC plus souple (3 BTC vs 2) et accès France sans VPN. Stake garde l'avantage sur le support francophone 24/7. Face-à-face 2026, 18+.",
+      "BC.Game l'emporte sur 6 des 9 critères testés : catalogue 2× plus large (8 000 vs 3 500 jeux), 150+ cryptos acceptées, seuil KYC plus souple (3 BTC vs 2) et accès France sans VPN. Stake garde l'avantage sur le support francophone 24/7. Face-à-face 2027, 18+.",
     metaDescriptionEn:
-      'BC.Game wins 6 out of 9 tested criteria: 2× larger catalogue (8,000 vs 3,500 games), 150+ cryptos accepted, more lenient KYC threshold (3 BTC vs 2) and France access without VPN. Stake retains the edge on 24/7 French support. Full 2026 face-off, 18+.',
+      'BC.Game wins 6 out of 9 tested criteria: 2× larger catalogue (8,000 vs 3,500 games), 150+ cryptos accepted, more lenient KYC threshold (3 BTC vs 2) and France access without VPN. Stake retains the edge on 24/7 French support. Full 2027 face-off, 18+.',
   },
 
   // ── 6. Madnix vs Casinozer (deux offshore FR grand public) ────────────────
@@ -814,12 +814,12 @@ export const versusMatchups: VersusMatchup[] = [
       },
     ],
     metaTitleFr:
-      'Madnix vs Casinozer 2026 : lequel choisir entre missions quotidiennes et VIP structuré ?',
-    metaTitleEn: 'Madnix vs Casinozer 2026: daily missions or structured VIP?',
+      'Madnix vs Casinozer 2027 : lequel choisir entre missions quotidiennes et VIP structuré ?',
+    metaTitleEn: 'Madnix vs Casinozer 2027: daily missions or structured VIP?',
     metaDescriptionFr:
-      "Casinozer l'emporte sur 6 des 7 critères testés : bonus plus accessible (wager 35× + 100 FS sans wager), catalogue 5 000+ jeux, VIP Cyber-City jusqu'à 15 % cashback, chat FR 7j/7 plus réactif. Madnix revendique ses missions quotidiennes distinctives. Face-à-face 2026, 18+.",
+      "Casinozer l'emporte sur 6 des 7 critères testés : bonus plus accessible (wager 35× + 100 FS sans wager), catalogue 5 000+ jeux, VIP Cyber-City jusqu'à 15 % cashback, chat FR 7j/7 plus réactif. Madnix revendique ses missions quotidiennes distinctives. Face-à-face 2027, 18+.",
     metaDescriptionEn:
-      'Casinozer wins 6 out of 7 tested criteria: more accessible bonus (35× wager + 100 wager-free FS), 5,000+ game catalogue, Cyber-City VIP with up to 15% cashback, more responsive 7-day FR chat. Madnix retains its distinctive daily missions mechanic. 2026 face-off, 18+.',
+      'Casinozer wins 6 out of 7 tested criteria: more accessible bonus (35× wager + 100 wager-free FS), 5,000+ game catalogue, Cyber-City VIP with up to 15% cashback, more responsive 7-day FR chat. Madnix retains its distinctive daily missions mechanic. 2027 face-off, 18+.',
   },
 
   // ── 7. Wild Sultan vs Lucky8 (deux VIP-first offshore FR) ─────────────────
@@ -926,12 +926,12 @@ export const versusMatchups: VersusMatchup[] = [
           "Le cashback est appliqué instantanément sur chaque dépôt, crédité sur le solde réel (pas sur un solde bonus séparé). Aucun wager à remplir pour l'utiliser. Seule limite résiduelle : un plafond mensuel qui dépend du palier VIP du compte. Format parmi les plus avantageux actuellement observés sur le segment offshore FR.",
       },
     ],
-    metaTitleFr: 'Wild Sultan vs Lucky8 2026 : le match des deux programmes VIP offshore FR',
-    metaTitleEn: 'Wild Sultan vs Lucky8 2026: the two VIP-first offshore programmes compared',
+    metaTitleFr: 'Wild Sultan vs Lucky8 2027 : le match des deux programmes VIP offshore FR',
+    metaTitleEn: 'Wild Sultan vs Lucky8 2027: the two VIP-first offshore programmes compared',
     metaDescriptionFr:
-      "Wild Sultan l'emporte sur 6 des 7 critères VIP testés : bonus d'entrée 750 € (vs 450 €), cashback 10 % instantané à chaque dépôt, gestionnaire VIP dédié d'entrée. Lucky8 garde l'avantage sur le plafond de retrait VIP (levé sur confirmation). Face-à-face 2026, 18+.",
+      "Wild Sultan l'emporte sur 6 des 7 critères VIP testés : bonus d'entrée 750 € (vs 450 €), cashback 10 % instantané à chaque dépôt, gestionnaire VIP dédié d'entrée. Lucky8 garde l'avantage sur le plafond de retrait VIP (levé sur confirmation). Face-à-face 2027, 18+.",
     metaDescriptionEn:
-      'Wild Sultan wins 6 out of 7 tested VIP criteria: €750 welcome bonus (vs €450), 10% instant cashback on every deposit, dedicated VIP manager from entry. Lucky8 retains the edge on VIP withdrawal cap (lifted on confirmation). 2026 face-off, 18+.',
+      'Wild Sultan wins 6 out of 7 tested VIP criteria: €750 welcome bonus (vs €450), 10% instant cashback on every deposit, dedicated VIP manager from entry. Lucky8 retains the edge on VIP withdrawal cap (lifted on confirmation). 2027 face-off, 18+.',
   },
 
   // ── 8. Cresus vs Madnix (deux offshore FR grand public) ───────────────────
@@ -1053,12 +1053,12 @@ export const versusMatchups: VersusMatchup[] = [
       },
     ],
     metaTitleFr:
-      'Crésus vs Madnix 2026 : lequel pour un bonus plus accessible ou un catalogue plus large ?',
-    metaTitleEn: 'Crésus vs Madnix 2026: more accessible bonus or wider catalogue?',
+      'Crésus vs Madnix 2027 : lequel pour un bonus plus accessible ou un catalogue plus large ?',
+    metaTitleEn: 'Crésus vs Madnix 2027: more accessible bonus or wider catalogue?',
     metaDescriptionFr:
-      "Crésus l'emporte sur 6 des 8 critères testés : wager 35× (vs 40×), retraits sous 24 h, support FR 7j/7 testé 2 min, RTP mesuré 96,4 %. Madnix capte sur le nominal du bonus (300 € vs 200 €) et le catalogue (3 047 vs 2 100 jeux). Face-à-face 2026, 18+.",
+      "Crésus l'emporte sur 6 des 8 critères testés : wager 35× (vs 40×), retraits sous 24 h, support FR 7j/7 testé 2 min, RTP mesuré 96,4 %. Madnix capte sur le nominal du bonus (300 € vs 200 €) et le catalogue (3 047 vs 2 100 jeux). Face-à-face 2027, 18+.",
     metaDescriptionEn:
-      'Crésus wins 6 out of 8 tested criteria: wager 35× (vs 40×), withdrawals under 24h, 7-day FR chat tested 2 min, measured RTP 96.4%. Madnix leads on bonus nominal (€300 vs €200) and catalogue (3,047 vs 2,100 games). 2026 face-off, 18+.',
+      'Crésus wins 6 out of 8 tested criteria: wager 35× (vs 40×), withdrawals under 24h, 7-day FR chat tested 2 min, measured RTP 96.4%. Madnix leads on bonus nominal (€300 vs €200) and catalogue (3,047 vs 2,100 games). 2027 face-off, 18+.',
   },
 
   // ── 9. Lucky8 vs Madnix (deux offshore FR grand public, note 8,9 vs 8,5) ──
@@ -1159,12 +1159,12 @@ export const versusMatchups: VersusMatchup[] = [
           'Les deux fonctionnent sur des logiques différentes. Lucky8 structure sa fidélité autour du cashback hebdomadaire 10 % automatique et du Privilege Club sur invitation (programme VIP mature pour les comptes à fort volume). Madnix mise sur les missions quotidiennes et la progression sur 5 niveaux — plus ludique mais moins structuré pour les gros volumes. Pour un volume mensuel > 2 000 €, Lucky8 reste plus prévisible financièrement.',
       },
     ],
-    metaTitleFr: 'Lucky8 vs Madnix 2026 : cashback hebdomadaire ou catalogue large ?',
-    metaTitleEn: 'Lucky8 vs Madnix 2026: weekly cashback or wider catalogue?',
+    metaTitleFr: 'Lucky8 vs Madnix 2027 : cashback hebdomadaire ou catalogue large ?',
+    metaTitleEn: 'Lucky8 vs Madnix 2027: weekly cashback or wider catalogue?',
     metaDescriptionFr:
-      "Lucky8 l'emporte sur 4 des 7 critères testés : wager 35× (vs 40×), cashback hebdo 10 % sans wager, support FR 7j/7 testé 2 min, note 8,9/10. Madnix capte sur le nominal du bonus (300 € vs 100 €) et le catalogue (3 047 vs 1 800+). Face-à-face 2026, 18+.",
+      "Lucky8 l'emporte sur 4 des 7 critères testés : wager 35× (vs 40×), cashback hebdo 10 % sans wager, support FR 7j/7 testé 2 min, note 8,9/10. Madnix capte sur le nominal du bonus (300 € vs 100 €) et le catalogue (3 047 vs 1 800+). Face-à-face 2027, 18+.",
     metaDescriptionEn:
-      'Lucky8 wins 4 out of 7 tested criteria: 35× wager (vs 40×), 10% weekly cashback without wagering, 7-day FR chat tested 2 min, 8.9/10 rating. Madnix leads on bonus nominal (€300 vs €100) and catalogue (3,047 vs 1,800+). 2026 face-off, 18+.',
+      'Lucky8 wins 4 out of 7 tested criteria: 35× wager (vs 40×), 10% weekly cashback without wagering, 7-day FR chat tested 2 min, 8.9/10 rating. Madnix leads on bonus nominal (€300 vs €100) and catalogue (3,047 vs 1,800+). 2027 face-off, 18+.',
   },
 
   // ── 10. Cresus vs Casinozer (deux leaders offshore FR grand public) ───────
@@ -1174,7 +1174,7 @@ export const versusMatchups: VersusMatchup[] = [
     slugB: 'casinozer',
     winner: 'a',
     intro:
-      "Les deux références offshore FR grand public du marché — Cresus (notre pick n°1, note 9,2) et Casinozer (note 8,3). Face-à-face sur 7 critères après tests à l'argent réel pour savoir lequel choisir en 2026.",
+      "Les deux références offshore FR grand public du marché — Cresus (notre pick n°1, note 9,2) et Casinozer (note 8,3). Face-à-face sur 7 critères après tests à l'argent réel pour savoir lequel choisir en 2027.",
     criteria: [
       { label: 'Note globale', a: '9,2 / 10', b: '8,3 / 10', winner: 'a' },
       {
@@ -1285,8 +1285,8 @@ export const versusMatchups: VersusMatchup[] = [
           "Oui, Crésus et Casinozer sont deux opérateurs indépendants. Stratégie courante : garder Crésus comme compte principal pour sa régularité et son bonus d'inscription propre, ouvrir Casinozer en complément pour profiter des 100 FS sans wager et pour les sessions sur son catalogue étendu quand vous voulez varier.",
       },
     ],
-    metaTitleFr: 'Crésus vs Casinozer 2026 : notre pick n°1 vs le catalogue le plus large',
-    metaTitleEn: 'Crésus vs Casinozer 2026: our n°1 pick vs the widest catalogue',
+    metaTitleFr: 'Crésus vs Casinozer 2027 : notre pick n°1 vs le catalogue le plus large',
+    metaTitleEn: 'Crésus vs Casinozer 2027: our n°1 pick vs the widest catalogue',
     metaDescriptionFr:
       "Crésus garde la pole position sur la note (9,2 vs 8,3) et la régularité des retraits testés. Casinozer prend les avantages techniques : 100 FS sans wager à l'inscription, catalogue 5 000+ jeux, VIP Cyber-City cashback 15 %. Face-à-face sur 7 critères, 18+.",
     metaDescriptionEn:
@@ -1375,7 +1375,7 @@ export const versusMatchups: VersusMatchup[] = [
         aText:
           "Stake restreint parfois l'accès depuis la France selon les périodes, ce qui peut imposer un VPN et exposer à un blocage KYC lors d'un retrait. La situation est variable, à vérifier au moment de l'inscription.",
         bText:
-          "Shuffle accepte les joueurs français directement sans restriction géographique visible. Pas de VPN requis pour l'inscription, le dépôt ou le retrait. Avantage structurel pour un résident FR en 2026.",
+          "Shuffle accepte les joueurs français directement sans restriction géographique visible. Pas de VPN requis pour l'inscription, le dépôt ou le retrait. Avantage structurel pour un résident FR en 2027.",
       },
       {
         criterion: 'Historique et réputation publique',
@@ -1416,12 +1416,12 @@ export const versusMatchups: VersusMatchup[] = [
           "Mécaniquement oui — même technologie Provably Fair avec vérification blockchain, même format de jeux (Dice, Crash, Plinko). La différence tient dans l'ancienneté : les Stake Originals existent depuis 2017 et sont massivement joués, ce qui en fait les références de facto du segment. Les Shuffle Originals sont plus récents, le volume de joueurs et donc les RTP effectifs sont moins stabilisés.",
       },
     ],
-    metaTitleFr: 'Stake vs Shuffle 2026 : le benchmark crypto vs le challenger Anjouan',
-    metaTitleEn: 'Stake vs Shuffle 2026: the crypto benchmark vs the Anjouan challenger',
+    metaTitleFr: 'Stake vs Shuffle 2027 : le benchmark crypto vs le challenger Anjouan',
+    metaTitleEn: 'Stake vs Shuffle 2027: the crypto benchmark vs the Anjouan challenger',
     metaDescriptionFr:
-      "Stake l'emporte sur 4 des 7 critères testés : historique 2017, 7 cryptos, Stake Originals de référence, support FR 24/7 testé 2 min. Shuffle capte sur l'accès France sans VPN et son rakeback 10 % continu accessible à tous les volumes. Face-à-face 2026, 18+.",
+      "Stake l'emporte sur 4 des 7 critères testés : historique 2017, 7 cryptos, Stake Originals de référence, support FR 24/7 testé 2 min. Shuffle capte sur l'accès France sans VPN et son rakeback 10 % continu accessible à tous les volumes. Face-à-face 2027, 18+.",
     metaDescriptionEn:
-      'Stake wins 4 out of 7 tested criteria: 2017 track record, 7 cryptos, reference Stake Originals, 24/7 FR chat tested 2 min. Shuffle leads on France access without VPN and 10% continuous rakeback accessible to all volumes. 2026 face-off, 18+.',
+      'Stake wins 4 out of 7 tested criteria: 2017 track record, 7 cryptos, reference Stake Originals, 24/7 FR chat tested 2 min. Shuffle leads on France access without VPN and 10% continuous rakeback accessible to all volumes. 2027 face-off, 18+.',
   },
 
   // ── 12. Cresus vs Stake (fiat leader vs crypto benchmark) ─────────────────
@@ -1552,12 +1552,12 @@ export const versusMatchups: VersusMatchup[] = [
           "Aucun des deux n'est agréé ANJ (France) — vous êtes hors du cadre réglementaire français dans les deux cas. Crésus opère sous licence Curaçao, Stake aussi (avec un historique public de 2017 et un GGR estimé à 4 milliards de dollars en 2025 selon iGB Affiliate). La différence juridique est marginale : les deux dépendent du même cadre offshore avec les mêmes recours limités en cas de litige majeur.",
       },
     ],
-    metaTitleFr: 'Crésus vs Stake 2026 : le confort fiat vs le benchmark crypto',
-    metaTitleEn: 'Crésus vs Stake 2026: fiat comfort vs the crypto benchmark',
+    metaTitleFr: 'Crésus vs Stake 2027 : le confort fiat vs le benchmark crypto',
+    metaTitleEn: 'Crésus vs Stake 2027: fiat comfort vs the crypto benchmark',
     metaDescriptionFr:
-      "Crésus garde la pole position pour un premier compte FR avec sa note 9,2 vs 7,5, son dépôt carte bancaire et son chat FR 7j/7 testé 2 min. Stake prend l'avantage sur la vitesse de retrait (< 2 h crypto), le KYC différé jusqu'à 2 BTC et les Stake Originals. Face-à-face 2026, 18+.",
+      "Crésus garde la pole position pour un premier compte FR avec sa note 9,2 vs 7,5, son dépôt carte bancaire et son chat FR 7j/7 testé 2 min. Stake prend l'avantage sur la vitesse de retrait (< 2 h crypto), le KYC différé jusqu'à 2 BTC et les Stake Originals. Face-à-face 2027, 18+.",
     metaDescriptionEn:
-      'Crésus keeps pole position for a first FR account with its 9.2 vs 7.5 rating, card deposits and 7-day FR chat tested 2 min. Stake takes the edge on withdrawal speed (<2h crypto), KYC deferred up to 2 BTC and reference Stake Originals. 2026 face-off, 18+.',
+      'Crésus keeps pole position for a first FR account with its 9.2 vs 7.5 rating, card deposits and 7-day FR chat tested 2 min. Stake takes the edge on withdrawal speed (<2h crypto), KYC deferred up to 2 BTC and reference Stake Originals. 2027 face-off, 18+.',
   },
 
   // ── 13. Lucky8 vs Casinozer (deux classiques FR grand public) ─────────────
@@ -1678,8 +1678,8 @@ export const versusMatchups: VersusMatchup[] = [
           'Oui, Lucky8 et Casinozer sont deux opérateurs indépendants. Stratégie courante : Lucky8 comme compte principal pour le cashback hebdomadaire automatique et la régularité, Casinozer en complément pour profiter des 100 FS sans wager, des sessions sur son catalogue étendu et du VIP Cyber-City si votre volume le justifie.',
       },
     ],
-    metaTitleFr: 'Lucky8 vs Casinozer 2026 : la régularité contre le volume',
-    metaTitleEn: 'Lucky8 vs Casinozer 2026: consistency vs volume',
+    metaTitleFr: 'Lucky8 vs Casinozer 2027 : la régularité contre le volume',
+    metaTitleEn: 'Lucky8 vs Casinozer 2027: consistency vs volume',
     metaDescriptionFr:
       "Lucky8 garde la pole position sur la note globale (8,9 vs 8,3) et la simplicité du cashback hebdomadaire 10 % automatique. Casinozer prend l'avantage sur 4 critères techniques : 100 FS sans wager, catalogue 5 000+ jeux, VIP Cyber-City 15 %, méthodes de paiement. Face-à-face sur 7 critères, 18+.",
     metaDescriptionEn:
@@ -1809,12 +1809,12 @@ export const versusMatchups: VersusMatchup[] = [
           "Oui — Rollbot, X-Roulette et X-Crash sont des jeux propriétaires développés par Rollbit avec des mécaniques spécifiques et un RTP affiché 97-99 %. Vous ne les trouverez pas chez BC.Game, qui privilégie l'intégration de catalogues externes massifs plutôt que le développement maison. Pour un joueur qui cherche l'effet 'jeu signature', c'est un vrai différenciateur.",
       },
     ],
-    metaTitleFr: 'BC.Game vs Rollbit 2026 : le volume crypto contre la vitesse pure',
-    metaTitleEn: 'BC.Game vs Rollbit 2026: crypto volume vs pure speed',
+    metaTitleFr: 'BC.Game vs Rollbit 2027 : le volume crypto contre la vitesse pure',
+    metaTitleEn: 'BC.Game vs Rollbit 2027: crypto volume vs pure speed',
     metaDescriptionFr:
-      "BC.Game gagne sur 4 critères : acceptation de 150+ cryptos, catalogue 8 000+ jeux, KYC différé jusqu'à 3 BTC, interface FR. Rollbit prend l'avantage sur la vitesse de retrait (30 secondes) et son modèle rakeback sans bonus. Face-à-face crypto 2026, 18+.",
+      "BC.Game gagne sur 4 critères : acceptation de 150+ cryptos, catalogue 8 000+ jeux, KYC différé jusqu'à 3 BTC, interface FR. Rollbit prend l'avantage sur la vitesse de retrait (30 secondes) et son modèle rakeback sans bonus. Face-à-face crypto 2027, 18+.",
     metaDescriptionEn:
-      'BC.Game wins on 4 criteria: 150+ crypto acceptance, 8,000+ game catalogue, KYC deferred up to 3 BTC, FR interface. Rollbit takes the edge on withdrawal speed (30 seconds) and its rakeback-no-bonus model. 2026 crypto face-off, 18+.',
+      'BC.Game wins on 4 criteria: 150+ crypto acceptance, 8,000+ game catalogue, KYC deferred up to 3 BTC, FR interface. Rollbit takes the edge on withdrawal speed (30 seconds) and its rakeback-no-bonus model. 2027 crypto face-off, 18+.',
   },
 ]
 

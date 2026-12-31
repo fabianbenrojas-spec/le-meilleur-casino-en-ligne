@@ -36,19 +36,19 @@ const posts: BlogPost[] = [
     date: '2026-06-04',
     readTime: '4 min',
     updatedAt: '2026-06-04',
-    title: 'ANJ 2026 : ce qui change pour les joueurs en ligne',
-    titleEn: '2026 ANJ Update: what changes for online players',
+    title: 'ANJ 2027 : ce qui change pour les joueurs en ligne',
+    titleEn: '2027 ANJ Update: what changes for online players',
     description:
-      "L'ANJ publie ses nouvelles directives 2026. On décrypte ce qui change pour les joueurs et les opérateurs en ligne.",
+      "L'ANJ publie ses nouvelles directives 2027. On décrypte ce qui change pour les joueurs et les opérateurs en ligne.",
     descriptionEn:
-      'The ANJ publishes its 2026 guidelines. We break down what changes for online players and operators.',
+      'The ANJ publishes its 2027 guidelines. We break down what changes for online players and operators.',
     sections: [
       {
         id: 'contexte',
         heading: "Contexte : le rôle de l'ANJ",
         body: [
           "L'Autorité Nationale des Jeux (ANJ) régule en France les paris sportifs, le poker et les pronostics hippiques. Les casinos en ligne ne relèvent pas de sa compétence — ils opèrent sous licences étrangères (MGA, Curaçao).",
-          "Les nouvelles directives 2026 concernent principalement les opérateurs ANJ-agréés, mais certaines mesures influencent indirectement l'ensemble du marché.",
+          "Les nouvelles directives 2027 concernent principalement les opérateurs ANJ-agréés, mais certaines mesures influencent indirectement l'ensemble du marché.",
         ],
       },
       {
@@ -149,8 +149,8 @@ const posts: BlogPost[] = [
     date: '2026-05-28',
     readTime: '5 min',
     updatedAt: '2026-05-28',
-    title: 'Retraits crypto dans les casinos en ligne : guide 2026',
-    titleEn: 'Crypto withdrawals in online casinos: 2026 guide',
+    title: 'Retraits crypto dans les casinos en ligne : guide 2027',
+    titleEn: 'Crypto withdrawals in online casinos: 2027 guide',
     description:
       'Bitcoin, USDT, Ethereum : les retraits crypto sont souvent les plus rapides — mais attention aux frais réseau et aux exigences KYC spécifiques.',
     descriptionEn:

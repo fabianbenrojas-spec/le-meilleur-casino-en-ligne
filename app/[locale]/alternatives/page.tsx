@@ -41,7 +41,7 @@ export default async function AlternativesHubPage({
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Alternatives aux casinos en ligne 2026' : 'Online casino alternatives 2026',
+    name: isFr ? 'Alternatives aux casinos en ligne 2027' : 'Online casino alternatives 2027',
     itemListElement: sorted.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -68,8 +68,8 @@ export default async function AlternativesHubPage({
         <div className="mx-auto max-w-site px-[18px] md:px-8">
           <div className="mb-4 inline-flex items-center gap-[9px] font-mono text-[11.5px] uppercase tracking-[0.14em] text-green before:h-px before:w-[22px] before:bg-gold before:content-['']">
             {isFr
-              ? `${sorted.length} casinos comparés · 2026`
-              : `${sorted.length} casinos compared · 2026`}
+              ? `${sorted.length} casinos comparés · 2027`
+              : `${sorted.length} casinos compared · 2027`}
           </div>
           <h1 className="mb-[18px] font-serif text-[clamp(30px,4.2vw,46px)] font-medium leading-[1.05] tracking-[-0.02em] text-ink">
             {isFr ? (

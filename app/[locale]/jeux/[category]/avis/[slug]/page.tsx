@@ -27,8 +27,8 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? `${game.name} — Avis, RTP & où jouer (2026)`
-      : `${game.name} — Review, RTP & where to play (2026)`,
+      ? `${game.name} — Avis, RTP & où jouer (2027)`
+      : `${game.name} — Review, RTP & where to play (2027)`,
     description: isFr
       ? `Avis ${game.name} de ${game.provider} : RTP ${game.rtp.toFixed(2)}%, volatilité ${game.volatility}, max win ${game.maxWin}. Nos casinos recommandés pour y jouer.`
       : `${game.name} by ${game.provider} review: RTP ${game.rtp.toFixed(2)}%, volatility ${game.volatility}, max win ${game.maxWin}. Our recommended casinos.`,

@@ -31,8 +31,8 @@ export async function generateMetadata({
 
   return {
     title: isFr
-      ? `${label} en ligne — Meilleurs jeux & casinos (2026)`
-      : `Online ${label} — Best Games & Casinos (2026)`,
+      ? `${label} en ligne — Meilleurs jeux & casinos (2027)`
+      : `Online ${label} — Best Games & Casinos (2027)`,
     description: isFr
       ? `${cat.description} ${cat.count} jeux disponibles. Testés à l'argent réel. 18+ Jeu responsable.`
       : `${cat.descriptionEn ?? cat.description} ${cat.count} games available. Tested with real money. 18+ Gamble responsibly.`,

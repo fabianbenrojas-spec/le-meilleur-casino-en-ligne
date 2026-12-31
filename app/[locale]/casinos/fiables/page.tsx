@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casinos en ligne Fiables & Sécurisés France 2026 — Licences MGA UKGC'
-      : 'Trusted & Secure Online Casinos France 2026 — MGA UKGC Licences',
+      ? 'Casinos en ligne Fiables & Sécurisés France 2027 — Licences MGA UKGC'
+      : 'Trusted & Secure Online Casinos France 2027 — MGA UKGC Licences',
     description: isFr
-      ? 'Sélection des casinos en ligne les plus fiables et sécurisés en France 2026 : licences MGA, UKGC, Gibraltar vérifiées, ségrégation des fonds, paiements rapides. 18+'
-      : 'Selection of the most trusted and secure online casinos in France 2026: MGA, UKGC, Gibraltar licences verified, fund segregation, fast payments. 18+',
+      ? 'Sélection des casinos en ligne les plus fiables et sécurisés en France 2027 : licences MGA, UKGC, Gibraltar vérifiées, ségrégation des fonds, paiements rapides. 18+'
+      : 'Selection of the most trusted and secure online casinos in France 2027: MGA, UKGC, Gibraltar licences verified, fund segregation, fast payments. 18+',
     alternates: { languages: buildHreflang('/casinos/fiables/') },
   }
 }
@@ -108,8 +108,8 @@ export default async function CasinosFiablesPage({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: isFr
-      ? 'Casinos en ligne fiables et sécurisés France 2026'
-      : 'Trusted & Secure Online Casinos France 2026',
+      ? 'Casinos en ligne fiables et sécurisés France 2027'
+      : 'Trusted & Secure Online Casinos France 2027',
     itemListElement: fiables.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -138,8 +138,8 @@ export default async function CasinosFiablesPage({
       ]}
       eyebrow={
         isFr
-          ? 'Licences vérifiées · MGA · UKGC · Gibraltar · 2026'
-          : 'Verified licences · MGA · UKGC · Gibraltar · 2026'
+          ? 'Licences vérifiées · MGA · UKGC · Gibraltar · 2027'
+          : 'Verified licences · MGA · UKGC · Gibraltar · 2027'
       }
       heading={
         isFr ? (

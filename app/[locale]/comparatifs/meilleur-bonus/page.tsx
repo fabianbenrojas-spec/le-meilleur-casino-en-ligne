@@ -15,8 +15,8 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Meilleur Bonus Casino 2026 — Sans Wager, Cashback, Argent Réel : Comparatif'
-      : 'Best Casino Bonus 2026 — No Wager, Cashback, Real Money: Comparison',
+      ? 'Meilleur Bonus Casino 2027 — Sans Wager, Cashback, Argent Réel : Comparatif'
+      : 'Best Casino Bonus 2027 — No Wager, Cashback, Real Money: Comparison',
     description: isFr
       ? '100 FS sans wager (Casinozer), cashback 10% sans wager (Lucky8, MyStake), 100€ argent réel ANJ (Betclic). Wager 30× parmi les plus bas (Wild Sultan). Tous les bonus vérifiés. 18+'
       : '100 free spins no wager (Casinozer), 10% no-wager cashback (Lucky8, MyStake), €100 real money ANJ (Betclic). 30× wagering among the lowest (Wild Sultan). All bonuses verified. 18+',
@@ -26,7 +26,7 @@ export async function generateMetadata({
 
 const FAQ_FR = [
   {
-    question: 'Quel est le meilleur bonus casino sans wager en 2026 ?',
+    question: 'Quel est le meilleur bonus casino sans wager en 2027 ?',
     answer:
       "Casinozer propose 100 Free Spins sans aucune condition de mise — le seul bonus sans wager de notre comparatif. Les gains sont retirables immédiatement après vérification KYC, avec un plafond de 250 €. C'est l'offre la plus avantageuse du marché si vous recherchez un bonus 100 % sans conditions.",
   },
@@ -64,7 +64,7 @@ const FAQ_FR = [
 
 const FAQ_EN = [
   {
-    question: 'What is the best no-wager casino bonus in 2026?',
+    question: 'What is the best no-wager casino bonus in 2027?',
     answer:
       'Casinozer offers 100 Free Spins with absolutely no wagering requirement — the only no-wager bonus in our comparison. Winnings are withdrawable immediately after KYC verification, with a €250 cap. This is the most advantageous offer on the market if you are looking for a 100% condition-free bonus.',
   },
@@ -127,8 +127,8 @@ export default async function MeilleurBonusPage({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: isFr
-      ? 'Meilleurs bonus casino en ligne France 2026'
-      : 'Best Online Casino Bonuses France 2026',
+      ? 'Meilleurs bonus casino en ligne France 2027'
+      : 'Best Online Casino Bonuses France 2027',
     itemListElement: sorted.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -217,18 +217,18 @@ export default async function MeilleurBonusPage({
       ]}
       eyebrow={
         isFr
-          ? 'Sans wager · Cashback · Argent réel ANJ · Wager comparé · 2026'
-          : 'No wager · Cashback · ANJ real money · Wagering compared · 2026'
+          ? 'Sans wager · Cashback · Argent réel ANJ · Wager comparé · 2027'
+          : 'No wager · Cashback · ANJ real money · Wagering compared · 2027'
       }
       heading={
         isFr ? (
           <>
-            Meilleur <em className="not-italic text-green">bonus casino</em> 2026 — sans wager,
+            Meilleur <em className="not-italic text-green">bonus casino</em> 2027 — sans wager,
             cashback ou argent réel
           </>
         ) : (
           <>
-            Best <em className="not-italic text-green">casino bonus</em> 2026 — no wager, cashback
+            Best <em className="not-italic text-green">casino bonus</em> 2027 — no wager, cashback
             or real money
           </>
         )
@@ -245,8 +245,8 @@ export default async function MeilleurBonusPage({
       afterListing={afterListing}
       editorialH2={
         isFr
-          ? 'Le guide du meilleur bonus casino en 2026'
-          : 'The guide to the best casino bonus in 2026'
+          ? 'Le guide du meilleur bonus casino en 2027'
+          : 'The guide to the best casino bonus in 2027'
       }
       editorialContent={
         isFr ? (
@@ -254,7 +254,7 @@ export default async function MeilleurBonusPage({
             {/* §1 */}
             <div>
               <h3 className="mb-3 font-serif text-[20px] font-semibold text-ink">
-                Les 4 types de bonus casino en 2026
+                Les 4 types de bonus casino en 2027
               </h3>
               <p className="mb-3">
                 Le <strong className="text-ink">bonus de bienvenue deposit match</strong> est le
@@ -516,7 +516,7 @@ export default async function MeilleurBonusPage({
             {/* §1 EN */}
             <div>
               <h3 className="mb-3 font-serif text-[20px] font-semibold text-ink">
-                The 4 types of casino bonuses in 2026
+                The 4 types of casino bonuses in 2027
               </h3>
               <p className="mb-3">
                 The <strong className="text-ink">deposit match welcome bonus</strong> is the most

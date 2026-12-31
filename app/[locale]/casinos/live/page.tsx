@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Meilleur Casino Live en ligne France 2026 — Evolution & Pragmatic Live'
-      : 'Best Live Casino Online France 2026 — Evolution & Pragmatic Live',
+      ? 'Meilleur Casino Live en ligne France 2027 — Evolution & Pragmatic Live'
+      : 'Best Live Casino Online France 2027 — Evolution & Pragmatic Live',
     description: isFr
-      ? 'Comparatif des meilleurs casinos live en France 2026 : roulette, blackjack, baccarat et game shows HD. Evolution Gaming, Pragmatic Live, tables francophones. 18+'
-      : 'Best live casinos in France 2026: roulette, blackjack, baccarat and HD game shows. Evolution Gaming, Pragmatic Live, French tables. 18+',
+      ? 'Comparatif des meilleurs casinos live en France 2027 : roulette, blackjack, baccarat et game shows HD. Evolution Gaming, Pragmatic Live, tables francophones. 18+'
+      : 'Best live casinos in France 2027: roulette, blackjack, baccarat and HD game shows. Evolution Gaming, Pragmatic Live, French tables. 18+',
     alternates: { languages: buildHreflang('/casinos/live/') },
   }
 }
@@ -106,8 +106,8 @@ export default async function CasinosLivePage({ params }: { params: Promise<{ lo
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: isFr
-      ? 'Meilleurs casinos live en ligne France 2026'
-      : 'Best Live Casinos Online France 2026',
+      ? 'Meilleurs casinos live en ligne France 2027'
+      : 'Best Live Casinos Online France 2027',
     itemListElement: liveCasinos.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -136,8 +136,8 @@ export default async function CasinosLivePage({ params }: { params: Promise<{ lo
       ]}
       eyebrow={
         isFr
-          ? 'Evolution · Pragmatic Live · HD · Tables FR · 2026'
-          : 'Evolution · Pragmatic Live · HD · French Tables · 2026'
+          ? 'Evolution · Pragmatic Live · HD · Tables FR · 2027'
+          : 'Evolution · Pragmatic Live · HD · French Tables · 2027'
       }
       heading={
         isFr ? (
@@ -160,7 +160,7 @@ export default async function CasinosLivePage({ params }: { params: Promise<{ lo
       operators={liveCasinos}
       configKey="live"
       editorialH2={
-        isFr ? 'Comment choisir son casino live en 2026 ?' : 'How to choose a live casino in 2026?'
+        isFr ? 'Comment choisir son casino live en 2027 ?' : 'How to choose a live casino in 2027?'
       }
       editorialContent={
         isFr ? (

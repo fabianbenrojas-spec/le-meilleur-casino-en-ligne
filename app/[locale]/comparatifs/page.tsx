@@ -18,8 +18,8 @@ export async function generateMetadata({
   return {
     title:
       locale === 'fr'
-        ? 'Comparatifs de casinos en ligne — classements, versus & tops (2026)'
-        : 'Online Casino Comparisons — Rankings, Versus & Tops (2026)',
+        ? 'Comparatifs de casinos en ligne — classements, versus & tops (2027)'
+        : 'Online Casino Comparisons — Rankings, Versus & Tops (2027)',
     description:
       locale === 'fr'
         ? "Top 10, versus casino vs casino, alternatives et comparatifs thématiques. Testés à l'argent réel."
@@ -48,7 +48,7 @@ export default async function ComparatifsHubPage({
       <section className="pb-2 pt-10">
         <div className="mx-auto max-w-site px-[18px] md:px-8">
           <div className="mb-4 inline-flex items-center gap-[9px] font-mono text-[11.5px] uppercase tracking-[0.14em] text-green before:h-px before:w-[22px] before:bg-gold before:content-['']">
-            {isFr ? 'Comparatifs 2026' : 'Comparisons 2026'}
+            {isFr ? 'Comparatifs 2027' : 'Comparisons 2027'}
           </div>
           <h1 className="mb-[18px] font-serif text-[clamp(30px,4.2vw,46px)] font-medium leading-[1.05] tracking-[-0.02em] text-ink">
             {isFr ? (
@@ -340,8 +340,8 @@ const THEMED_COMPARATIFS = [
     slug: 'top-10-casinos-en-ligne',
     eyebrowFr: 'Classement principal',
     eyebrowEn: 'Main ranking',
-    titleFr: 'Top 10 casinos en ligne 2026',
-    titleEn: 'Top 10 online casinos 2026',
+    titleFr: 'Top 10 casinos en ligne 2027',
+    titleEn: 'Top 10 online casinos 2027',
     descFr: '47 opérateurs testés, notés /10, re-testés tous les 90 jours.',
     descEn: '47 operators tested, rated /10, re-tested every 90 days.',
   },
@@ -349,8 +349,8 @@ const THEMED_COMPARATIFS = [
     slug: 'meilleur-bonus',
     eyebrowFr: 'Bonus de bienvenue',
     eyebrowEn: 'Welcome bonus',
-    titleFr: 'Meilleurs bonus casino 2026',
-    titleEn: 'Best casino bonuses 2026',
+    titleFr: 'Meilleurs bonus casino 2027',
+    titleEn: 'Best casino bonuses 2027',
     descFr: 'Nominal, wager, délais — les meilleures offres triées par valeur réelle.',
     descEn: 'Nominal, wager, timing — the best offers sorted by real value.',
   },

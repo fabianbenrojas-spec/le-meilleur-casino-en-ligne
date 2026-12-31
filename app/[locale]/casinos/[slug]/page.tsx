@@ -45,8 +45,8 @@ export async function generateMetadata({
 
   return {
     title: op.hasBonus
-      ? `Avis ${op.name} 2026 : test complet, bonus & retraits`
-      : `Avis ${op.name} 2026 : test complet & retraits`,
+      ? `Avis ${op.name} 2027 : test complet, bonus & retraits`
+      : `Avis ${op.name} 2027 : test complet & retraits`,
     description: op.hasBonus
       ? `Notre avis complet sur ${op.name} : ${op.rating}/10. Bonus ${op.bonusAmount}${op.bonusSuffix ? ` ${op.bonusSuffix}` : ''}, RTP ${op.rtp.toFixed(1)}%. Testé à l'argent réel. 18+`
       : `Notre avis complet sur ${op.name} : ${op.rating}/10. RTP ${op.rtp.toFixed(1)}%. Testé à l'argent réel. 18+`,
@@ -989,7 +989,7 @@ export default async function ReviewPage({
                                 Comparatif des casinos crypto
                               </div>
                               <div className="mt-[1px] text-[12.5px] text-ink-3">
-                                Guide complet 2026
+                                Guide complet 2027
                               </div>
                             </div>
                             <svg

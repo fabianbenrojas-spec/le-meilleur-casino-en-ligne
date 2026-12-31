@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Nouveaux Casinos en ligne France 2026 — Meilleures Offres de Bienvenue'
-      : 'New Online Casinos France 2026 — Best Welcome Offers',
+      ? 'Nouveaux Casinos en ligne France 2027 — Meilleures Offres de Bienvenue'
+      : 'New Online Casinos France 2027 — Best Welcome Offers',
     description: isFr
-      ? 'Les nouveaux casinos en ligne les plus généreux en France 2026 : bonus de bienvenue élevés, tours gratuits et conditions de mise détaillées. Testés. 18+'
-      : 'Most generous new online casinos in France 2026: high welcome bonuses, free spins and detailed wagering conditions. Tested. 18+',
+      ? 'Les nouveaux casinos en ligne les plus généreux en France 2027 : bonus de bienvenue élevés, tours gratuits et conditions de mise détaillées. Testés. 18+'
+      : 'Most generous new online casinos in France 2027: high welcome bonuses, free spins and detailed wagering conditions. Tested. 18+',
     alternates: { languages: buildHreflang('/casinos/nouveaux/') },
   }
 }
@@ -105,7 +105,7 @@ export default async function CasinosNouveauxPage({
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Nouveaux casinos en ligne France 2026' : 'New Online Casinos France 2026',
+    name: isFr ? 'Nouveaux casinos en ligne France 2027' : 'New Online Casinos France 2027',
     itemListElement: sorted.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -134,17 +134,17 @@ export default async function CasinosNouveauxPage({
       ]}
       eyebrow={
         isFr
-          ? 'Bonus · Tours gratuits · Conditions vérifiées · 2026'
-          : 'Bonus · Free spins · Verified conditions · 2026'
+          ? 'Bonus · Tours gratuits · Conditions vérifiées · 2027'
+          : 'Bonus · Free spins · Verified conditions · 2027'
       }
       heading={
         isFr ? (
           <>
-            Nouveaux <em className="not-italic text-green">casinos en ligne</em> 2026
+            Nouveaux <em className="not-italic text-green">casinos en ligne</em> 2027
           </>
         ) : (
           <>
-            New <em className="not-italic text-green">online casinos</em> 2026
+            New <em className="not-italic text-green">online casinos</em> 2027
           </>
         )
       }
@@ -159,8 +159,8 @@ export default async function CasinosNouveauxPage({
       configKey="nouveaux"
       editorialH2={
         isFr
-          ? 'Comment comparer les bonus casino en 2026 ?'
-          : 'How to compare casino bonuses in 2026?'
+          ? 'Comment comparer les bonus casino en 2027 ?'
+          : 'How to compare casino bonuses in 2027?'
       }
       editorialContent={
         isFr ? (

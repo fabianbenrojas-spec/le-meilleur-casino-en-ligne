@@ -17,11 +17,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Meilleur Casino Crypto France 2026 — BTC, ETH, USDT comparatif'
-      : 'Best Crypto Casino France 2026 — BTC, ETH, USDT comparison',
+      ? 'Meilleur Casino Crypto France 2027 — BTC, ETH, USDT comparatif'
+      : 'Best Crypto Casino France 2027 — BTC, ETH, USDT comparison',
     description: isFr
-      ? 'Comparatif des meilleurs casinos crypto en France 2026 : Bitcoin, Ethereum, USDT, Solana. Retraits instantanés, provably fair, RTP élevé. 18+'
-      : 'Best crypto casino comparison in France 2026: Bitcoin, Ethereum, USDT, Solana. Instant withdrawals, provably fair, high RTP. 18+',
+      ? 'Comparatif des meilleurs casinos crypto en France 2027 : Bitcoin, Ethereum, USDT, Solana. Retraits instantanés, provably fair, RTP élevé. 18+'
+      : 'Best crypto casino comparison in France 2027: Bitcoin, Ethereum, USDT, Solana. Instant withdrawals, provably fair, high RTP. 18+',
     alternates: { languages: buildHreflang('/comparatifs/crypto/') },
   }
 }
@@ -123,7 +123,7 @@ export default async function CryptoComparatifPage({
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Meilleurs casinos crypto France 2026' : 'Best Crypto Casinos France 2026',
+    name: isFr ? 'Meilleurs casinos crypto France 2027' : 'Best Crypto Casinos France 2027',
     itemListElement: cryptoCasinos.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -150,22 +150,22 @@ export default async function CryptoComparatifPage({
         { label: isFr ? 'Comparatifs' : 'Comparisons', href: '/comparatifs/' },
         { label: isFr ? 'Casino Crypto' : 'Crypto Casino' },
       ]}
-      eyebrow="BTC · ETH · USDT · SOL · Provably Fair · 2026"
+      eyebrow="BTC · ETH · USDT · SOL · Provably Fair · 2027"
       heading={
         isFr ? (
           <>
-            Comparatif <em className="not-italic text-green">casino crypto</em> 2026
+            Comparatif <em className="not-italic text-green">casino crypto</em> 2027
           </>
         ) : (
           <>
-            Best <em className="not-italic text-green">crypto casino</em> 2026
+            Best <em className="not-italic text-green">crypto casino</em> 2027
           </>
         )
       }
       intro={
         isFr
-          ? "Casinozer, MyStake et Stake représentent les trois profils du marché crypto en 2026 : accessible et primé sans wager, polyvalent multi-verticales, et référent mondial. Stake nécessite un VPN pour l'accès depuis la France et n'est pas agréé ANJ."
-          : 'Casinozer, MyStake and Stake represent the three crypto market profiles in 2026: accessible and no-wager award-winning, versatile multi-vertical, and world-leading. Stake requires a VPN to access from France and is not ANJ-licensed.'
+          ? "Casinozer, MyStake et Stake représentent les trois profils du marché crypto en 2027 : accessible et primé sans wager, polyvalent multi-verticales, et référent mondial. Stake nécessite un VPN pour l'accès depuis la France et n'est pas agréé ANJ."
+          : 'Casinozer, MyStake and Stake represent the three crypto market profiles in 2027: accessible and no-wager award-winning, versatile multi-vertical, and world-leading. Stake requires a VPN to access from France and is not ANJ-licensed.'
       }
       schemaItemList={schemaItemList}
       schemaFAQ={schemaFAQ}
@@ -173,8 +173,8 @@ export default async function CryptoComparatifPage({
       configKey="crypto"
       editorialH2={
         isFr
-          ? 'Les casinos crypto — avantages concrets en 2026'
-          : 'Crypto casinos — concrete advantages in 2026'
+          ? 'Les casinos crypto — avantages concrets en 2027'
+          : 'Crypto casinos — concrete advantages in 2027'
       }
       editorialContent={
         isFr ? (

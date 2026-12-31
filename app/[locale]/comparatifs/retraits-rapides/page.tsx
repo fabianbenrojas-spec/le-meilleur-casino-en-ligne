@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casinos Retraits Rapides France 2026 — Paiement en 24h garanti'
-      : 'Fast Withdrawal Casinos France 2026 — 24h Payment',
+      ? 'Casinos Retraits Rapides France 2027 — Paiement en 24h garanti'
+      : 'Fast Withdrawal Casinos France 2027 — 24h Payment',
     description: isFr
-      ? 'Comparatif des casinos en ligne avec les retraits les plus rapides en France 2026 : crypto instantané, e-wallets en 1h, CB en 24h. Délais testés. 18+'
-      : 'Comparison of online casinos with the fastest withdrawals in France 2026: instant crypto, e-wallets in 1h, card in 24h. Tested delays. 18+',
+      ? 'Comparatif des casinos en ligne avec les retraits les plus rapides en France 2027 : crypto instantané, e-wallets en 1h, CB en 24h. Délais testés. 18+'
+      : 'Comparison of online casinos with the fastest withdrawals in France 2027: instant crypto, e-wallets in 1h, card in 24h. Tested delays. 18+',
     alternates: { languages: buildHreflang('/comparatifs/retraits-rapides/') },
   }
 }
@@ -141,7 +141,7 @@ export default async function RetraitsRapidesPage({
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Casinos retraits rapides France 2026' : 'Fast Withdrawal Casinos France 2026',
+    name: isFr ? 'Casinos retraits rapides France 2027' : 'Fast Withdrawal Casinos France 2027',
     itemListElement: bySpeed.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -170,8 +170,8 @@ export default async function RetraitsRapidesPage({
       ]}
       eyebrow={
         isFr
-          ? 'Crypto instantané · E-wallet 1h · CB 24h · 2026'
-          : 'Instant crypto · E-wallet 1h · Card 24h · 2026'
+          ? 'Crypto instantané · E-wallet 1h · CB 24h · 2027'
+          : 'Instant crypto · E-wallet 1h · Card 24h · 2027'
       }
       heading={
         isFr ? (

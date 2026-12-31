@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casino Cashback France 2026 — Remboursement sur Pertes'
-      : 'Cashback Casino France 2026 — Losses Refund',
+      ? 'Casino Cashback France 2027 — Remboursement sur Pertes'
+      : 'Cashback Casino France 2027 — Losses Refund',
     description: isFr
-      ? "Comparatif des casinos en ligne avec cashback en France 2026 : remboursement hebdomadaire sur les pertes, sans wager. Jusqu'à 20% cashback. 18+"
-      : 'Comparison of online casinos with cashback in France 2026: weekly loss refunds, no wagering. Up to 20% cashback. 18+',
+      ? "Comparatif des casinos en ligne avec cashback en France 2027 : remboursement hebdomadaire sur les pertes, sans wager. Jusqu'à 20% cashback. 18+"
+      : 'Comparison of online casinos with cashback in France 2027: weekly loss refunds, no wagering. Up to 20% cashback. 18+',
     alternates: { languages: buildHreflang('/comparatifs/cashback/') },
   }
 }
@@ -135,7 +135,7 @@ export default async function CashbackPage({ params }: { params: Promise<{ local
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Meilleurs casinos cashback France 2026' : 'Best Cashback Casinos France 2026',
+    name: isFr ? 'Meilleurs casinos cashback France 2027' : 'Best Cashback Casinos France 2027',
     itemListElement: cashbackFirst.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -163,16 +163,16 @@ export default async function CashbackPage({ params }: { params: Promise<{ local
         { label: isFr ? 'Casino Cashback' : 'Cashback Casino' },
       ]}
       eyebrow={
-        isFr ? 'Remboursement · Sans wager · 5–20% · 2026' : 'Refund · No wagering · 5–20% · 2026'
+        isFr ? 'Remboursement · Sans wager · 5–20% · 2027' : 'Refund · No wagering · 5–20% · 2027'
       }
       heading={
         isFr ? (
           <>
-            Comparatif <em className="not-italic text-green">casino cashback</em> 2026
+            Comparatif <em className="not-italic text-green">casino cashback</em> 2027
           </>
         ) : (
           <>
-            Best <em className="not-italic text-green">cashback casino</em> 2026
+            Best <em className="not-italic text-green">cashback casino</em> 2027
           </>
         )
       }

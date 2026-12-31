@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casino en ligne PayPal France 2026 — Retrait rapide en 24h'
-      : 'PayPal Online Casino France 2026 — Fast 24h Withdrawal',
+      ? 'Casino en ligne PayPal France 2027 — Retrait rapide en 24h'
+      : 'PayPal Online Casino France 2027 — Fast 24h Withdrawal',
     description: isFr
-      ? 'Les meilleurs casinos en ligne acceptant PayPal en France 2026 : dépôt et retrait rapides, sécurité maximale. Également Skrill et Neteller disponibles. 18+'
-      : 'Best online casinos accepting PayPal in France 2026: fast deposits and withdrawals, maximum security. Also Skrill and Neteller available. 18+',
+      ? 'Les meilleurs casinos en ligne acceptant PayPal en France 2027 : dépôt et retrait rapides, sécurité maximale. Également Skrill et Neteller disponibles. 18+'
+      : 'Best online casinos accepting PayPal in France 2027: fast deposits and withdrawals, maximum security. Also Skrill and Neteller available. 18+',
     alternates: { languages: buildHreflang('/casinos/avec-paypal/') },
   }
 }
@@ -112,8 +112,8 @@ export default async function CasinosAvecPaypalPage({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: isFr
-      ? 'Casinos en ligne acceptant PayPal France 2026'
-      : 'PayPal Online Casinos France 2026',
+      ? 'Casinos en ligne acceptant PayPal France 2027'
+      : 'PayPal Online Casinos France 2027',
     itemListElement: paypalFirst.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -142,8 +142,8 @@ export default async function CasinosAvecPaypalPage({
       ]}
       eyebrow={
         isFr
-          ? 'PayPal · Skrill · Neteller · Retrait 24h · 2026'
-          : 'PayPal · Skrill · Neteller · 24h withdrawal · 2026'
+          ? 'PayPal · Skrill · Neteller · Retrait 24h · 2027'
+          : 'PayPal · Skrill · Neteller · 24h withdrawal · 2027'
       }
       heading={
         isFr ? (
