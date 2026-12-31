@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casino Sans Wager 2026 — 100 Free Spins + Cashback Sans Conditions'
-      : 'No Wager Casino 2026 — 100 Free Spins + No-Condition Cashback',
+      ? 'Casino Sans Wager 2027 — 100 Free Spins + Cashback Sans Conditions'
+      : 'No Wager Casino 2027 — 100 Free Spins + No-Condition Cashback',
     description: isFr
-      ? '100 FS sans wager Casinozer (gains retirables immédiatement, plafond 250€), cashback 10% hebdo Lucky8, cashback crypto 10% permanent MyStake. 3 opérateurs, 0 condition de mise. Comparatif vérifié 2026. 18+'
-      : '100 FS no wager Casinozer (winnings withdrawable immediately, €250 cap), 10% weekly cashback Lucky8, permanent 10% crypto cashback MyStake. 3 operators, 0 playthrough. Verified 2026 comparison. 18+',
+      ? '100 FS sans wager Casinozer (gains retirables immédiatement, plafond 250€), cashback 10% hebdo Lucky8, cashback crypto 10% permanent MyStake. 3 opérateurs, 0 condition de mise. Comparatif vérifié 2027. 18+'
+      : '100 FS no wager Casinozer (winnings withdrawable immediately, €250 cap), 10% weekly cashback Lucky8, permanent 10% crypto cashback MyStake. 3 operators, 0 playthrough. Verified 2027 comparison. 18+',
     alternates: { languages: buildHreflang('/comparatifs/sans-wager/') },
   }
 }
@@ -31,7 +31,7 @@ const FAQ_FR = [
       "Un bonus sans wager (ou 0× wager) ne nécessite aucune remise du bonus avant tout retrait — les gains sont directement disponibles. À l'inverse, un wager 35× sur 100 € de bonus impose de miser 3 500 € avant tout retrait. Avec un RTP de 96 %, le coût statistique d'un wager 35× est d'environ 140 €. C'est pourquoi les bonus sans wager sont rares : ils représentent un coût direct pour l'opérateur.",
   },
   {
-    question: 'Quel casino propose 100 free spins sans wager en 2026 ?',
+    question: 'Quel casino propose 100 free spins sans wager en 2027 ?',
     answer:
       'Casinozer est le seul opérateur de notre comparatif à proposer 100 Free Spins sans aucune condition de mise — UNIQUE absolu. Les gains issus de ces tours gratuits sont crédités sur votre solde réel sans wager. Retirables immédiatement après vérification KYC, avec un plafond de 250 €.',
   },
@@ -59,7 +59,7 @@ const FAQ_EN = [
       'A no-wager bonus (or 0× wagering) requires no playthrough before withdrawal — winnings are immediately available. By contrast, a 35× wager on a €100 bonus requires wagering €3,500 before withdrawing. With a 96% RTP, the statistical cost of a 35× wager is approximately €140. This is why no-wager bonuses are rare: they represent a direct cost for the operator.',
   },
   {
-    question: 'Which casino offers 100 free spins with no wagering in 2026?',
+    question: 'Which casino offers 100 free spins with no wagering in 2027?',
     answer:
       'Casinozer is the only operator in our comparison to offer 100 Free Spins with absolutely no wagering requirement — an absolute unique. Winnings from these free spins are credited to your real balance without conditions. Withdrawable immediately after KYC verification, with a €250 cap.',
   },
@@ -95,7 +95,7 @@ export default async function SansWagerPage({ params }: { params: Promise<{ loca
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Meilleurs casinos sans wager France 2026' : 'Best No-Wager Casinos France 2026',
+    name: isFr ? 'Meilleurs casinos sans wager France 2027' : 'Best No-Wager Casinos France 2027',
     itemListElement: sansWagerOps.map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -184,26 +184,26 @@ export default async function SansWagerPage({ params }: { params: Promise<{ loca
       ]}
       eyebrow={
         isFr
-          ? '0× wager · 100 FS retirables · Cashback argent réel · Cashback crypto · 2026'
-          : '0× wagering · 100 FS withdrawable · Real-money cashback · Crypto cashback · 2026'
+          ? '0× wager · 100 FS retirables · Cashback argent réel · Cashback crypto · 2027'
+          : '0× wagering · 100 FS withdrawable · Real-money cashback · Crypto cashback · 2027'
       }
       heading={
         isFr ? (
           <>
-            Casino sans <em className="not-italic text-green">wager</em> 2026 — 100 free spins,
+            Casino sans <em className="not-italic text-green">wager</em> 2027 — 100 free spins,
             cashback hebdomadaire et crypto sans conditions de mise
           </>
         ) : (
           <>
-            No <em className="not-italic text-green">wager</em> casino 2026 — 100 free spins, weekly
+            No <em className="not-italic text-green">wager</em> casino 2027 — 100 free spins, weekly
             cashback and crypto with no conditions
           </>
         )
       }
       intro={
         isFr
-          ? 'Les bonus avec wager 30×, 35× ou 50× imposent de remiser des sommes considérables avant tout retrait. Les offres 100 % sans wager sont rares : trois opérateurs de notre comparatif les proposent en 2026. Casinozer offre 100 free spins sans aucune condition de mise — les gains sont retirables immédiatement (plafond 250 € après KYC). Lucky8 verse 10 % de vos pertes nettes chaque lundi en argent réel, sans wager. MyStake propose un cashback de 10 % permanent sur chaque dépôt crypto, sans condition. Trois formats distincts, une seule règle : aucune condition de mise.'
-          : 'Casino bonuses with 30×, 35× or 50× wagering require you to stake considerable sums before withdrawing. Genuinely no-wager offers are rare: only three operators in our comparison offer them in 2026. Casinozer offers 100 free spins with no conditions at all — winnings are withdrawable immediately (€250 cap after KYC). Lucky8 pays 10% of your net weekly losses every Monday in real money, with no wagering. MyStake offers a permanent 10% cashback on every crypto deposit, no conditions. Three distinct formats, one rule: zero wagering.'
+          ? 'Les bonus avec wager 30×, 35× ou 50× imposent de remiser des sommes considérables avant tout retrait. Les offres 100 % sans wager sont rares : trois opérateurs de notre comparatif les proposent en 2027. Casinozer offre 100 free spins sans aucune condition de mise — les gains sont retirables immédiatement (plafond 250 € après KYC). Lucky8 verse 10 % de vos pertes nettes chaque lundi en argent réel, sans wager. MyStake propose un cashback de 10 % permanent sur chaque dépôt crypto, sans condition. Trois formats distincts, une seule règle : aucune condition de mise.'
+          : 'Casino bonuses with 30×, 35× or 50× wagering require you to stake considerable sums before withdrawing. Genuinely no-wager offers are rare: only three operators in our comparison offer them in 2027. Casinozer offers 100 free spins with no conditions at all — winnings are withdrawable immediately (€250 cap after KYC). Lucky8 pays 10% of your net weekly losses every Monday in real money, with no wagering. MyStake offers a permanent 10% cashback on every crypto deposit, no conditions. Three distinct formats, one rule: zero wagering.'
       }
       schemaItemList={schemaItemList}
       schemaFAQ={schemaFAQ}
@@ -212,8 +212,8 @@ export default async function SansWagerPage({ params }: { params: Promise<{ loca
       afterListing={afterListing}
       editorialH2={
         isFr
-          ? 'Le guide complet du casino sans wager en 2026'
-          : 'The complete guide to no-wager casinos in 2026'
+          ? 'Le guide complet du casino sans wager en 2027'
+          : 'The complete guide to no-wager casinos in 2027'
       }
       editorialContent={
         isFr ? (
@@ -232,7 +232,7 @@ export default async function SansWagerPage({ params }: { params: Promise<{ loca
                 sont rares : ils représentent un coût direct pour l&apos;opérateur.
               </p>
               <p className="mb-3">
-                Dans notre comparatif, trois opérateurs proposent des offres sans wager en 2026,
+                Dans notre comparatif, trois opérateurs proposent des offres sans wager en 2027,
                 sous des formats distincts.{' '}
                 <a
                   href="/casinos/casinozer/"
@@ -466,7 +466,7 @@ export default async function SansWagerPage({ params }: { params: Promise<{ loca
                   data-page-type="sans_wager"
                   data-locale={locale}
                 >
-                  meilleur bonus casino 2026
+                  meilleur bonus casino 2027
                 </a>
                 .
               </p>
@@ -487,7 +487,7 @@ export default async function SansWagerPage({ params }: { params: Promise<{ loca
                 no-wager bonuses are rare: they represent a direct cost for the operator.
               </p>
               <p className="mb-3">
-                In our comparison, three operators offer no-wager options in 2026, in distinct
+                In our comparison, three operators offer no-wager options in 2027, in distinct
                 formats.{' '}
                 <a
                   href="/casinos/casinozer/"
@@ -719,7 +719,7 @@ export default async function SansWagerPage({ params }: { params: Promise<{ loca
                   data-page-type="sans_wager"
                   data-locale={locale}
                 >
-                  best casino bonus 2026
+                  best casino bonus 2027
                 </a>
                 .
               </p>

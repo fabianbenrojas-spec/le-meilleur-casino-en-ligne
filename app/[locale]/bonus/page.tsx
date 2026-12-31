@@ -20,8 +20,8 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Meilleurs bonus casino en ligne — comparatif & guide (2026)'
-      : 'Best Online Casino Bonuses — comparison & guide (2026)',
+      ? 'Meilleurs bonus casino en ligne — comparatif & guide (2027)'
+      : 'Best Online Casino Bonuses — comparison & guide (2027)',
     description: isFr
       ? "Comparez les meilleurs bonus de bienvenue : montant, wager, délai, tours gratuits. Tous vérifiés et testés à l'argent réel. 18+."
       : 'Compare the best welcome bonuses: amount, wagering, deadline, free spins. All verified and tested with real money. 18+.',
@@ -114,7 +114,7 @@ export default async function BonusHubPage({ params }: { params: Promise<{ local
             {/* Left: editorial intro */}
             <div>
               <div className="mb-[14px] inline-flex items-center gap-[9px] font-mono text-[11.5px] uppercase tracking-[0.14em] text-green before:h-px before:w-[22px] before:bg-gold before:content-['']">
-                {isFr ? 'Bonus vérifiés · 2026' : 'Verified bonuses · 2026'}
+                {isFr ? 'Bonus vérifiés · 2027' : 'Verified bonuses · 2027'}
               </div>
               <h1 className="mb-[14px] max-w-[18ch] font-serif text-[clamp(31px,4.6vw,50px)] font-medium leading-[1.04] tracking-[-0.02em] text-ink">
                 {isFr ? (

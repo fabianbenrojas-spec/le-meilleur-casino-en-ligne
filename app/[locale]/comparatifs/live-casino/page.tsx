@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Meilleur Casino Live France 2026 — Comparatif Complet Croupiers'
-      : 'Best Live Casino France 2026 — Full Dealer Comparison',
+      ? 'Meilleur Casino Live France 2027 — Comparatif Complet Croupiers'
+      : 'Best Live Casino France 2027 — Full Dealer Comparison',
     description: isFr
-      ? 'Comparatif des meilleurs casinos live en France 2026 : Evolution Gaming, Pragmatic Live, tables francophones, jeux disponibles. Notes détaillées. 18+'
-      : 'Full comparison of best live casinos in France 2026: Evolution Gaming, Pragmatic Live, French tables, available games. Detailed ratings. 18+',
+      ? 'Comparatif des meilleurs casinos live en France 2027 : Evolution Gaming, Pragmatic Live, tables francophones, jeux disponibles. Notes détaillées. 18+'
+      : 'Full comparison of best live casinos in France 2027: Evolution Gaming, Pragmatic Live, French tables, available games. Detailed ratings. 18+',
     alternates: { languages: buildHreflang('/comparatifs/live-casino/') },
   }
 }
@@ -41,7 +41,7 @@ const FAQ_FR = [
       "Rarement à 100%. La plupart des bonus de bienvenue excluent les jeux live du calcul du wager (ou les comptent à 10% seulement). Certains casinos offrent des bonus spécifiques pour le live casino (cashback live, récompenses de table VIP). La meilleure façon de jouer en live avec plus de valeur est via un programme de fidélité/VIP qui offre du cashback — ces avantages s'appliquent généralement aux jeux live.",
   },
   {
-    question: 'Quels sont les meilleurs game shows de casino en 2026 ?',
+    question: 'Quels sont les meilleurs game shows de casino en 2027 ?',
     answer:
       "Les incontournables d'Evolution Gaming : Crazy Time (roue géante avec 4 bonus games, RTP 96,08%), Lightning Roulette (multiplicateurs jusqu'à 500×, RTP 97,1%), Monopoly Live (avec M. Monopoly en AR, RTP 96,23%), Deal or No Deal Live (RTP 95,42%), et Gonzo's Treasure Hunt (chasse aux trésors interactif). Ces jeux combinent divertissement et possibilité de gains importants sur un seul spin.",
   },
@@ -89,7 +89,7 @@ const FAQ_EN = [
       'Rarely at 100%. Most welcome bonuses exclude live games from wager calculation (or count them at only 10%). Some casinos offer live casino-specific bonuses (live cashback, VIP table rewards). The best way to play live with more value is through a loyalty/VIP programme that offers cashback — these perks generally apply to live games.',
   },
   {
-    question: 'What are the best casino game shows in 2026?',
+    question: 'What are the best casino game shows in 2027?',
     answer:
       "Evolution Gaming must-plays: Crazy Time (giant wheel with 4 bonus games, 96.08% RTP), Lightning Roulette (multipliers up to 500×, 97.1% RTP), Monopoly Live (with Mr Monopoly in AR, 96.23% RTP), Deal or No Deal Live (95.42% RTP), and Gonzo's Treasure Hunt (interactive treasure hunt). These games combine entertainment with the possibility of major wins on a single spin.",
   },
@@ -139,7 +139,7 @@ export default async function LiveCasinoComparatifPage({
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Meilleurs casinos live France 2026' : 'Best Live Casinos France 2026',
+    name: isFr ? 'Meilleurs casinos live France 2027' : 'Best Live Casinos France 2027',
     itemListElement: liveFirst.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -168,17 +168,17 @@ export default async function LiveCasinoComparatifPage({
       ]}
       eyebrow={
         isFr
-          ? 'Evolution · Pragmatic Live · Croupiers HD · 2026'
-          : 'Evolution · Pragmatic Live · HD Dealers · 2026'
+          ? 'Evolution · Pragmatic Live · Croupiers HD · 2027'
+          : 'Evolution · Pragmatic Live · HD Dealers · 2027'
       }
       heading={
         isFr ? (
           <>
-            Comparatif <em className="not-italic text-green">meilleur casino live</em> 2026
+            Comparatif <em className="not-italic text-green">meilleur casino live</em> 2027
           </>
         ) : (
           <>
-            Best <em className="not-italic text-green">live casino</em> comparison 2026
+            Best <em className="not-italic text-green">live casino</em> comparison 2027
           </>
         )
       }

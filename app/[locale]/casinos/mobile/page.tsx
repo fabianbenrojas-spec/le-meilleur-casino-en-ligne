@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Meilleur Casino Mobile 2026 France — iOS Android testé'
-      : 'Best Mobile Casino 2026 France — iOS Android tested',
+      ? 'Meilleur Casino Mobile 2027 France — iOS Android testé'
+      : 'Best Mobile Casino 2027 France — iOS Android tested',
     description: isFr
-      ? 'Les meilleurs casinos mobile en France 2026 : iOS, Android, PWA testés sur iPhone et Samsung Galaxy. Interface, rapidité et jeux disponibles comparés. 18+'
-      : 'Best mobile casinos in France 2026: iOS, Android, PWA tested on iPhone and Samsung Galaxy. Interface, speed and available games compared. 18+',
+      ? 'Les meilleurs casinos mobile en France 2027 : iOS, Android, PWA testés sur iPhone et Samsung Galaxy. Interface, rapidité et jeux disponibles comparés. 18+'
+      : 'Best mobile casinos in France 2027: iOS, Android, PWA tested on iPhone and Samsung Galaxy. Interface, speed and available games compared. 18+',
     alternates: { languages: buildHreflang('/casinos/mobile/') },
   }
 }
@@ -109,7 +109,7 @@ export default async function CasinosMobilePage({
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Meilleurs casinos mobile France 2026' : 'Best Mobile Casinos France 2026',
+    name: isFr ? 'Meilleurs casinos mobile France 2027' : 'Best Mobile Casinos France 2027',
     itemListElement: mobileCasinos.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -138,17 +138,17 @@ export default async function CasinosMobilePage({
       ]}
       eyebrow={
         isFr
-          ? 'iOS · Android · PWA · Testé sur mobile · 2026'
-          : 'iOS · Android · PWA · Mobile tested · 2026'
+          ? 'iOS · Android · PWA · Testé sur mobile · 2027'
+          : 'iOS · Android · PWA · Mobile tested · 2027'
       }
       heading={
         isFr ? (
           <>
-            Meilleur <em className="not-italic text-green">casino mobile</em> 2026
+            Meilleur <em className="not-italic text-green">casino mobile</em> 2027
           </>
         ) : (
           <>
-            Best <em className="not-italic text-green">mobile casino</em> 2026
+            Best <em className="not-italic text-green">mobile casino</em> 2027
           </>
         )
       }
@@ -162,7 +162,7 @@ export default async function CasinosMobilePage({
       operators={mobileCasinos}
       configKey="mobile"
       editorialH2={
-        isFr ? "L'expérience casino sur mobile en 2026" : 'The casino mobile experience in 2026'
+        isFr ? "L'expérience casino sur mobile en 2027" : 'The casino mobile experience in 2027'
       }
       editorialContent={
         isFr ? (

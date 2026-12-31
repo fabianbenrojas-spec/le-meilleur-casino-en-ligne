@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casino eSports France 2026 — CS2, LoL, Dota 2, Valorant'
-      : 'eSports Casino France 2026 — CS2, LoL, Dota 2, Valorant',
+      ? 'Casino eSports France 2027 — CS2, LoL, Dota 2, Valorant'
+      : 'eSports Casino France 2027 — CS2, LoL, Dota 2, Valorant',
     description: isFr
-      ? 'Les meilleurs casinos eSports en France 2026 : paris sur CS2, League of Legends, Dota 2 et Valorant combinés au casino. Testés. 18+'
-      : 'Best eSports casinos in France 2026: betting on CS2, League of Legends, Dota 2 and Valorant combined with the casino. Tested. 18+',
+      ? 'Les meilleurs casinos eSports en France 2027 : paris sur CS2, League of Legends, Dota 2 et Valorant combinés au casino. Testés. 18+'
+      : 'Best eSports casinos in France 2027: betting on CS2, League of Legends, Dota 2 and Valorant combined with the casino. Tested. 18+',
     alternates: { languages: buildHreflang('/casinos/esports/') },
   }
 }
@@ -109,7 +109,7 @@ export default async function CasinosEsportsPage({
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Casinos en ligne esports France 2026' : 'eSports Online Casinos France 2026',
+    name: isFr ? 'Casinos en ligne esports France 2027' : 'eSports Online Casinos France 2027',
     itemListElement: esportsCasinos.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -136,15 +136,15 @@ export default async function CasinosEsportsPage({
         { label: isFr ? 'Casinos en ligne' : 'Online Casinos', href: '/casinos/' },
         { label: isFr ? 'Casino eSports' : 'eSports Casino' },
       ]}
-      eyebrow="CS2 · LoL · Dota 2 · Valorant · Casino · 2026"
+      eyebrow="CS2 · LoL · Dota 2 · Valorant · Casino · 2027"
       heading={
         isFr ? (
           <>
-            Meilleurs casinos <em className="not-italic text-green">eSports</em> 2026
+            Meilleurs casinos <em className="not-italic text-green">eSports</em> 2027
           </>
         ) : (
           <>
-            Best <em className="not-italic text-green">eSports</em> casinos 2026
+            Best <em className="not-italic text-green">eSports</em> casinos 2027
           </>
         )
       }
@@ -158,7 +158,7 @@ export default async function CasinosEsportsPage({
       operators={esportsCasinos}
       configKey="esports"
       editorialH2={
-        isFr ? "L'explosion des paris eSports en 2026" : 'The eSports betting explosion in 2026'
+        isFr ? "L'explosion des paris eSports en 2027" : 'The eSports betting explosion in 2027'
       }
       editorialContent={
         isFr ? (

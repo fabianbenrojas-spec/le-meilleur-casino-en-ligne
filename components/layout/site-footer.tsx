@@ -160,8 +160,8 @@ export function SiteFooter({ locale }: SiteFooterProps) {
           <div className="flex flex-wrap items-center gap-4 text-[12.5px] text-ink-3">
             <span>
               {isFr
-                ? '© 2026 le-meilleur-casino-en-ligne.fr — Tous droits réservés'
-                : '© 2026 le-meilleur-casino-en-ligne.fr — All rights reserved'}
+                ? '© 2027 le-meilleur-casino-en-ligne.fr — Tous droits réservés'
+                : '© 2027 le-meilleur-casino-en-ligne.fr — All rights reserved'}
             </span>
             <div className="ml-auto flex flex-wrap gap-4">
               {[

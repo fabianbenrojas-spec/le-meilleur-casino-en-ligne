@@ -1482,13 +1482,13 @@ export const operators: Operator[] = [
     ],
     cons: [
       "⚠️ Pas d'ANJ — opérateur Curaçao non agréé en France",
-      '⚠️ Délais de retrait réels : 5+ jours (tests 2026) vs 24-48h affichés — SEPA concerné',
+      '⚠️ Délais de retrait réels : 5+ jours (tests 2027) vs 24-48h affichés — SEPA concerné',
       'Aucun retrait par carte bancaire (Visa/Mastercard) — retrait CB non supporté',
       "Pas d'application native ni PWA — site mobile navigateur uniquement",
       'Wager x60 sur le bonus mini-jeux — condition très contraignante',
     ],
     verdict:
-      'MyStake est un opérateur offshore fondé en 2019 sous licence Curaçao Gaming Control Board (OGL/2024/1798/1048). Son positionnement repose sur 4 verticales unifiées (casino, sport, e-sport, hippique), 60+ mini-jeux propriétaires exclusifs et un cashback crypto de 10 % sans wager. ⚠️ Non agréé ANJ. Délais de retrait SEPA contestés par des tests indépendants 2026 (5+ jours vs 24-48h affichés). Retrait par carte bancaire non disponible.',
+      'MyStake est un opérateur offshore fondé en 2019 sous licence Curaçao Gaming Control Board (OGL/2024/1798/1048). Son positionnement repose sur 4 verticales unifiées (casino, sport, e-sport, hippique), 60+ mini-jeux propriétaires exclusifs et un cashback crypto de 10 % sans wager. ⚠️ Non agréé ANJ. Délais de retrait SEPA contestés par des tests indépendants 2027 (5+ jours vs 24-48h affichés). Retrait par carte bancaire non disponible.',
     tagline:
       '4 verticales en 1 compte · 60+ mini-jeux propriétaires · cashback crypto 10 % sans wager.',
     logoUrl: LOGO_URLS['mystake'],

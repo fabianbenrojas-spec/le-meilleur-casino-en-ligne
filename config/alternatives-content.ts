@@ -453,8 +453,8 @@ const entries: AlternativesContent[] = [
     faq: [
       {
         question: {
-          fr: 'BC.Game ou Stake : lequel choisir en 2026 ?',
-          en: 'BC.Game or Stake: which to choose in 2026?',
+          fr: 'BC.Game ou Stake : lequel choisir en 2027 ?',
+          en: 'BC.Game or Stake: which to choose in 2027?',
         },
         answer: {
           fr: "BC.Game l'emporte sur l'accès France sans VPN, le catalogue (8 000+ vs 3 500 jeux), le nombre de cryptos (150+ vs 7) et le seuil KYC (3 BTC vs 2). Stake garde l'avantage sur le support francophone 24/7 et les Stake Originals Provably Fair. Pour un résident français, BC.Game est le choix plus pratique ; pour un puriste crypto international, Stake reste le benchmark.",
@@ -1055,8 +1055,8 @@ const entries: AlternativesContent[] = [
   {
     slug: 'n1-casino',
     whyLookElsewhere: {
-      fr: "N1 Casino est l'un des rares opérateurs sous licence MGA Malte encore accessibles au marché français en 2026, avec 8 ans d'activité et aucun incident public notable. Points forts clairs — licence européenne, durée, 200 tours gratuits dans le bonus. Points de friction : interface vieillissante (héritée du design 2017), wager 40× dans la fourchette haute, pas de support FR 24/7, KYC strict dès l'inscription. Pour un joueur qui ne cherche pas spécifiquement la protection MGA, ces frictions rendent les alternatives Curaçao plus confortables.",
-      en: 'N1 Casino is one of the rare MGA Malta-licensed operators still accessible to the French market in 2026, with 8 years of activity and no notable public incident. Clear strengths — European licence, duration, 200 free spins in the bonus. Friction points: aging interface (2017 design heritage), 40× wager in the high range, no 24/7 FR support, strict KYC at sign-up. For a player not specifically seeking MGA protection, these frictions make Curaçao alternatives more comfortable.',
+      fr: "N1 Casino est l'un des rares opérateurs sous licence MGA Malte encore accessibles au marché français en 2027, avec 8 ans d'activité et aucun incident public notable. Points forts clairs — licence européenne, durée, 200 tours gratuits dans le bonus. Points de friction : interface vieillissante (héritée du design 2017), wager 40× dans la fourchette haute, pas de support FR 24/7, KYC strict dès l'inscription. Pour un joueur qui ne cherche pas spécifiquement la protection MGA, ces frictions rendent les alternatives Curaçao plus confortables.",
+      en: 'N1 Casino is one of the rare MGA Malta-licensed operators still accessible to the French market in 2027, with 8 years of activity and no notable public incident. Clear strengths — European licence, duration, 200 free spins in the bonus. Friction points: aging interface (2017 design heritage), 40× wager in the high range, no 24/7 FR support, strict KYC at sign-up. For a player not specifically seeking MGA protection, these frictions make Curaçao alternatives more comfortable.',
     },
     topReasonsToSwitch: [
       {
@@ -1094,8 +1094,8 @@ const entries: AlternativesContent[] = [
       },
     ],
     whoShouldStay: {
-      fr: "Si la licence MGA est pour vous un critère non-négociable (recours européen en cas de litige, séparation stricte des fonds joueurs, audits semestriels), N1 Casino garde une vraie valeur — c'est l'un des rares opérateurs MGA encore ouverts aux joueurs français en 2026, à côté de Dublinbet. Les 8 ans d'activité sans incident public et la sélection étendue de jeux de table (blackjack, roulette, baccarat) sont des atouts solides pour un joueur orienté table plutôt que slot.",
-      en: "If the MGA licence is a non-negotiable criterion for you (European recourse in disputes, strict segregation of player funds, half-yearly audits), N1 Casino keeps real value — it's one of the rare MGA operators still open to French players in 2026, alongside Dublinbet. 8 years of activity without public incident and the extensive table game selection (blackjack, roulette, baccarat) are solid assets for a table-oriented rather than slot-oriented player.",
+      fr: "Si la licence MGA est pour vous un critère non-négociable (recours européen en cas de litige, séparation stricte des fonds joueurs, audits semestriels), N1 Casino garde une vraie valeur — c'est l'un des rares opérateurs MGA encore ouverts aux joueurs français en 2027, à côté de Dublinbet. Les 8 ans d'activité sans incident public et la sélection étendue de jeux de table (blackjack, roulette, baccarat) sont des atouts solides pour un joueur orienté table plutôt que slot.",
+      en: "If the MGA licence is a non-negotiable criterion for you (European recourse in disputes, strict segregation of player funds, half-yearly audits), N1 Casino keeps real value — it's one of the rare MGA operators still open to French players in 2027, alongside Dublinbet. 8 years of activity without public incident and the extensive table game selection (blackjack, roulette, baccarat) are solid assets for a table-oriented rather than slot-oriented player.",
     },
     faq: [
       {

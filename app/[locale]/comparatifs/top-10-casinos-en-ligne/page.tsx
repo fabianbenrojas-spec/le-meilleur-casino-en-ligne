@@ -22,11 +22,11 @@ export async function generateMetadata({
   const isEn = (locale as string) === 'en'
   return {
     title: isEn
-      ? 'Top 10 Best Online Casinos France (2026)'
-      : 'Top 10 des meilleurs casinos en ligne en France (2026)',
+      ? 'Top 10 Best Online Casinos France (2027)'
+      : 'Top 10 des meilleurs casinos en ligne en France (2027)',
     description: isEn
-      ? 'Our ranking of the 10 best online casinos in France 2026. Sortable table, /10 ratings, bonuses and RTP. Tested with real money. 18+'
-      : "Notre classement des 10 meilleurs casinos en ligne en France en 2026. Tableau comparatif triable, notes /10, bonus et RTP. Testés à l'argent réel. 18+",
+      ? 'Our ranking of the 10 best online casinos in France 2027. Sortable table, /10 ratings, bonuses and RTP. Tested with real money. 18+'
+      : "Notre classement des 10 meilleurs casinos en ligne en France en 2027. Tableau comparatif triable, notes /10, bonus et RTP. Testés à l'argent réel. 18+",
     alternates: {
       languages: buildHreflang(
         '/comparatifs/top-10-casinos-en-ligne/',
@@ -48,9 +48,9 @@ const faq = [
       "Les casinos en ligne ne sont pas régulés par l'ANJ. Les opérateurs de notre classement disposent de licences Curaçao ou MGA, valides sur le plan international. Nous détaillons le cadre légal dans notre guide dédié.",
   },
   {
-    question: 'Quel est le meilleur casino en ligne en France en 2026 ?',
+    question: 'Quel est le meilleur casino en ligne en France en 2027 ?',
     answer:
-      'Crésus Casino est notre n°1 en 2026 : retraits sous 24h, 2 100+ jeux, bonus 200 € + 100 tours avec un wager raisonnable de 35×, et un support francophone réactif.',
+      'Crésus Casino est notre n°1 en 2027 : retraits sous 24h, 2 100+ jeux, bonus 200 € + 100 tours avec un wager raisonnable de 35×, et un support francophone réactif.',
   },
 ]
 
@@ -79,7 +79,7 @@ export default async function ComparatifTop10Page({
       <section className="pb-2 pt-10" data-page-type="comparatif" data-locale={locale}>
         <div className="mx-auto max-w-site px-[18px] md:px-8">
           <div className="mb-4 inline-flex items-center gap-[9px] font-mono text-[11.5px] uppercase tracking-[0.14em] text-green before:h-px before:w-[22px] before:bg-gold before:content-['']">
-            {isFr ? 'Classement vérifié · 2026' : 'Verified ranking · 2026'}
+            {isFr ? 'Classement vérifié · 2027' : 'Verified ranking · 2027'}
           </div>
           <h1 className="mb-[18px] max-w-[18ch] font-serif text-[clamp(32px,4.6vw,52px)] font-medium leading-[1.04] tracking-[-0.02em] text-ink">
             {isFr ? (

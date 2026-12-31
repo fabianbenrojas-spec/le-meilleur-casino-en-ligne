@@ -45,10 +45,10 @@ interface GuideData {
 const guides: GuideData[] = [
   {
     slug: 'legalite',
-    title: 'Légalité des casinos en ligne en France — guide complet 2026',
-    titleEn: 'Online Casino Legality in France — complete 2026 guide',
+    title: 'Légalité des casinos en ligne en France — guide complet 2027',
+    titleEn: 'Online Casino Legality in France — complete 2027 guide',
     description:
-      "Casino en ligne et loi française : ce que l'ANJ autorise, le statut des opérateurs offshore, les risques réels pour les joueurs français et la jurisprudence applicable en 2026.",
+      "Casino en ligne et loi française : ce que l'ANJ autorise, le statut des opérateurs offshore, les risques réels pour les joueurs français et la jurisprudence applicable en 2027.",
     eyebrow: 'Guide juridique',
     tldr: [
       "Jouer sur un casino offshore n'est pas une infraction pour le joueur particulier français — c'est l'opérateur qui porte la responsabilité réglementaire.",
@@ -66,14 +66,14 @@ const guides: GuideData[] = [
         prose: [
           "En France, les jeux d'argent en ligne sont régulés par **l'Autorité Nationale des Jeux (ANJ)**, créée en 2020 pour remplacer l'ARJEL. Cette régulation découle de la loi du 12 mai 2010 qui a ouvert partiellement le marché à la concurrence, mais sur un périmètre strict.",
           "L'ANJ n'agrée que trois verticales en ligne : **le poker, les paris sportifs et les paris hippiques**. Les jeux de casino proprement dits — machines à sous, roulette, blackjack, baccarat, casino live — sont **exclus du périmètre ANJ**. Un opérateur français ne peut tout simplement pas obtenir d'agrément pour les proposer, et ne peut donc pas les commercialiser légalement en France.",
-          "Les casinos physiques (environ 200 établissements répartis sur le territoire) restent eux encadrés par le Code de la sécurité intérieure et le Ministère de l'Intérieur, mais leur régime ne s'étend pas au numérique. Un projet de loi casino en ligne a été évoqué fin 2023 puis retiré sous pression du lobby casino physique — aucun calendrier de réouverture n'est publié en 2026.",
+          "Les casinos physiques (environ 200 établissements répartis sur le territoire) restent eux encadrés par le Code de la sécurité intérieure et le Ministère de l'Intérieur, mais leur régime ne s'étend pas au numérique. Un projet de loi casino en ligne a été évoqué fin 2023 puis retiré sous pression du lobby casino physique — aucun calendrier de réouverture n'est publié en 2027.",
         ],
       },
       {
         id: 'operateurs-anj',
         title: "Les 5 opérateurs agréés ANJ — qui ils sont, ce qu'ils peuvent",
         prose: [
-          'Cinq opérateurs détiennent un agrément ANJ actif pour le marché français en 2026 : **Winamax, Betclic, Unibet, PMU et PokerStars**. Chacun couvre un ou plusieurs des 3 verticales autorisées, jamais les jeux de casino.',
+          'Cinq opérateurs détiennent un agrément ANJ actif pour le marché français en 2027 : **Winamax, Betclic, Unibet, PMU et PokerStars**. Chacun couvre un ou plusieurs des 3 verticales autorisées, jamais les jeux de casino.',
           'Un opérateur agréé ANJ peut publier son logo ANJ en pied de page, afficher son numéro de licence (format FR-ANJ-AAAA-NNNN), proposer ses services directement sur un .fr, et faire de la publicité télévisée dans le cadre des horaires et messages de prévention imposés.',
           "La liste officielle est **publiée sur anj.fr** et mise à jour dès qu'un agrément est délivré, renouvelé ou retiré. Avant de déposer sur un site qui se présente comme français, cette vérification est la plus fiable.",
         ],
@@ -148,12 +148,12 @@ const guides: GuideData[] = [
       {
         question: "Comment vérifier qu'un casino est bien agréé ANJ ?",
         answer:
-          "La liste officielle des opérateurs agréés est publiée sur anj.fr et mise à jour à chaque délivrance, renouvellement ou retrait d'agrément. Les 5 opérateurs ANJ actifs en 2026 sont Winamax, Betclic, Unibet, PMU et PokerStars — tous les autres opérateurs présents en France sont offshore. Le logo ANJ et le numéro de licence (FR-ANJ-AAAA-NNNN) doivent figurer en bas de chaque page.",
+          "La liste officielle des opérateurs agréés est publiée sur anj.fr et mise à jour à chaque délivrance, renouvellement ou retrait d'agrément. Les 5 opérateurs ANJ actifs en 2027 sont Winamax, Betclic, Unibet, PMU et PokerStars — tous les autres opérateurs présents en France sont offshore. Le logo ANJ et le numéro de licence (FR-ANJ-AAAA-NNNN) doivent figurer en bas de chaque page.",
       },
       {
         question: 'Les casinos en ligne vont-ils être légalisés en France ?',
         answer:
-          "Un projet d'extension de l'agrément ANJ aux jeux de casino en ligne a été évoqué fin 2023 par Bercy puis retiré sous pression du lobby des casinos physiques (environ 200 établissements, environ 10 000 emplois directs). Aucun calendrier de réouverture n'est publié en 2026. La situation réglementaire peut évoluer — à revérifier périodiquement.",
+          "Un projet d'extension de l'agrément ANJ aux jeux de casino en ligne a été évoqué fin 2023 par Bercy puis retiré sous pression du lobby des casinos physiques (environ 200 établissements, environ 10 000 emplois directs). Aucun calendrier de réouverture n'est publié en 2027. La situation réglementaire peut évoluer — à revérifier périodiquement.",
       },
       {
         question: 'Que risque-t-on vraiment en jouant sur un casino offshore ?',
@@ -293,8 +293,8 @@ const guides: GuideData[] = [
   },
   {
     slug: 'paiements',
-    title: 'Méthodes de paiement casino en ligne : comparatif complet 2026',
-    titleEn: 'Online Casino Payment Methods: complete comparison 2026',
+    title: 'Méthodes de paiement casino en ligne : comparatif complet 2027',
+    titleEn: 'Online Casino Payment Methods: complete comparison 2027',
     description:
       'CB, e-wallets, crypto : délais de retrait réels, frais cachés et sécurité comparés. Notre guide pour choisir la meilleure méthode.',
     eyebrow: 'Guide pratique',
@@ -361,8 +361,8 @@ const guides: GuideData[] = [
   },
   {
     slug: 'bonus-casino',
-    title: 'Choisir son bonus casino : le guide complet 2026',
-    titleEn: 'Choosing your casino bonus: complete guide 2026',
+    title: 'Choisir son bonus casino : le guide complet 2027',
+    titleEn: 'Choosing your casino bonus: complete guide 2027',
     description:
       'Bonus de bienvenue, cashback, tours gratuits : comment lire les conditions de mise et identifier les offres vraiment avantageuses.',
     eyebrow: 'Guide bonus',
@@ -432,10 +432,10 @@ const guides: GuideData[] = [
   },
   {
     slug: 'fiscalite',
-    title: 'Fiscalité des gains au casino en ligne — règles 2026 pour les joueurs français',
-    titleEn: 'Online casino winnings tax — 2026 rules for French players',
+    title: 'Fiscalité des gains au casino en ligne — règles 2027 pour les joueurs français',
+    titleEn: 'Online casino winnings tax — 2027 rules for French players',
     description:
-      "Les gains de casino sont-ils imposables en France ? Jeux de hasard, pro du poker, crypto, déclaration des comptes à l'étranger : le cadre fiscal appliqué en 2026.",
+      "Les gains de casino sont-ils imposables en France ? Jeux de hasard, pro du poker, crypto, déclaration des comptes à l'étranger : le cadre fiscal appliqué en 2027.",
     eyebrow: 'Guide fiscal',
     tldr: [
       'Les gains occasionnels aux jeux de hasard ne sont pas imposables en France — règle stable confirmée par la doctrine fiscale (BOI-RSA-CHAMP-10-10-20).',
@@ -543,13 +543,13 @@ const guides: GuideData[] = [
   },
   {
     slug: 'retraits',
-    title: 'Retraits casino en ligne : délais, méthodes et pièges à éviter en 2026',
-    titleEn: 'Online casino withdrawals: 2026 timings, methods and pitfalls',
+    title: 'Retraits casino en ligne : délais, méthodes et pièges à éviter en 2027',
+    titleEn: 'Online casino withdrawals: 2027 timings, methods and pitfalls',
     description:
-      'Combien de temps prend vraiment un retrait casino en ligne ? Guide complet 2026 : méthodes (crypto, carte, e-wallet, virement), délais mesurés, obligations KYC, plafonds et pièges à éviter avant de déposer.',
+      'Combien de temps prend vraiment un retrait casino en ligne ? Guide complet 2027 : méthodes (crypto, carte, e-wallet, virement), délais mesurés, obligations KYC, plafonds et pièges à éviter avant de déposer.',
     eyebrow: 'Guide paiements',
     tldr: [
-      'Les retraits crypto sont les plus rapides en 2026 : 5-30 min en moyenne sur BTC/ETH/USDT, parfois 30 s sur les opérateurs instantanés (Rollbit, Shuffle, Stake).',
+      'Les retraits crypto sont les plus rapides en 2027 : 5-30 min en moyenne sur BTC/ETH/USDT, parfois 30 s sur les opérateurs instantanés (Rollbit, Shuffle, Stake).',
       'Le KYC bloque 24 à 72 h au premier retrait sur la majorité des opérateurs — préparez vos documents avant de déposer, pas pendant le retrait.',
       'Trois pièges fréquents : plafond hebdomadaire (5 000 à 10 000 € sur les offshore), méthode de retrait imposée identique au dépôt, et conversion fiat/crypto qui peut rallonger le délai.',
     ],
@@ -560,9 +560,9 @@ const guides: GuideData[] = [
     sections: [
       {
         id: 'panorama',
-        title: 'Panorama 2026 : combien de temps prend vraiment un retrait',
+        title: 'Panorama 2027 : combien de temps prend vraiment un retrait',
         prose: [
-          "Les délais de retrait varient massivement selon la méthode choisie et l'opérateur. En 2026, trois grandes catégories se dégagent clairement sur le segment offshore FR, après nos tests à l'argent réel.",
+          "Les délais de retrait varient massivement selon la méthode choisie et l'opérateur. En 2027, trois grandes catégories se dégagent clairement sur le segment offshore FR, après nos tests à l'argent réel.",
           '**Crypto (BTC, ETH, USDT, LTC, SOL)** : 5 à 30 minutes en moyenne, blockchain comprise. Certains opérateurs atteignent 30 secondes sur les cryptos les plus rapides (Rollbit, Shuffle sur SOL notamment). Stake confirme en moins de 2 heures sur toutes ses cryptos. BC.Game en 5-10 minutes sur BTC/ETH/USDT.',
           "**E-wallet (Skrill, Neteller)** : 1 à 24 heures selon l'opérateur, après la première vérification KYC. Plus rapide que la carte bancaire mais nécessite un compte e-wallet pré-existant.",
           '**Carte bancaire (VISA, Mastercard)** : 24 à 72 heures en moyenne. Sur les meilleurs opérateurs offshore FR, le délai tombe sous 24 h après validation initiale — Crésus a crédité nos 3 retraits test en moins de 24 h, carte comprise.',
@@ -630,7 +630,7 @@ const guides: GuideData[] = [
       },
       {
         id: 'top-rapides',
-        title: 'Les 5 casinos aux retraits les plus rapides testés en 2026',
+        title: 'Les 5 casinos aux retraits les plus rapides testés en 2027',
         prose: [
           "Classement issu de nos tests à l'argent réel sur la période septembre-décembre 2026. Chaque délai est mesuré après validation KYC initiale, sur un retrait de montant moyen (200-500 €) correspondant au cas d'usage typique.",
         ],
@@ -680,8 +680,8 @@ const guides: GuideData[] = [
   },
   {
     slug: 'fiscalite-crypto',
-    title: "Fiscalité des gains crypto issus d'un casino en ligne : règles 2026",
-    titleEn: 'Crypto gambling winnings tax in France: 2026 rules',
+    title: "Fiscalité des gains crypto issus d'un casino en ligne : règles 2027",
+    titleEn: 'Crypto gambling winnings tax in France: 2027 rules',
     description:
       "Comment déclarer les gains d'un casino crypto (Stake, BC.Game, Rollbit, Shuffle, BitcoinPenguin) en France : traitement spécifique des cryptomonnaies, obligation de déclaration des comptes étrangers, plus-values de cession, pièges à éviter.",
     eyebrow: 'Guide fiscalité',
@@ -734,7 +734,7 @@ const guides: GuideData[] = [
         id: 'cas-pratiques',
         title: 'Cas pratiques : 4 scénarios typiques et leur traitement fiscal',
         prose: [
-          'Voici les 4 scénarios les plus fréquents pour un joueur crypto français, avec leur traitement fiscal estimé en 2026. Ces exemples sont indicatifs — pour un dossier réel, consulter un expert-comptable spécialisé crypto ou le Centre des impôts.',
+          'Voici les 4 scénarios les plus fréquents pour un joueur crypto français, avec leur traitement fiscal estimé en 2027. Ces exemples sont indicatifs — pour un dossier réel, consulter un expert-comptable spécialisé crypto ou le Centre des impôts.',
         ],
         highlights: [
           "**Scénario 1 — Joueur occasionnel, dépôt < 305 €/an** : vous déposez 200 € en BTC chez Stake, vous jouez, vous retirez 250 €. Si l'ensemble de vos cessions crypto reste sous 305 € dans l'année, aucun impôt sur les plus-values. Mais le compte Stake doit être déclaré en 3916.",
@@ -811,8 +811,8 @@ const guides: GuideData[] = [
   },
   {
     slug: 'strategie-slots-rtp',
-    title: 'Stratégie slots : comprendre le RTP, la variance et choisir ses machines en 2026',
-    titleEn: 'Slots strategy: understanding RTP, variance and picking your games in 2026',
+    title: 'Stratégie slots : comprendre le RTP, la variance et choisir ses machines en 2027',
+    titleEn: 'Slots strategy: understanding RTP, variance and picking your games in 2027',
     description:
       "RTP, variance, hit frequency, bonus buy — tout ce qu'il faut comprendre pour choisir ses machines à sous rationnellement. Classement des slots au RTP le plus élevé et explications concrètes pour un joueur qui veut maximiser son temps de jeu.",
     eyebrow: 'Guide jeux',
@@ -837,7 +837,7 @@ const guides: GuideData[] = [
       },
       {
         id: 'rtp-classement',
-        title: 'Les 10 slots au RTP le plus élevé disponibles en 2026',
+        title: 'Les 10 slots au RTP le plus élevé disponibles en 2027',
         prose: [
           "Voici le classement des slots au RTP le plus élevé disponibles chez les grands opérateurs offshore FR (Lucky8, Crésus, Casinozer, Madnix, Wild Sultan). Toutes sont certifiées, toutes sont disponibles en version démo gratuite pour tester avant d'engager de l'argent réel.",
         ],
@@ -962,8 +962,8 @@ const guides: GuideData[] = [
   },
   {
     slug: 'blackjack-strategie-base',
-    title: 'Stratégie de base blackjack : la seule méthode mathématiquement validée (2026)',
-    titleEn: 'Blackjack basic strategy: the only mathematically validated method (2026)',
+    title: 'Stratégie de base blackjack : la seule méthode mathématiquement validée (2027)',
+    titleEn: 'Blackjack basic strategy: the only mathematically validated method (2027)',
     description:
       'Stratégie de base complète pour le blackjack en ligne : tableau exhaustif tirer/rester/doubler/séparer, calcul du house edge, variantes européenne vs américaine, différences entre blackjack live et RNG, erreurs fréquentes à éviter.',
     eyebrow: 'Guide jeux',

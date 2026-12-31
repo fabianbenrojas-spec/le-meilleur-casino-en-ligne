@@ -32,8 +32,8 @@ export async function generateMetadata({
   // Per-matchup meta overrides (set in versus-content.ts) take precedence on
   // high-impression matchups where the generic title under-performs in CTR.
   const defaultTitle = isFr
-    ? `${opA.name} vs ${opB.name} : lequel choisir en 2026 ?`
-    : `${opA.name} vs ${opB.name}: which to choose in 2026?`
+    ? `${opA.name} vs ${opB.name} : lequel choisir en 2027 ?`
+    : `${opA.name} vs ${opB.name}: which to choose in 2027?`
   const defaultDescription = isFr
     ? `${opA.name} vs ${opB.name} : face-à-face sur le bonus, les jeux, les retraits, le support et la sécurité. Notre verdict par critère. 18+`
     : `${opA.name} vs ${opB.name}: head-to-head on bonus, games, withdrawals, support and security. Our verdict by criterion. 18+`
@@ -87,7 +87,7 @@ export default async function VersusPage({
           </div>
           <h1 className="mb-[14px] font-serif text-[clamp(28px,4.2vw,48px)] font-medium leading-[1.05] tracking-[-0.02em] text-ink">
             {opA.name} <em className="italic text-green">vs</em> {opB.name}
-            {isFr ? ' : lequel choisir en 2026 ?' : ': which to choose in 2026?'}
+            {isFr ? ' : lequel choisir en 2027 ?' : ': which to choose in 2027?'}
           </h1>
           <p className="m-0 max-w-[62ch] text-[17px] leading-[1.55] text-ink-2">{matchup.intro}</p>
         </div>

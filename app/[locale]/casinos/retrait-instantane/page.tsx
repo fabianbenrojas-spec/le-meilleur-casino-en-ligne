@@ -17,11 +17,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casino Retrait Instantané 2026 — Crypto < 5 min, E-wallet < 24h Testés'
-      : 'Instant Withdrawal Casino 2026 — Crypto < 5 min, E-wallet < 24h Tested',
+      ? 'Casino Retrait Instantané 2027 — Crypto < 5 min, E-wallet < 24h Testés'
+      : 'Instant Withdrawal Casino 2027 — Crypto < 5 min, E-wallet < 24h Tested',
     description: isFr
-      ? "Casinos en ligne avec retraits les plus rapides en 2026 : crypto en quelques minutes, e-wallets en moins de 24h. Délais mesurés à l'argent réel. 18+"
-      : 'Online casinos with the fastest withdrawals in 2026: crypto in minutes, e-wallets in under 24h. Times measured with real money. 18+',
+      ? "Casinos en ligne avec retraits les plus rapides en 2027 : crypto en quelques minutes, e-wallets en moins de 24h. Délais mesurés à l'argent réel. 18+"
+      : 'Online casinos with the fastest withdrawals in 2027: crypto in minutes, e-wallets in under 24h. Times measured with real money. 18+',
     alternates: { languages: buildHreflang('/casinos/retrait-instantane/') },
   }
 }
@@ -101,8 +101,8 @@ export default async function RetraitInstantanePage({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: isFr
-      ? 'Casinos retrait instantané France 2026'
-      : 'Instant Withdrawal Casinos France 2026',
+      ? 'Casinos retrait instantané France 2027'
+      : 'Instant Withdrawal Casinos France 2027',
     itemListElement: bySpeed.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -131,8 +131,8 @@ export default async function RetraitInstantanePage({
       ]}
       eyebrow={
         isFr
-          ? 'Crypto < 5 min · E-wallet < 24h · Testé · 2026'
-          : 'Crypto < 5 min · E-wallet < 24h · Tested · 2026'
+          ? 'Crypto < 5 min · E-wallet < 24h · Testé · 2027'
+          : 'Crypto < 5 min · E-wallet < 24h · Tested · 2027'
       }
       heading={
         isFr ? (

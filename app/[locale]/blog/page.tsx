@@ -14,8 +14,8 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Blog casino en ligne — actualités, analyses et guides (2026)'
-      : 'Online Casino Blog — news, analysis and guides (2026)',
+      ? 'Blog casino en ligne — actualités, analyses et guides (2027)'
+      : 'Online Casino Blog — news, analysis and guides (2027)',
     description: isFr
       ? "Actualités du secteur casino en ligne, analyses de bonus, guides pratiques et interviews d'experts. Mis à jour chaque semaine."
       : 'Online casino industry news, bonus analysis, practical guides and expert interviews. Updated weekly.',
@@ -30,8 +30,8 @@ const articles = [
     categoryEn: 'Regulation',
     date: '2026-06-04',
     readTime: '4 min',
-    title: 'ANJ 2026 : ce qui change pour les joueurs en ligne',
-    titleEn: '2026 ANJ Update: what changes for online players',
+    title: 'ANJ 2027 : ce qui change pour les joueurs en ligne',
+    titleEn: '2027 ANJ Update: what changes for online players',
     excerpt:
       "L'Autorité Nationale des Jeux publie ses nouvelles directives. On décrypte ce qui change concrètement pour les joueurs et les opérateurs.",
     excerptEn:
@@ -56,8 +56,8 @@ const articles = [
     categoryEn: 'Payments',
     date: '2026-05-28',
     readTime: '5 min',
-    title: 'Retraits crypto dans les casinos en ligne : guide 2026',
-    titleEn: 'Crypto withdrawals in online casinos: 2026 guide',
+    title: 'Retraits crypto dans les casinos en ligne : guide 2027',
+    titleEn: 'Crypto withdrawals in online casinos: 2027 guide',
     excerpt:
       'Bitcoin, USDT, Ethereum : les retraits crypto offrent souvent les délais les plus rapides — mais attention aux frais réseau et aux exigences KYC.',
     excerptEn:

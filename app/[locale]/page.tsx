@@ -34,7 +34,7 @@ export async function generateMetadata({
   const itemListSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isEn ? 'Top 10 Best Online Casinos 2026' : 'Top 10 Casinos en Ligne France 2026',
+    name: isEn ? 'Top 10 Best Online Casinos 2027' : 'Top 10 Casinos en Ligne France 2027',
     itemListElement: TOP_10.map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -45,11 +45,11 @@ export async function generateMetadata({
 
   return {
     title: isEn
-      ? 'Best Online Casino 2026 — Independent Comparison'
-      : 'Meilleurs casinos en ligne 2026 — Comparatif indépendant',
+      ? 'Best Online Casino 2027 — Independent Comparison'
+      : 'Meilleurs casinos en ligne 2027 — Comparatif indépendant',
     description: isEn
       ? '47 online casinos tested with real money. Expert ratings, verified bonuses, updated rankings. 18+ Gamble responsibly.'
-      : 'Comparatif indépendant des meilleurs casinos en ligne en 2026. 47 opérateurs testés, notes /10, bonus vérifiés. 18+ Jeu responsable.',
+      : 'Comparatif indépendant des meilleurs casinos en ligne en 2027. 47 opérateurs testés, notes /10, bonus vérifiés. 18+ Jeu responsable.',
     alternates: {
       languages: buildHreflang('/'),
     },
@@ -543,7 +543,7 @@ function ItemListSchema({ locale }: { locale: Locale }) {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isEn ? 'Top 10 Best Online Casinos 2026' : 'Top 10 Casinos en Ligne France 2026',
+    name: isEn ? 'Top 10 Best Online Casinos 2027' : 'Top 10 Casinos en Ligne France 2027',
     itemListElement: TOP_10.map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -599,7 +599,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
             {/* ── Left column ── */}
             <div>
               <div className="mb-[18px] inline-flex items-center gap-[9px] font-mono text-xs uppercase tracking-[0.14em] text-green before:h-px before:w-[26px] before:bg-gold before:content-['']">
-                Comparatif indépendant · 2026
+                Comparatif indépendant · 2027
               </div>
 
               {/* H1 — "meilleur casino en ligne" toujours présent côté serveur */}

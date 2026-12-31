@@ -16,8 +16,8 @@ export async function generateMetadata({
   const isEn = (locale as string) === 'en'
   return {
     title: isEn
-      ? 'All Online Casinos — Filterable Comparison 2026'
-      : 'Tous les casinos en ligne — liste & comparateur filtrable (2026)',
+      ? 'All Online Casinos — Filterable Comparison 2027'
+      : 'Tous les casinos en ligne — liste & comparateur filtrable (2027)',
     description: isEn
       ? 'Filter all online casinos by bonus, RTP, payment method, licence and games. /10 verified ratings, tested with real money. 18+'
       : "Filtrez tous les casinos en ligne par bonus, RTP, méthode de paiement, licence et jeux. Notes /10 vérifiées, testés à l'argent réel. 18+",

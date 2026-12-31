@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Bonus Casino Sans Dépôt 2026 France — Tours Gratuits à inscription'
-      : 'No Deposit Casino Bonus 2026 France — Free Spins on Registration',
+      ? 'Bonus Casino Sans Dépôt 2027 France — Tours Gratuits à inscription'
+      : 'No Deposit Casino Bonus 2027 France — Free Spins on Registration',
     description: isFr
-      ? 'Les meilleurs bonus sans dépôt des casinos en ligne en France 2026 : tours gratuits à inscription, crédits offerts. Conditions de wager détaillées. 18+'
-      : 'Best no deposit bonuses at online casinos in France 2026: free spins on registration, offered credits. Detailed wagering conditions. 18+',
+      ? 'Les meilleurs bonus sans dépôt des casinos en ligne en France 2027 : tours gratuits à inscription, crédits offerts. Conditions de wager détaillées. 18+'
+      : 'Best no deposit bonuses at online casinos in France 2027: free spins on registration, offered credits. Detailed wagering conditions. 18+',
     alternates: { languages: buildHreflang('/casinos/bonus-sans-depot/') },
   }
 }
@@ -122,7 +122,7 @@ export default async function CasinosBonusSansDepotPage({
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Casinos bonus sans dépôt France 2026' : 'No Deposit Bonus Casinos France 2026',
+    name: isFr ? 'Casinos bonus sans dépôt France 2027' : 'No Deposit Bonus Casinos France 2027',
     itemListElement: noDepositFirst.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -151,17 +151,17 @@ export default async function CasinosBonusSansDepotPage({
       ]}
       eyebrow={
         isFr
-          ? 'Tours gratuits à inscription · Sans dépôt · Wager vérifié · 2026'
-          : 'Free spins on registration · No deposit · Verified wagering · 2026'
+          ? 'Tours gratuits à inscription · Sans dépôt · Wager vérifié · 2027'
+          : 'Free spins on registration · No deposit · Verified wagering · 2027'
       }
       heading={
         isFr ? (
           <>
-            <em className="not-italic text-green">Bonus sans dépôt</em> casino 2026
+            <em className="not-italic text-green">Bonus sans dépôt</em> casino 2027
           </>
         ) : (
           <>
-            Casino <em className="not-italic text-green">no deposit bonus</em> 2026
+            Casino <em className="not-italic text-green">no deposit bonus</em> 2027
           </>
         )
       }

@@ -15,11 +15,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casino RTP Élevé 2026 — Meilleur Taux de Retour Joueur ≥ 96%'
-      : 'High RTP Casino 2026 — Best Return to Player Rate ≥ 96%',
+      ? 'Casino RTP Élevé 2027 — Meilleur Taux de Retour Joueur ≥ 96%'
+      : 'High RTP Casino 2027 — Best Return to Player Rate ≥ 96%',
     description: isFr
-      ? 'Casinos en ligne avec le meilleur RTP moyen en 2026 : taux de redistribution ≥ 96% testé et vérifié. Slots, live et jeux maison. 18+'
-      : 'Online casinos with the best average RTP in 2026: redistribution rate ≥ 96% tested and verified. Slots, live and house games. 18+',
+      ? 'Casinos en ligne avec le meilleur RTP moyen en 2027 : taux de redistribution ≥ 96% testé et vérifié. Slots, live et jeux maison. 18+'
+      : 'Online casinos with the best average RTP in 2027: redistribution rate ≥ 96% tested and verified. Slots, live and house games. 18+',
     alternates: { languages: buildHreflang('/casinos/rtp-eleve/') },
   }
 }
@@ -91,7 +91,7 @@ export default async function RtpElevePage({ params }: { params: Promise<{ local
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? 'Casinos RTP élevé France 2026' : 'High RTP Casinos France 2026',
+    name: isFr ? 'Casinos RTP élevé France 2027' : 'High RTP Casinos France 2027',
     itemListElement: byRtp.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -119,7 +119,7 @@ export default async function RtpElevePage({ params }: { params: Promise<{ local
         { label: isFr ? 'RTP Élevé' : 'High RTP' },
       ]}
       eyebrow={
-        isFr ? 'RTP ≥ 96% testé · Slots + Live · 2026' : 'RTP ≥ 96% tested · Slots + Live · 2026'
+        isFr ? 'RTP ≥ 96% testé · Slots + Live · 2027' : 'RTP ≥ 96% tested · Slots + Live · 2027'
       }
       heading={
         isFr ? (

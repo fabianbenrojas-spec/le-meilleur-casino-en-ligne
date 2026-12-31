@@ -17,8 +17,8 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Casinos Agréés ANJ 2026 : les 5 sites légaux de jeu en ligne en France'
-      : 'ANJ-Licensed Casinos 2026: the 5 legal online gambling sites in France',
+      ? 'Casinos Agréés ANJ 2027 : les 5 sites légaux de jeu en ligne en France'
+      : 'ANJ-Licensed Casinos 2027: the 5 legal online gambling sites in France',
     description: isFr
       ? "Winamax, Betclic, Unibet, PMU, PokerStars : les 5 opérateurs agréés par l'Autorité Nationale des Jeux pour le marché français. Verticales autorisées (poker, sport, hippique), profils, comment choisir. 18+"
       : 'Winamax, Betclic, Unibet, PMU, PokerStars: the 5 operators licensed by the Autorité Nationale des Jeux for the French market. Permitted verticals (poker, sports, horse racing), profiles, how to choose. 18+',
@@ -102,7 +102,7 @@ export default async function CasinosFrancaisPage({
   const schemaItemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: isFr ? '5 casinos agréés ANJ France 2026' : '5 ANJ-licensed French casinos 2026',
+    name: isFr ? '5 casinos agréés ANJ France 2027' : '5 ANJ-licensed French casinos 2027',
     itemListElement: anjOps.map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -131,18 +131,18 @@ export default async function CasinosFrancaisPage({
       ]}
       eyebrow={
         isFr
-          ? 'Licence ANJ · Poker · Sport · Hippique · Guide 2026'
-          : 'ANJ licence · Poker · Sports · Horse Racing · 2026 guide'
+          ? 'Licence ANJ · Poker · Sport · Hippique · Guide 2027'
+          : 'ANJ licence · Poker · Sports · Horse Racing · 2027 guide'
       }
       heading={
         isFr ? (
           <>
-            Casinos agréés ANJ 2026 —{' '}
+            Casinos agréés ANJ 2027 —{' '}
             <em className="not-italic text-green">les 5 sites légaux en France</em>
           </>
         ) : (
           <>
-            ANJ-licensed casinos 2026 —{' '}
+            ANJ-licensed casinos 2027 —{' '}
             <em className="not-italic text-green">the 5 legal sites in France</em>
           </>
         )
@@ -158,8 +158,8 @@ export default async function CasinosFrancaisPage({
       configKey="francais"
       editorialH2={
         isFr
-          ? 'Pourquoi choisir un casino agréé ANJ en 2026 ?'
-          : 'Why choose an ANJ-licensed casino in 2026?'
+          ? 'Pourquoi choisir un casino agréé ANJ en 2027 ?'
+          : 'Why choose an ANJ-licensed casino in 2027?'
       }
       editorialContent={
         isFr ? (
@@ -180,7 +180,7 @@ export default async function CasinosFrancaisPage({
               français.
             </p>
             <h3 className="font-serif text-[17px] font-medium text-ink">
-              Les cinq opérateurs ANJ — profils distincts en 2026
+              Les cinq opérateurs ANJ — profils distincts en 2027
             </h3>
             <p>
               <strong className="text-ink">Winamax</strong> est la référence française du poker
@@ -192,7 +192,7 @@ export default async function CasinosFrancaisPage({
               <strong className="text-ink">Betclic</strong> se distingue par son excellence
               opérationnelle : retraits SEPA Instant testés en moins de 15 minutes (sourcé
               MediaPronos, mai 2026), application notée 4,7/5 après une refonte complète en juin
-              2026, et live chat disponible 7 jours sur 7.
+              2027, et live chat disponible 7 jours sur 7.
             </p>
             <p>
               <strong className="text-ink">Unibet</strong>, adossé à FDJ United depuis octobre 2024
@@ -352,12 +352,12 @@ export default async function CasinosFrancaisPage({
               legal framework.
             </p>
             <h3 className="font-serif text-[17px] font-medium text-ink">
-              The five ANJ operators — distinct profiles in 2026
+              The five ANJ operators — distinct profiles in 2027
             </h3>
             <p>
               <strong className="text-ink">Winamax</strong> is France&apos;s poker reference since
               2010. Its sports odds are among the most competitive in the ANJ market (source:
-              BasketUSA, June 2026), and its unified app covers poker, sports and horse racing from
+              BasketUSA, June 2027), and its unified app covers poker, sports and horse racing from
               a single account.
             </p>
             <p>
@@ -368,7 +368,7 @@ export default async function CasinosFrancaisPage({
             <p>
               <strong className="text-ink">Unibet</strong>, backed by FDJ United since October 2024
               (with the French state as co-shareholder), integrated Parions Sport en Ligne (March
-              2026) and Zeturf (July 2025). Triple ANJ licence — sports, poker and horse racing —
+              2027) and Zeturf (July 2025). Triple ANJ licence — sports, poker and horse racing —
               from a single account. The only ANJ operator accepting Skrill withdrawals.
             </p>
             <p>

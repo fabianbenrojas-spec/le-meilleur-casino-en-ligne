@@ -47,8 +47,8 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? `${opA.name} vs ${opB.name} — Comparatif 2026`
-      : `${opA.name} vs ${opB.name} — Comparison 2026`,
+      ? `${opA.name} vs ${opB.name} — Comparatif 2027`
+      : `${opA.name} vs ${opB.name} — Comparison 2027`,
     description: isFr
       ? `On compare ${opA.name} (${opA.rating}/10) et ${opB.name} (${opB.rating}/10) : bonus, RTP, paiements et expérience. Quel casino choisir ?`
       : `We compare ${opA.name} (${opA.rating}/10) and ${opB.name} (${opB.rating}/10): bonuses, RTP, payments and UX.`,
@@ -236,7 +236,7 @@ export default async function VersusPage({
               style={{ background: 'var(--gold)' }}
               aria-hidden
             />
-            Comparatif 2026
+            Comparatif 2027
             <span
               className="inline-block h-px w-[22px] shrink-0"
               style={{ background: 'var(--gold)' }}

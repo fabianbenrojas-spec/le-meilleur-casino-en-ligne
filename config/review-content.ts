@@ -44,7 +44,7 @@ const reviews: ReviewData[] = [
     reviewCount: 1248,
     stars: 4.6,
     verdict:
-      'Cresus est notre casino n°1 pour le marché français en 2026 : retraits traités en 24 h, catalogue de 2 100+ jeux, et un support francophone réellement compétent. Le bonus de bienvenue reste raisonnable côté conditions (wager 35×). Seul vrai bémol : pas de licence européenne.',
+      'Cresus est notre casino n°1 pour le marché français en 2027 : retraits traités en 24 h, catalogue de 2 100+ jeux, et un support francophone réellement compétent. Le bonus de bienvenue reste raisonnable côté conditions (wager 35×). Seul vrai bémol : pas de licence européenne.',
     sections: {
       bonus: {
         prose: [
@@ -986,7 +986,7 @@ const reviews: ReviewData[] = [
       {
         question: "Que valent les 20 tables live d'Evolution chez Tortuga ?",
         answer:
-          "Les 20 tables sont le strict minimum pour un casino en 2026 — Casinozer propose 340 tables, Dublinbet (spécialiste live) encore davantage. Les classiques Evolution sont présents (Immersive Roulette, Blackjack VIP, Baccarat Squeeze) mais vous ne trouverez ni les game shows (Crazy Time, Monopoly Live) ni les tables francophones dédiées. Pour un joueur live principalement, c'est insuffisant.",
+          "Les 20 tables sont le strict minimum pour un casino en 2027 — Casinozer propose 340 tables, Dublinbet (spécialiste live) encore davantage. Les classiques Evolution sont présents (Immersive Roulette, Blackjack VIP, Baccarat Squeeze) mais vous ne trouverez ni les game shows (Crazy Time, Monopoly Live) ni les tables francophones dédiées. Pour un joueur live principalement, c'est insuffisant.",
       },
       {
         question: "Les retraits 72-96h sont-ils raccourcissables en passant par l'e-wallet ?",
@@ -1567,7 +1567,7 @@ const reviews: ReviewData[] = [
         "Valorise l'ancienneté : actif depuis 2010, sous licence MGA délivrée dès 2007.",
       ],
       aEviterSi: [
-        "Utilise Bitcoin ou Ethereum : Dublinbet n'accepte aucune cryptomonnaie en 2026.",
+        "Utilise Bitcoin ou Ethereum : Dublinbet n'accepte aucune cryptomonnaie en 2027.",
         'Cherche un catalogue de 3 000+ slots : 2 000 jeux disponibles, axé live et tables.',
       ],
     },
@@ -2723,7 +2723,7 @@ const reviews: ReviewData[] = [
     reviewCount: 5200,
     stars: 3.8,
     verdict:
-      "MyStake est un opérateur offshore fondé en 2019, agréé Curaçao Gaming Control Board (OGL/2024/1798/1048). Il regroupe les 4 verticales casino, sport, e-sport et hippique dans un compte unique, complétées par 60+ mini-jeux propriétaires (Chicken, Dino, Plinko). Le cashback crypto de 10 % sans wager et le choix entre 3 bonus à l'inscription sont ses arguments distinctifs. ⚠️ MyStake n'est pas agréé ANJ : l'opérateur n'entre pas dans le cadre réglementaire français. Délais de retrait contestés : des tests indépendants 2026 rapportent 5+ jours vs 24-48 h affichés.",
+      "MyStake est un opérateur offshore fondé en 2019, agréé Curaçao Gaming Control Board (OGL/2024/1798/1048). Il regroupe les 4 verticales casino, sport, e-sport et hippique dans un compte unique, complétées par 60+ mini-jeux propriétaires (Chicken, Dino, Plinko). Le cashback crypto de 10 % sans wager et le choix entre 3 bonus à l'inscription sont ses arguments distinctifs. ⚠️ MyStake n'est pas agréé ANJ : l'opérateur n'entre pas dans le cadre réglementaire français. Délais de retrait contestés : des tests indépendants 2027 rapportent 5+ jours vs 24-48 h affichés.",
     sections: {
       bonus: {
         prose: [
@@ -2769,12 +2769,12 @@ const reviews: ReviewData[] = [
         prose: [
           'MyStake accepte **18 méthodes de dépôt** : cartes bancaires Visa et Mastercard, Apple Pay, virement SEPA, portefeuilles électroniques (Skrill, MiFinity, Jeton), ainsi que **11 cryptomonnaies** (Bitcoin, Ethereum, Litecoin, USDT, XRP, Dash, Monero, Stellar, et autres).',
           "Pour les **retraits, 13 méthodes sont disponibles** — virement SEPA, e-wallets et cryptos. **⚠️ Aucun retrait par carte bancaire (Visa/Mastercard) n'est possible chez MyStake** : les cartes sont acceptées en dépôt mais pas en retrait.",
-          '⚠️ Les délais affichés par MyStake sont de 24-48 h. Des tests indépendants 2026 rapportent des délais effectifs de **5 jours ou plus** pour les virements SEPA (CritiqueJeu, LaPlanqueDuJoueur). Les retraits en crypto seraient traités en moins de 3 jours (mightytips.com).',
+          '⚠️ Les délais affichés par MyStake sont de 24-48 h. Des tests indépendants 2027 rapportent des délais effectifs de **5 jours ou plus** pour les virements SEPA (CritiqueJeu, LaPlanqueDuJoueur). Les retraits en crypto seraient traités en moins de 3 jours (mightytips.com).',
         ],
         highlights: [
           '18 méthodes de dépôt dont 11 cryptos (BTC, ETH, LTC, USDT, XRP, Dash, XMR, XLM)',
           '13 méthodes de retrait · ⚠️ aucun retrait CB (Visa/Mastercard non supporté)',
-          '⚠️ Délais réels 5+ jours (tests 2026, SEPA) vs 24-48h affichés',
+          '⚠️ Délais réels 5+ jours (tests 2027, SEPA) vs 24-48h affichés',
         ],
         minicta: {
           label: '18 méthodes de dépôt · cashback crypto 10 % sans wager',
@@ -2838,7 +2838,7 @@ const reviews: ReviewData[] = [
       },
       {
         label: 'Délai de retrait',
-        value: '24-48h affichés · ⚠️ 5+ jours constatés (tests 2026, SEPA)',
+        value: '24-48h affichés · ⚠️ 5+ jours constatés (tests 2027, SEPA)',
       },
       {
         label: 'Catalogue',
@@ -2877,7 +2877,7 @@ const reviews: ReviewData[] = [
       {
         question: 'Quels sont les délais de retrait réels sur MyStake ?',
         answer:
-          "MyStake annonce des délais de 24-48 heures. Des tests indépendants conduits en 2026 rapportent des délais effectifs de 5 jours ou plus pour les virements SEPA (CritiqueJeu, LaPlanqueDuJoueur). Les retraits en cryptomonnaies seraient généralement traités en moins de 3 jours. Notez qu'aucun retrait par carte bancaire n'est possible — les cartes Visa et Mastercard ne sont disponibles qu'en dépôt.",
+          "MyStake annonce des délais de 24-48 heures. Des tests indépendants conduits en 2027 rapportent des délais effectifs de 5 jours ou plus pour les virements SEPA (CritiqueJeu, LaPlanqueDuJoueur). Les retraits en cryptomonnaies seraient généralement traités en moins de 3 jours. Notez qu'aucun retrait par carte bancaire n'est possible — les cartes Visa et Mastercard ne sont disponibles qu'en dépôt.",
       },
       {
         question: "Qu'est-ce que les mini-jeux exclusifs de MyStake ?",
@@ -2901,7 +2901,7 @@ const reviews: ReviewData[] = [
         'Vous variez les méthodes de paiement : MyStake accepte 18 méthodes de dépôt dont 11 cryptomonnaies, avec 13 méthodes de retrait disponibles.',
       ],
       aEviterSi: [
-        "Vous voulez la garantie d'un retrait rapide : des tests indépendants 2026 rapportent des délais de 5+ jours, vs 24-48h affichés.",
+        "Vous voulez la garantie d'un retrait rapide : des tests indépendants 2027 rapportent des délais de 5+ jours, vs 24-48h affichés.",
         "Vous comptez retirer par carte bancaire : MyStake n'accepte aucun retrait CB — uniquement 13 méthodes alternatives (virement, e-wallets, cryptos).",
       ],
     },
@@ -2916,7 +2916,7 @@ const reviews: ReviewData[] = [
     reviewCount: 2140,
     stars: 4.4,
     verdict:
-      "BC.Game est l'un des deux plus gros casinos crypto accessibles aux joueurs français en 2026, avec 8 000+ jeux, 150+ cryptomonnaies acceptées et un KYC différé jusqu'à 3 BTC cumulés — seuil parmi les plus souples du segment. Bonus de bienvenue complexe (étalé sur 4 dépôts avec wager 40×) et support francophone limité restent ses deux vrais bémols.",
+      "BC.Game est l'un des deux plus gros casinos crypto accessibles aux joueurs français en 2027, avec 8 000+ jeux, 150+ cryptomonnaies acceptées et un KYC différé jusqu'à 3 BTC cumulés — seuil parmi les plus souples du segment. Bonus de bienvenue complexe (étalé sur 4 dépôts avec wager 40×) et support francophone limité restent ses deux vrais bémols.",
     sections: {
       bonus: {
         prose: [

@@ -121,7 +121,7 @@ export default async function GuidesHubPage({ params }: { params: Promise<{ loca
       <section className="pb-2 pt-10" data-page-type="guides_index" data-locale={locale}>
         <div className="mx-auto max-w-site px-[18px] md:px-8">
           <div className="mb-[14px] inline-flex items-center gap-[9px] font-mono text-[11.5px] uppercase tracking-[0.14em] text-green before:h-px before:w-[22px] before:bg-gold before:content-['']">
-            {isFr ? 'Guides essentiels · 2026' : 'Essential guides · 2026'}
+            {isFr ? 'Guides essentiels · 2027' : 'Essential guides · 2027'}
           </div>
           <h1 className="mb-[14px] font-serif text-[clamp(30px,4.2vw,46px)] font-medium leading-[1.05] tracking-[-0.02em] text-ink">
             {isFr ? (
@@ -193,7 +193,7 @@ export default async function GuidesHubPage({ params }: { params: Promise<{ loca
                 </div>
                 <h2 className="mb-[10px] font-serif text-[clamp(20px,2.5vw,26px)] font-semibold leading-[1.18] text-ink group-hover:text-green">
                   {isFr ? 'Choisir son bonus casino' : 'Choosing your casino bonus'} — le guide
-                  complet 2026
+                  complet 2027
                 </h2>
                 <p className="mb-[16px] text-[14.5px] leading-[1.58] text-ink-2">
                   {isFr
@@ -337,7 +337,7 @@ export default async function GuidesHubPage({ params }: { params: Promise<{ loca
                   Top 10
                 </div>
                 <h3 className="mb-[8px] font-serif text-[20px] font-semibold leading-[1.2] text-ink">
-                  {isFr ? 'Meilleurs casinos 2026' : 'Best casinos 2026'}
+                  {isFr ? 'Meilleurs casinos 2027' : 'Best casinos 2027'}
                 </h3>
                 <p className="mb-[16px] text-[13.5px] leading-[1.55] text-ink-2">
                   {isFr

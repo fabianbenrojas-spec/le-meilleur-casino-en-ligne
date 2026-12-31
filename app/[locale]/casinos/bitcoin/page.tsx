@@ -17,11 +17,11 @@ export async function generateMetadata({
   const isFr = locale === 'fr'
   return {
     title: isFr
-      ? 'Meilleurs Casinos Bitcoin & Crypto en ligne France 2026'
-      : 'Best Bitcoin & Crypto Online Casinos France 2026',
+      ? 'Meilleurs Casinos Bitcoin & Crypto en ligne France 2027'
+      : 'Best Bitcoin & Crypto Online Casinos France 2027',
     description: isFr
-      ? "Comparatif des meilleurs casinos Bitcoin et crypto en France 2026 : BTC, ETH, USDT, SOL. Retraits instantanés, RTP élevé, testés à l'argent réel. 18+"
-      : 'Best Bitcoin and crypto online casinos in France 2026: BTC, ETH, USDT, SOL. Instant withdrawals, high RTP, real-money tested. 18+',
+      ? "Comparatif des meilleurs casinos Bitcoin et crypto en France 2027 : BTC, ETH, USDT, SOL. Retraits instantanés, RTP élevé, testés à l'argent réel. 18+"
+      : 'Best Bitcoin and crypto online casinos in France 2027: BTC, ETH, USDT, SOL. Instant withdrawals, high RTP, real-money tested. 18+',
     alternates: { languages: buildHreflang('/casinos/bitcoin/') },
   }
 }
@@ -110,8 +110,8 @@ export default async function CasinosBitcoinPage({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: isFr
-      ? 'Meilleurs casinos Bitcoin & Crypto France 2026'
-      : 'Best Bitcoin & Crypto Casinos France 2026',
+      ? 'Meilleurs casinos Bitcoin & Crypto France 2027'
+      : 'Best Bitcoin & Crypto Casinos France 2027',
     itemListElement: cryptoCasinos.slice(0, 10).map((op, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -140,8 +140,8 @@ export default async function CasinosBitcoinPage({
       ]}
       eyebrow={
         isFr
-          ? `${cryptoCasinos.length} casinos testés · BTC · ETH · USDT · 2026`
-          : `${cryptoCasinos.length} tested casinos · BTC · ETH · USDT · 2026`
+          ? `${cryptoCasinos.length} casinos testés · BTC · ETH · USDT · 2027`
+          : `${cryptoCasinos.length} tested casinos · BTC · ETH · USDT · 2027`
       }
       heading={
         isFr ? (
@@ -165,8 +165,8 @@ export default async function CasinosBitcoinPage({
       configKey="bitcoin"
       editorialH2={
         isFr
-          ? 'Pourquoi jouer dans un casino Bitcoin en 2026 ?'
-          : 'Why play at a Bitcoin casino in 2026?'
+          ? 'Pourquoi jouer dans un casino Bitcoin en 2027 ?'
+          : 'Why play at a Bitcoin casino in 2027?'
       }
       editorialContent={
         <div className="space-y-4 text-[15.5px] leading-[1.7] text-ink-2">
