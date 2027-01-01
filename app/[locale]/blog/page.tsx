@@ -63,6 +63,19 @@ const articles = [
     excerptEn:
       'Bitcoin, USDT, Ethereum: crypto withdrawals often offer the fastest processing times — but beware of network fees and KYC requirements.',
   },
+  {
+    slug: 'stats-anj-2027',
+    category: 'Statistiques',
+    categoryEn: 'Statistics',
+    date: '2027-01-01',
+    readTime: '8 min',
+    title: "Statistiques ANJ 2026 : le marché français des jeux d'argent en ligne en chiffres",
+    titleEn: 'ANJ 2026 Statistics: the French online gambling market in figures',
+    excerpt:
+      'Produit brut des jeux, comptes joueurs actifs, parts de marché des opérateurs, profil démographique : les données ANJ publiques décryptées avec sources vérifiables.',
+    excerptEn:
+      'Gross gaming revenue, active player accounts, operator market share, demographic profile: public ANJ data decoded with verifiable sources.',
+  },
 ]
 
 export default async function BlogListingPage({ params }: { params: Promise<{ locale: Locale }> }) {
