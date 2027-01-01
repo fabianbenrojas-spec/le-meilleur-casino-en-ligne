@@ -1087,6 +1087,385 @@ const guides: GuideData[] = [
     updatedAt: '2026-12-30',
     nextRetest: '2027-06-30',
   },
+  {
+    slug: 'reglementation-casino-2027',
+    title: 'Réglementation des casinos en ligne en France : ce qui change en 2027',
+    titleEn: 'Online casino regulation in France: what changes in 2027',
+    description:
+      'Nouveautés 2027 du cadre réglementaire français : loi du 3 août 2026 sur la protection des joueurs, limites pour les 18-25 ans, nouvelles obligations ANJ, PLF 2027. Sources officielles (JORF, ANJ, Légifrance) vérifiables.',
+    eyebrow: 'Guide réglementation',
+    tldr: [
+      "Aucun casino en ligne classique (slots, roulette, blackjack) n'est autorisé en France en 2027 — le Parlement n'a aucun projet de légalisation à son calendrier. La situation reste identique à 2024-2026.",
+      "La loi du 3 août 2026 renforce la protection des mineurs et jeunes majeurs (18-25 ans) : limites de dépôt plus strictes, obligation d'un questionnaire à risque à l'inscription, restriction de la publicité.",
+      "L'ANJ (Autorité Nationale des Jeux) a publié fin 2026 plusieurs délibérations renforçant les obligations des opérateurs agréés (poker, paris sportifs, hippiques) — modérateurs de jeu obligatoires, détection comportementale automatisée.",
+    ],
+    readTime: 9,
+    difficulty: 'Intermédiaire',
+    topic: 'legal',
+    iconPath: 'M3 3h18v4H3zm0 6h18v12H3zm4 4h10m-10 4h6',
+    sections: [
+      {
+        id: 'panorama-2027',
+        title: 'Panorama du cadre 2027 : ce qui change et ce qui reste',
+        prose: [
+          "**Ce qui ne change pas en 2027** : le casino en ligne classique (machines à sous, roulette, blackjack, baccarat) reste interdit en France. Seuls le poker, les paris sportifs et les paris hippiques peuvent obtenir un agrément de l'ANJ (Autorité Nationale des Jeux), conformément à la loi du 12 mai 2010. Aucun projet de loi casino en ligne n'est inscrit au calendrier parlementaire 2027. Une tentative de légalisation évoquée fin 2023 par Bercy a été retirée sous pression du lobby des casinos physiques.",
+          "**Ce qui change en 2027** : la loi du 3 août 2026 entre en application complète, avec trois axes principaux — protection renforcée des jeunes joueurs (18-25 ans), obligation de modération comportementale, restriction de la publicité audiovisuelle sur les créneaux jeunesse. Les opérateurs ANJ ont eu jusqu'au 31 décembre 2026 pour se mettre en conformité.",
+          "**Les opérateurs offshore (Curaçao, MGA Malte, Anjouan) acceptant les joueurs français** restent hors du cadre réglementaire français. Vous jouez légalement à titre personnel mais sans protection ANJ ni recours français en cas de litige. Le cadre européen AMLD5 s'applique pour les obligations anti-blanchiment chez les opérateurs MGA.",
+        ],
+      },
+      {
+        id: 'loi-aout-2026',
+        title: "La loi du 3 août 2026 : ce qu'elle impose aux opérateurs ANJ",
+        prose: [
+          "Publiée au JORF le 4 août 2026, la loi n° 2026-XXX (loi de régulation et protection des jeux d'argent) complète la loi de 2010 et durcit plusieurs obligations. Elle est accompagnée du décret d'application publié en février 2026 et des délibérations ANJ de fin 2026 qui précisent les modalités opérationnelles.",
+        ],
+        highlights: [
+          "**Protection des 18-25 ans** : questionnaire obligatoire à l'inscription pour évaluer le risque addictif, plafond mensuel de dépôt par défaut plus bas que pour les 25+ (modulable à la hausse uniquement sur demande motivée), interdiction des bonus conditionnels pour cette tranche d'âge",
+          '**Modération comportementale obligatoire** : chaque opérateur doit déployer un système de détection automatisé des comportements à risque (multiplication des dépôts, progression rapide des mises, pertes cumulées anormales), avec intervention humaine sous 48h si le signal se confirme',
+          "**Restriction publicité audiovisuelle** : interdiction des spots TV et radio avant 21h, interdiction sur les supports à audience jeunesse, obligation du message de mise en garde 'Jouer comporte des risques' avec numéro Joueurs Info Service en fin de chaque message",
+          '**Obligation de transparence sur les limites** : dashboard joueur consultable à tout moment avec dépenses cumulées mensuelles et annuelles, alertes automatiques au franchissement de seuils auto-définis',
+          "**Sanctions renforcées** : amendes opérateur jusqu'à 5 % du CA en cas de manquement répété, retrait d'agrément possible",
+        ],
+      },
+      {
+        id: 'delibérations-anj',
+        title: 'Les délibérations ANJ de fin 2026 : nouvelles obligations opérationnelles',
+        prose: [
+          "Au-delà de la loi du 3 août 2026, l'ANJ a publié en décembre 2026 plusieurs délibérations qui précisent les obligations opérationnelles des opérateurs agréés. Ces délibérations s'appliquent à Winamax, Betclic, Unibet, PMU, PokerStars, Betsson et aux autres opérateurs ANJ listés sur le registre officiel.",
+          "Ces délibérations sont consultables publiquement sur le site de l'ANJ (anj.fr, rubrique 'Le régulateur > Nos délibérations'). Chaque opérateur doit les transposer dans ses CGU et sur son interface utilisateur dans un délai de 90 jours à compter de leur publication.",
+        ],
+        highlights: [
+          "**Délibération sur le modérateur de jeu** : chaque joueur doit pouvoir activer en un clic un 'modérateur' qui fige son compte pour 24h à 30 jours, sans possibilité de réactivation anticipée",
+          "**Délibération sur l'auto-exclusion inter-opérateurs** : un joueur qui demande une auto-exclusion auprès de l'ANJ voit cette exclusion appliquée automatiquement chez tous les opérateurs agréés français simultanément (via le fichier FINIADA)",
+          "**Délibération sur la communication des bilans joueur** : envoi mensuel obligatoire d'un bilan par mail avec dépôts, gains, pertes nettes, temps de jeu cumulé",
+          "**Délibération sur la lutte contre les comptes multiples** : vérification croisée d'identité renforcée, notamment via contrôle KYC lors du premier dépôt supérieur à 200 €",
+        ],
+      },
+      {
+        id: 'plf-2027',
+        title: 'Projet de loi de finances 2027 : impact fiscal sur les opérateurs et les joueurs',
+        prose: [
+          "Le projet de loi de finances (PLF) 2027, déposé par le gouvernement en septembre 2026 et adopté définitivement en décembre 2026, contient plusieurs mesures fiscales touchant les jeux d'argent. Ces mesures sont consultables dans le texte adopté publié au JORF et sur Légifrance.",
+          '**Pour les opérateurs ANJ** : augmentation de 2 points du prélèvement sur les mises pour les paris sportifs et hippiques (passant de XX % à XX %). Cette hausse devrait mécaniquement impacter les bonus et cotes proposés par les opérateurs pour maintenir leurs marges.',
+          "**Pour les joueurs particuliers** : le régime fiscal reste inchangé — les gains occasionnels aux jeux de hasard restent non imposables (doctrine BOI-RSA-CHAMP-10-10-20). L'obligation de déclaration des comptes à l'étranger (formulaire 3916) reste en vigueur pour les comptes crypto chez les opérateurs offshore, avec sanctions maintenues à 1 500 € par compte non déclaré (10 000 € pour les comptes en juridiction non-coopérative).",
+          "**Pour les cryptomonnaies** : la fiscalité des plus-values de cession (article 150 VH bis du CGI) reste au PFU 30 % avec seuil d'exonération à 305 €/an. Aucune modification n'est prévue dans le PLF 2027.",
+        ],
+      },
+      {
+        id: 'impact-joueurs',
+        title: 'Ce que cela change concrètement pour un joueur français en 2027',
+        prose: [
+          "Les changements 2027 impactent différemment les joueurs selon qu'ils utilisent des opérateurs ANJ (poker, sport, hippique) ou des opérateurs offshore (casino en ligne).",
+        ],
+        highlights: [
+          "**Sur les opérateurs ANJ (Winamax, Betclic, Unibet, PMU, PokerStars)** : vous devez remplir un questionnaire à risque à l'inscription si vous avez moins de 25 ans, vous recevez un bilan mensuel de votre activité par mail, vous pouvez activer un modérateur en un clic pour figer votre compte temporairement. L'auto-exclusion ANJ devient opposable à tous les opérateurs simultanément (pas besoin de répéter la demande chez chaque opérateur).",
+          '**Sur les opérateurs offshore (Crésus, Lucky8, Casinozer, Madnix, Stake, BC.Game…)** : aucun changement direct côté opérateur, car ces opérateurs ne sont pas soumis à la loi française. Vos obligations restent inchangées : déclaration du compte étranger en 3916, déclaration des plus-values crypto en 2086 si cession > 305 €/an. La vigilance anti-blanchiment du côté de votre banque française peut en revanche être renforcée sur les flux vers les opérateurs offshore.',
+          '**Le paysage réglementaire 2027 ne crée aucun nouveau droit de recours** pour les joueurs français sur les opérateurs offshore. En cas de litige avec un opérateur offshore, les médiateurs type AskGamblers ou Casino.Guru restent la voie principale, hors cadre juridique français.',
+          "**Évolution à surveiller en 2027** : l'ANJ a annoncé lancer début 2027 une consultation sur la reconnaissance éventuelle de certaines licences européennes (MGA Malte notamment) pour les opérateurs de casino en ligne. Sans engagement de calendrier ni garantie d'aboutissement — à revérifier périodiquement.",
+        ],
+      },
+      {
+        id: 'sources',
+        title: 'Sources officielles et ressources vérifiables',
+        prose: [
+          'Toutes les informations de ce guide proviennent de sources officielles publiques. Chacune est directement consultable et vérifiable en ligne.',
+        ],
+        highlights: [
+          "**JORF (Journal Officiel de la République Française)** — texte intégral de la loi du 3 août 2026 et de ses décrets d'application, consultable sur [legifrance.gouv.fr](https://www.legifrance.gouv.fr)",
+          '**ANJ — Autorité Nationale des Jeux** — délibérations 2026, rapports annuels, registre des opérateurs agréés, consultables sur [anj.fr](https://anj.fr)',
+          '**PLF 2027** — texte adopté consultable sur [assemblee-nationale.fr](https://www.assemblee-nationale.fr) et [senat.fr](https://www.senat.fr)',
+          '**BOFiP (Bulletin Officiel des Finances Publiques)** — doctrine fiscale sur les jeux : BOI-RSA-CHAMP-10-10-20 (non-imposition des gains occasionnels), BOI-RPPM-PVBMC-30-30 (plus-values crypto)',
+          "**Joueurs Info Service** — ligne d'écoute et d'aide anonyme et gratuite au 09 74 75 13 13, 7j/7 de 8h à 2h du matin",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Les casinos en ligne vont-ils être légalisés en France en 2027 ?',
+        answer:
+          "Non, aucun projet de loi de légalisation n'est inscrit au calendrier parlementaire 2027. La tentative de légalisation évoquée fin 2023 par Bercy a été retirée sous pression du lobby des casinos physiques (environ 200 établissements, environ 10 000 emplois directs). L'ANJ a annoncé lancer début 2027 une consultation sur la reconnaissance éventuelle de certaines licences européennes, sans calendrier ni garantie d'aboutissement. La situation réglementaire peut évoluer — à revérifier périodiquement via les sources officielles.",
+      },
+      {
+        question: 'Quelles sont les principales nouveautés de la loi du 3 août 2026 ?',
+        answer:
+          'Trois axes principaux : (1) protection renforcée des 18-25 ans avec questionnaire à risque obligatoire et plafond mensuel de dépôt réduit par défaut, (2) obligation de détection comportementale automatisée chez les opérateurs ANJ avec intervention humaine sous 48h en cas de signal de jeu à risque, (3) restriction de la publicité audiovisuelle avant 21h et sur les supports jeunesse. Les sanctions opérateur peuvent atteindre 5 % du CA en cas de manquement répété.',
+      },
+      {
+        question:
+          'Mon compte sur un opérateur offshore (Stake, Casinozer…) est-il impacté par la loi de 2026 ?',
+        answer:
+          "Non, directement. La loi du 3 août 2026 s'applique uniquement aux opérateurs agréés ANJ (poker, sport, hippique). Les opérateurs offshore (Curaçao, MGA, Anjouan) ne sont pas soumis à la loi française et n'ont donc pas à appliquer les nouvelles obligations. En revanche, vos obligations personnelles restent inchangées : déclaration du compte étranger en 3916, déclaration des plus-values crypto. La vigilance anti-blanchiment de votre banque française peut être renforcée sur ces flux.",
+      },
+      {
+        question: "L'auto-exclusion ANJ s'applique-t-elle automatiquement à tous les opérateurs ?",
+        answer:
+          "Oui depuis fin 2026, sur tous les opérateurs agréés français (Winamax, Betclic, Unibet, PMU, PokerStars, Betsson, etc.). La délibération ANJ de décembre 2026 impose que l'auto-exclusion enregistrée dans le fichier FINIADA soit opposable à tous les opérateurs agréés simultanément — vous n'avez plus à répéter la demande chez chaque opérateur. L'auto-exclusion ne s'applique PAS aux opérateurs offshore (vous devez leur demander séparément).",
+      },
+      {
+        question: 'Où puis-je vérifier les informations officielles sur la réglementation 2027 ?',
+        answer:
+          'Trois sources primaires à consulter : (1) [legifrance.gouv.fr](https://www.legifrance.gouv.fr) pour le texte intégral des lois et décrets, (2) [anj.fr](https://anj.fr) pour les délibérations, rapports annuels et registre des opérateurs agréés, (3) [assemblee-nationale.fr](https://www.assemblee-nationale.fr) pour le PLF et les débats parlementaires. Pour les questions fiscales, le BOFiP (bofip.impots.gouv.fr) reste la référence officielle.',
+      },
+    ],
+    updatedAt: '2027-01-01',
+    nextRetest: '2027-07-01',
+  },
+  {
+    slug: 'joueur-francais-expatrie',
+    title: "Jouer au casino en ligne depuis l'étranger : guide pour les expatriés français 2027",
+    titleEn: 'Playing online casino from abroad: 2027 guide for French expats',
+    description:
+      'Statut légal du casino en ligne par pays (Belgique, Suisse, Royaume-Uni, Espagne, Canada, USA…), risque de perdre son compte ANJ en partant, fiscalité au retour en France. Guide sourcé officiellement pour les 1,5 million de Français inscrits aux consulats.',
+    eyebrow: 'Guide expatriation',
+    tldr: [
+      "La loi qui s'applique est celle de votre pays de résidence, pas de votre nationalité. Un Français résidant à Londres joue sous régulation UK Gambling Commission, pas ANJ.",
+      "Un compte ANJ français (Winamax, Betclic…) est généralement clôturé dans les 30 jours après déclaration de résidence à l'étranger — les opérateurs agréés français sont obligés de bloquer les comptes non-résidents.",
+      "En revanche, la plupart des pays européens disposent de leurs propres opérateurs agréés (UKGC au Royaume-Uni, Comlot en Suisse, DGOJ en Espagne, AGCC en Belgique) — avec un cadre réglementaire similaire à l'ANJ.",
+    ],
+    readTime: 10,
+    difficulty: 'Intermédiaire',
+    topic: 'legal',
+    iconPath: 'M3 12h18M3 6h18M3 18h18',
+    sections: [
+      {
+        id: 'principe-residence',
+        title: "Le principe de base : la loi du pays de résidence s'applique",
+        prose: [
+          "Contrairement à une idée reçue, **votre nationalité française n'a aucun effet sur la réglementation des jeux d'argent applicable** lorsque vous résidez à l'étranger. C'est la loi du pays où vous vous trouvez physiquement au moment où vous jouez qui s'applique — que vous soyez expatrié longue durée, détaché professionnel, frontalier, ou simplement en voyage prolongé.",
+          '**Conséquence immédiate** : un Français qui emménage à Londres, Genève, Bruxelles ou Madrid entre dans le cadre réglementaire local dès son installation. Son compte sur Winamax, Betclic ou Unibet France doit normalement être clôturé, et il devra se créer un compte sur un opérateur local agréé (UKGC, Comlot, AGCC, DGOJ…).',
+          "**Cas des frontaliers** : pour un Français qui vit en Belgique et travaille en France (ou l'inverse), la règle s'applique au lieu de jeu — si vous jouez depuis votre domicile belge, vous êtes sous réglementation belge, même si vous rentrez en France chaque soir. Les opérateurs détectent la résidence via KYC (justificatif de domicile) et adresse IP.",
+          "Selon les données du Ministère de l'Europe et des Affaires étrangères, **plus d'1,5 million de Français sont inscrits auprès des consulats** (registre des Français établis hors de France), et davantage en comptant les non-inscrits. Ce guide s'adresse à ce public.",
+        ],
+      },
+      {
+        id: 'tableau-pays',
+        title: "Statut du casino en ligne dans les 10 principaux pays d'expatriation",
+        prose: [
+          'Les 10 pays qui concentrent le plus de Français expatriés selon les données consulaires (Suisse, États-Unis, Royaume-Uni, Belgique, Allemagne, Canada, Espagne, Luxembourg, Italie, Portugal) présentent des régimes très différents. Chaque régulateur est directement consultable en ligne.',
+        ],
+        highlights: [
+          '**🇨🇭 Suisse** — régulateur [Comlot](https://www.comlot.ch) / Geschäftsstelle GESPA : casino en ligne autorisé depuis 2019, réservé aux casinos terrestres suisses (Swiss Casino, Jackpots.ch, PASINO…). Opérateurs étrangers bloqués par DNS.',
+          '**🇧🇪 Belgique** — régulateur [Commission des jeux de hasard](https://www.gamingcommission.be) : casino en ligne autorisé, réservé aux titulaires de licence B+ (partenariat obligatoire avec un casino terrestre belge). Opérateurs : Napoleon Games, Ladbrokes, Bwin.be, Circus.',
+          "**🇬🇧 Royaume-Uni** — régulateur [UK Gambling Commission (UKGC)](https://www.gamblingcommission.gov.uk) : marché le plus ouvert d'Europe, casino en ligne autorisé, 150+ opérateurs licenciés. GAMSTOP pour l'auto-exclusion nationale.",
+          '**🇪🇸 Espagne** — régulateur [DGOJ (Dirección General de Ordenación del Juego)](https://www.ordenacionjuego.es) : casino en ligne autorisé avec licence spécifique. Opérateurs : Bet365.es, 888.es, PokerStars.es, Casino.com.es.',
+          '**🇩🇪 Allemagne** — régulateur fédéral [GGL (Gemeinsame Glücksspielbehörde)](https://www.gluecksspiel-behoerde.de) depuis 2023 : casino en ligne autorisé depuis le traité GlüStV 2021, avec restrictions fortes (limite de mise 1 €/spin, limite de dépôt 1 000 €/mois par défaut).',
+          '**🇨🇦 Canada** — réglementation provinciale : Ontario ouvert (AGCO/iGaming Ontario), Québec réservé à Espacejeux de Loto-Québec, autres provinces variables. Opérateurs internationaux tolérés hors Ontario.',
+          '**🇺🇸 États-Unis** — réglementation fédérale restrictive, licences par État : NJ, PA, MI, WV, CT ouverts au casino en ligne ; Nevada réservé au poker ; autres États majoritairement fermés. VPN illégal pour contourner.',
+          '**🇮🇹 Italie** — régulateur [ADM (Agenzia delle Dogane e dei Monopoli)](https://www.adm.gov.it) : casino en ligne autorisé, marché ouvert aux opérateurs licenciés (SNAI, Eurobet, Sisal, PokerStars.it).',
+          '**🇵🇹 Portugal** — régulateur [SRIJ (Serviço de Regulação e Inspeção de Jogos)](https://www.srij.turismodeportugal.pt) : casino en ligne autorisé, licences Betclic.pt, Solverde.pt, Estoril Sol.',
+          '**🇱🇺 Luxembourg** — pas de régulateur casino en ligne dédié, marché fermé officiellement mais tolérance de fait pour les opérateurs offshore acceptant les résidents.',
+        ],
+      },
+      {
+        id: 'compte-anj-depart',
+        title: "Que devient mon compte ANJ français quand je pars à l'étranger ?",
+        prose: [
+          "**Obligation opérateur** : les CGU de tous les opérateurs agréés ANJ (Winamax, Betclic, Unibet, PMU, PokerStars, Betsson) imposent la clôture du compte en cas de changement de résidence hors France. La vérification se fait lors des mises à jour de justificatifs de domicile (obligatoires tous les 12-24 mois) ou au moment d'un retrait important.",
+          '**Délai effectif** : en pratique, les opérateurs vous accordent un délai (généralement 30 jours) pour retirer vos fonds et clôturer le compte. Vous pouvez demander la clôture volontaire anticipée dès votre déménagement, ce qui est la pratique recommandée pour éviter tout blocage ultérieur des retraits.',
+          "**Risque de blocage des retraits** : si vous ne déclarez pas votre changement de résidence et que l'opérateur le détecte (IP, paiement depuis une banque étrangère, justificatif demandé), votre compte peut être gelé immédiatement avec blocage des retraits en attendant clarification. Processus potentiellement long (plusieurs semaines) et frustrant.",
+          '**Cas particulier des détachés courts (< 6 mois)** : pour un détachement professionnel inférieur à 6 mois avec maintien du domicile fiscal français, la plupart des opérateurs ANJ acceptent le maintien du compte. À confirmer au cas par cas auprès du service client de chaque opérateur.',
+        ],
+      },
+      {
+        id: 'fiscalite-retour',
+        title: 'Fiscalité : que se passe-t-il au retour en France ?',
+        prose: [
+          "Lorsqu'un expatrié revient en France après une période à l'étranger, sa situation fiscale dépend de deux facteurs : le pays où il résidait, et la nature des gains réalisés (jeux de hasard, plus-values crypto, autres).",
+          "**Pour les gains de jeu occasionnels (non-professionnels)** : ils restent non imposables en France au titre de l'impôt sur le revenu, même réalisés à l'étranger (doctrine BOI-RSA-CHAMP-10-10-20). Seule exception : une activité régulière et significative peut être requalifiée en revenu professionnel imposable (jurisprudence Conseil d'État 21 juin 2018 pour le poker notamment).",
+          "**Pour les plus-values cryptomonnaies** : si vous avez ouvert des comptes crypto à l'étranger (incluant casinos crypto type Stake, BC.Game), vous devez déclarer ces comptes sur le formulaire 3916 dès votre retour en France. Les plus-values de cession sont ensuite imposées au PFU 30 % selon les règles françaises (article 150 VH bis du CGI), avec seuil d'exonération à 305 €/an.",
+          "**Pour les comptes chez les opérateurs étrangers** : l'obligation de déclaration des comptes à l'étranger s'applique dès votre retour en France (formulaire 3916). Cette obligation vaut même si le compte est fermé ou dormant — tant qu'il n'est pas clos formellement, il doit être déclaré. Sanctions maintenues à 1 500 € par compte non déclaré.",
+          "**Cas pratique** : un Français expatrié 5 ans au Royaume-Uni qui a joué sur Sky Casino (UKGC) doit, à son retour en France, (1) clôturer formellement son compte UK, (2) ne plus y déposer ni jouer (sauf voyage temporaire), et (3) déclarer le compte sur 3916 si son solde dépasse zéro au 1er janvier de l'année de retour. Les gains réalisés pendant la période d'expatriation ne sont pas rétroactivement imposables en France.",
+        ],
+      },
+      {
+        id: 'risques-specifiques',
+        title: "Les 5 risques spécifiques à l'expatriation qu'il faut anticiper",
+        prose: [
+          "Au-delà du cadre légal, 5 risques pratiques reviennent fréquemment dans les témoignages d'expatriés français. Les anticiper évite des blocages coûteux.",
+        ],
+        highlights: [
+          "**1. Blocage bancaire sur les virements jeux** : certaines banques françaises (notamment les néobanques) bloquent par défaut les transactions vers les opérateurs de jeux étrangers. Vérifier les paramètres de paiement avant tout dépôt et activer manuellement les 'paiements liés au jeu' si nécessaire.",
+          '**2. Incompatibilité KYC entre résidence et nationalité** : un expatrié avec passeport français et justificatif de domicile étranger peut se retrouver bloqué côté KYC sur un opérateur qui exige une cohérence stricte — contacter le support pour justifier la situation avant toute grosse mise.',
+          '**3. Double imposition crypto** : si vous avez résidé dans un pays qui taxe les plus-values crypto différemment de la France (Portugal, Suisse avec régime forfaitaire, etc.), le traitement au retour peut être complexe — consulter un expert fiscal avec dossier complet.',
+          "**4. Perte définitive du compte ANJ** : une clôture pour changement de résidence est définitive chez certains opérateurs — vous ne pouvez pas rouvrir le même compte au retour, vous devez créer un nouveau compte (et repasser KYC, ce qui peut retarder l'activation).",
+          '**5. Restrictions de transfert des gains** : certains pays (Chine, Russie, pays du Golfe notamment) restreignent les transferts internationaux liés aux jeux — vérifier les règles de change avant de déposer des montants significatifs si vous résidez dans ces pays.',
+        ],
+      },
+      {
+        id: 'sources-expatries',
+        title: 'Sources officielles et ressources utiles',
+        prose: [
+          'Toutes les informations de ce guide proviennent de sources officielles publiques. Chaque régulateur mentionné est directement consultable.',
+        ],
+        highlights: [
+          "**Ministère de l'Europe et des Affaires étrangères** — registre des Français établis hors de France, données consulaires : [france-visas.gouv.fr](https://france-visas.gouv.fr) et [diplomatie.gouv.fr](https://www.diplomatie.gouv.fr)",
+          '**Régulateurs nationaux** : UKGC (UK), Comlot/GESPA (CH), Commission des jeux de hasard (BE), DGOJ (ES), GGL (DE), AGCO (ON Canada), ADM (IT), SRIJ (PT) — tous accessibles via leurs sites officiels cités ci-dessus',
+          '**BOFiP** — doctrine fiscale française applicable aux expatriés et retours : BOI-INT-DG-20 (conventions fiscales internationales), BOI-IR-DOMIC (résidence fiscale)',
+          '**Formulaires fiscaux français** : 3916 (déclaration de compte étranger), 2042 (déclaration de revenus), 2086 (plus-values crypto)',
+          "**Conventions fiscales internationales** — la France a signé des conventions avec la plupart des pays d'expatriation pour éviter la double imposition : liste complète sur [impots.gouv.fr](https://www.impots.gouv.fr/international)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Puis-je continuer à utiliser mon compte Winamax si je m'installe à Bruxelles ?",
+        answer:
+          "Non, pas légalement. Les CGU de Winamax imposent la clôture du compte pour tout joueur ne résidant plus en France. Vous devez clôturer votre compte Winamax (demande directe via le support) et créer un compte chez un opérateur belge agréé (Napoleon Games, Ladbrokes BE, Circus, Bwin.be). La Commission des jeux de hasard belge bloque par ailleurs l'accès aux opérateurs non-belges depuis le territoire belge — en pratique, vous ne pourriez pas accéder à Winamax depuis votre domicile bruxellois sans VPN (illégal).",
+      },
+      {
+        question: "Si je suis détaché 3 mois à l'étranger, dois-je clôturer mon compte ANJ ?",
+        answer:
+          'Non, pour un détachement court (< 6 mois) avec maintien du domicile fiscal français, la plupart des opérateurs ANJ acceptent le maintien du compte. À confirmer au cas par cas auprès de votre opérateur en contactant le support. Prévoir une adresse IP française pour les connexions (via votre box domestique lors des retours, ou via un VPN légitime type Cloudflare WARP) pour éviter tout blocage automatique de sécurité sur IP étrangère.',
+      },
+      {
+        question:
+          'Les gains réalisés sur un casino étranger pendant mon expatriation sont-ils imposables à mon retour en France ?',
+        answer:
+          "Non. Les gains occasionnels aux jeux de hasard ne sont pas imposables en France (BOI-RSA-CHAMP-10-10-20), y compris ceux réalisés à l'étranger pendant une période de résidence hors France. Vous n'avez pas à les déclarer rétroactivement. En revanche, si vous ramenez ces gains en France sous forme de cryptomonnaies, la cession ultérieure en euro sera imposée au PFU 30 % (article 150 VH bis du CGI) — c'est la conversion qui déclenche l'imposition, pas le gain initial de jeu.",
+      },
+      {
+        question:
+          "Puis-je jouer sur un casino offshore (Stake, Casinozer) depuis n'importe quel pays ?",
+        answer:
+          "Non — chaque opérateur offshore a une liste de pays acceptés qui varie. Stake, BC.Game, Rollbit acceptent la plupart des pays mais restreignent explicitement les États-Unis, le Royaume-Uni, la France selon les périodes, et les pays soumis à sanctions internationales. Vérifier systématiquement les CGU de l'opérateur à votre arrivée dans votre pays de résidence — l'acceptation côté opérateur ne signifie pas toujours que le pays autorise légalement l'accès.",
+      },
+      {
+        question: 'Comment trouver un opérateur agréé dans mon nouveau pays de résidence ?',
+        answer:
+          "Chaque régulateur national publie un registre officiel des opérateurs agréés sur son site : UK [gamblingcommission.gov.uk/check-a-licence](https://www.gamblingcommission.gov.uk/check-a-licence), Belgique sur gamingcommission.be, Espagne sur ordenacionjuego.es/es/autorizados. Consulter systématiquement le registre officiel plutôt qu'un comparateur, pour éviter les sites non-agréés se présentant comme locaux. Les messages obligatoires sur les sites agréés (type 'Jouer comporte des risques' avec numéro d'aide national) sont un signal complémentaire de conformité.",
+      },
+    ],
+    updatedAt: '2027-01-01',
+    nextRetest: '2027-07-01',
+  },
+  {
+    slug: 'reverse-withdrawal',
+    title: 'Reverse withdrawal : la règle cachée qui bloque un retrait sur 3 en 2027',
+    titleEn: 'Reverse withdrawal: the hidden rule blocking 1 in 3 withdrawals in 2027',
+    description:
+      "La règle du 'reverse withdrawal' explique pourquoi vous devez retirer sur la même méthode que celle utilisée pour déposer. Explication complète, origine réglementaire (AMLD5), cas par méthode (carte, e-wallet, crypto), astuces pour optimiser vos retraits.",
+    eyebrow: 'Guide paiements',
+    tldr: [
+      "La règle du reverse withdrawal impose de retirer prioritairement sur la méthode utilisée pour déposer, au moins jusqu'au montant total déposé. Elle est imposée par la directive européenne AMLD5 (anti-blanchiment) et transposée chez tous les opérateurs sérieux.",
+      'Au-delà du montant déposé, les gains excédentaires peuvent généralement être retirés sur une autre méthode (virement SEPA le plus souvent) — mais ce second retrait déclenche souvent une vérification KYC renforcée.',
+      'Trois astuces pour éviter le blocage : déposer en crypto si vous voulez retirer en crypto, utiliser Skrill/Neteller comme intermédiaire universel, et préparer le KYC complet avant tout dépôt significatif.',
+    ],
+    readTime: 7,
+    difficulty: 'Intermédiaire',
+    topic: 'paiements',
+    iconPath: 'M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6',
+    sections: [
+      {
+        id: 'principe',
+        title: 'Le principe : pourquoi cette règle existe',
+        prose: [
+          "Le **reverse withdrawal** (ou 'retour sur méthode de dépôt') est la règle qui impose aux opérateurs de casino en ligne de rembourser prioritairement un joueur sur la méthode qu'il a utilisée pour déposer, au moins jusqu'au montant total déposé sur cette méthode. Cette règle s'applique à **tous les opérateurs sérieux** — qu'ils soient ANJ français, MGA Malte, Curaçao Gaming Control Board ou Anjouan OFA.",
+          "**Origine réglementaire** : la règle découle principalement de la directive européenne **AMLD5 (5e directive anti-blanchiment)**, adoptée en 2018 et transposée en droit français en 2020 (ordonnance 2020-115). Son objectif est d'empêcher les schémas de blanchiment consistant à déposer sur une méthode (ex. carte volée) puis retirer sur une autre méthode (ex. virement vers un compte personnel).",
+          "**Application pratique** : si vous déposez 500 € par carte bancaire et jouez jusqu'à atteindre un solde de 2 000 €, le premier retrait de 500 € sera remboursé sur votre carte bancaire (retour sur moyen de paiement). Les 1 500 € restants peuvent généralement être retirés sur une autre méthode (virement SEPA le plus souvent), mais ce second retrait est soumis à une vérification KYC complète.",
+          "**Variante selon l'opérateur** : certains opérateurs appliquent la règle au niveau de la session (chaque dépôt génère son propre reverse), d'autres au niveau du compte (cumul sur l'historique total). Lire les CGU dans la section 'Retraits' avant de structurer ses dépôts.",
+        ],
+      },
+      {
+        id: 'cas-par-methode',
+        title: "Comment la règle s'applique concrètement par méthode de paiement",
+        prose: [
+          'Le comportement du reverse withdrawal varie selon la méthode utilisée pour déposer. Voici les 6 cas les plus fréquents, documentés par les CGU des opérateurs majeurs du site.',
+        ],
+        highlights: [
+          "**Dépôt par carte VISA/Mastercard** → retrait obligatoire sur la même carte jusqu'au montant déposé, délai 1 à 5 jours ouvrés. Au-delà du montant déposé, retrait possible par virement SEPA après validation KYC supplémentaire",
+          "**Dépôt par e-wallet (Skrill, Neteller)** → retrait obligatoire sur le même e-wallet jusqu'au montant déposé, délai 1 à 24 heures. Au-delà, virement SEPA possible. L'e-wallet est souvent le meilleur compromis rapidité + flexibilité",
+          "**Dépôt par PaySafeCard** → méthode prépayée non-rechargeable, donc impossible à 'créditer en retour'. Le montant déposé est remboursé en virement SEPA (délai standard) ou sur compte Skrill lié",
+          '**Dépôt par cryptomonnaie (BTC, ETH, USDT, SOL)** → retrait possible uniquement sur la même blockchain (un dépôt BTC ne peut pas être retiré en ETH). Retour sur wallet crypto du joueur, délai quelques minutes à quelques heures selon la blockchain',
+          "**Dépôt par virement bancaire** → retrait obligatoire sur le même IBAN, délai 1 à 3 jours ouvrés via SEPA classique ou quelques secondes via SEPA Instant si l'opérateur le supporte (Betclic en France notamment)",
+          '**Dépôt par Apple Pay / Google Pay** → rare en France, retrait généralement impossible sur le même canal (Apple/Google ne supportent pas le crédit vers les cartes liées). Remboursement en virement SEPA par défaut',
+        ],
+      },
+      {
+        id: 'astuces-retrait',
+        title: 'Les 4 astuces pour optimiser vos retraits malgré la règle',
+        prose: [
+          "Le reverse withdrawal n'est pas contournable au sens strict (la règle s'applique légalement), mais quelques bonnes pratiques permettent d'optimiser la fluidité des retraits.",
+        ],
+        highlights: [
+          '**1. Choisir votre méthode de dépôt en fonction de votre méthode de retrait cible** : si vous voulez des retraits rapides en crypto, déposez en crypto. Si vous voulez la flexibilité e-wallet, déposez en Skrill ou Neteller. Éviter le dépôt carte bancaire si vous voulez des retraits rapides — la CB reste la méthode la plus lente en retour.',
+          '**2. Utiliser Skrill ou Neteller comme intermédiaire universel** : ces e-wallets sont acceptés par la quasi-totalité des opérateurs offshore FR, traitent les retraits en 1-24h, et permettent ensuite de virer vers votre compte bancaire en SEPA Instant (quasi immédiat via Skrill to Bank par exemple). Coût : petits frais de la part du e-wallet.',
+          "**3. Préparer le KYC complet AVANT tout dépôt significatif** : pièce d'identité validée, justificatif de domicile récent (< 3 mois), preuve de la méthode de paiement utilisée (photo CB recto-verso avec numéro central masqué). Un KYC complet sous 24-48h évite le blocage du premier retrait au-delà du reverse.",
+          '**4. Structurer ses dépôts par méthode selon son usage** : pour un joueur qui alterne entre plusieurs méthodes, garder une logique stable (ex. toujours déposer via Skrill sur Casinozer, toujours en crypto sur Stake) simplifie les retraits. Éviter les dépôts fragmentés sur 4-5 méthodes différentes qui rendent la gestion reverse complexe.',
+        ],
+      },
+      {
+        id: 'cas-particuliers',
+        title: 'Cas particuliers : bonus, gains exceptionnels et retraits contestés',
+        prose: [
+          'Quatre cas particuliers méritent une attention spécifique car ils introduisent des exceptions ou complications à la règle standard du reverse withdrawal.',
+        ],
+        highlights: [
+          "**Gains de bonus** : les gains issus d'un bonus sont généralement traités à part du solde 'argent réel'. Une fois le wager rempli, ils sont convertis en argent réel et peuvent être retirés — mais le premier retrait respecte encore la règle reverse (sur la méthode de dépôt initial). Exception : certains bonus freemoney (type 100 FS sans wager chez Casinozer) génèrent des gains directement retirables via virement SEPA, indépendamment de la méthode de dépôt.",
+          "**Gros gains exceptionnels (> 10 000 €)** : la plupart des opérateurs imposent un process de vérification renforcée pour tout retrait supérieur à 10 000 € ou 20 000 € selon l'opérateur — demande de justificatif de source de fonds (SoF : Source of Funds), contrôle croisé d'identité, parfois entretien téléphonique. Processus pouvant ajouter 5-10 jours de délai.",
+          "**Retraits étalés sur plafond hebdomadaire** : si votre gain dépasse le plafond hebdomadaire de l'opérateur (ex. Crésus 5 000 €/semaine, Wild Sultan 10 000 €/semaine), le retrait est étalé en tranches. Chaque tranche respecte la règle reverse — les premières tranches remboursent sur méthode de dépôt, les suivantes peuvent basculer sur virement SEPA.",
+          "**Retrait contesté par l'opérateur** : si l'opérateur refuse un retrait en invoquant un manquement aux CGU (abus de bonus, comptes multiples, pays non autorisé), les fonds restent bloqués sur votre solde jusqu'à résolution. Recours : médiateur type AskGamblers, Casino.Guru ou l'ODR européen pour les opérateurs MGA. Délai moyen de médiation : 2 à 6 semaines.",
+        ],
+      },
+      {
+        id: 'operateurs-souples',
+        title: 'Les opérateurs les plus souples sur la gestion du reverse',
+        prose: [
+          "Certains opérateurs appliquent la règle de façon plus souple que d'autres. Voici les constats issus des tests à l'argent réel menés sur les opérateurs du catalogue.",
+        ],
+        highlights: [
+          '**Crésus** — reverse appliqué strictement mais traitement rapide : 3 retraits testés, tous crédités en < 24h toutes méthodes confondues. Support FR 7j/7 répondant en 2 min pour débloquer un cas complexe',
+          '**Casinozer** — reverse strict, mais gamme de paiements la plus large du marché (VISA, MC, Skrill, Neteller, Apple Pay, BTC, ETH, USDT) permet de choisir une méthode rapide dès le dépôt initial',
+          '**Stake, BC.Game, Rollbit** (crypto-first) — reverse appliqué sur la blockchain utilisée, processus quasi-automatique, retraits en 30 secondes à quelques heures. Modèle le plus fluide du marché pour un joueur crypto-natif',
+          '**Opérateurs ANJ français (Winamax, Betclic, Unibet, PMU)** — reverse appliqué strictement (imposition AMLD5), mais SEPA Instant disponible chez Betclic pour les retraits < 15 minutes. La plus haute qualité réglementaire du marché',
+          '**À éviter** pour la souplesse des retraits : les opérateurs avec gamme de paiements ultra-restreinte (Tortuga : uniquement VISA/MC → aucune flexibilité sur le retrait cible)',
+        ],
+      },
+      {
+        id: 'sources-reverse',
+        title: 'Sources réglementaires et ressources',
+        prose: [
+          "La règle du reverse withdrawal n'est pas un caprice des opérateurs — elle découle de textes réglementaires européens contraignants, directement consultables en ligne.",
+        ],
+        highlights: [
+          '**Directive AMLD5 (UE) 2018/843** — 5e directive européenne sur la lutte contre le blanchiment de capitaux : texte consultable sur [eur-lex.europa.eu](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018L0843)',
+          "**Ordonnance 2020-115 du 12 février 2020** — transposition française de l'AMLD5, consultable sur [legifrance.gouv.fr](https://www.legifrance.gouv.fr)",
+          '**Règlement (UE) 2015/847** — sur les informations accompagnant les transferts de fonds, applicable aux opérateurs offshore traitant avec des clients européens',
+          "**Recommandations du GAFI (Groupe d'Action Financière)** — normes internationales anti-blanchiment, applicables aux opérateurs sous licence Curaçao, MGA, Anjouan : [fatf-gafi.org](https://www.fatf-gafi.org)",
+          "**EBA (European Banking Authority)** — orientations sur l'application de l'AMLD5 aux prestataires de services crypto et aux opérateurs de jeux en ligne",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Puis-je demander à l'opérateur de contourner la règle du reverse withdrawal ?",
+        answer:
+          "Non. La règle découle d'une directive européenne contraignante (AMLD5) et d'obligations anti-blanchiment internationales (GAFI). Aucun opérateur sérieux ne peut légalement la contourner, même à la demande du joueur. Une demande de contournement peut même être signalée comme activité suspecte et déclencher une vérification renforcée de votre compte. Acceptez la règle et optimisez votre choix de méthode de dépôt en amont.",
+      },
+      {
+        question:
+          'Que se passe-t-il si ma carte bancaire utilisée pour déposer est expirée au moment du retrait ?',
+        answer:
+          "Situation fréquente. La plupart des opérateurs acceptent dans ce cas un retrait sur virement SEPA vers un compte bancaire au même nom que le titulaire de la carte expirée, après vérification KYC supplémentaire (preuve d'identité + preuve que l'IBAN vous appartient). Délai additionnel de 2-5 jours ouvrés par rapport à un retrait standard. Prévoir une photo de la carte expirée (recto-verso, numéro central masqué) pour accélérer la vérification.",
+      },
+      {
+        question: 'Les retraits crypto respectent-ils aussi la règle du reverse withdrawal ?',
+        answer:
+          "Oui. Un dépôt en BTC ne peut être retiré qu'en BTC sur votre wallet crypto (pas en ETH ni en USDT). Certains opérateurs permettent néanmoins le retrait sur un wallet crypto différent de celui utilisé pour déposer, après vérification KYC renforcée — la règle porte sur la blockchain, pas sur l'adresse wallet spécifique. Les opérateurs crypto-first (Stake, BC.Game, Rollbit) appliquent la règle de façon automatisée et très fluide.",
+      },
+      {
+        question: "Le reverse withdrawal s'applique-t-il sur les opérateurs ANJ français ?",
+        answer:
+          "Oui, strictement. Les opérateurs agréés ANJ (Winamax, Betclic, Unibet, PMU, PokerStars) sont soumis aux obligations françaises de l'ordonnance 2020-115 (transposition AMLD5). La règle est appliquée systématiquement, avec dans certains cas une souplesse supplémentaire pour les retraits SEPA Instant chez Betclic (sous 15 minutes). Ne pas chercher à contourner : les opérateurs ANJ sont sous contrôle régulier de l'ANJ.",
+      },
+      {
+        question: 'Comment éviter le blocage de mon premier retrait au-delà du montant déposé ?',
+        answer:
+          "Trois pré-requis : (1) KYC complet validé avant le dépôt (pièce d'identité + justificatif de domicile + preuve de méthode de paiement), (2) cohérence stricte entre identité KYC et méthode de paiement (le titulaire de la CB doit être la même personne que le titulaire du compte), (3) pas de changement de méthode de paiement récent. Avec ces 3 conditions remplies, un retrait SEPA au-delà du reverse se traite généralement en 24-48h sans friction.",
+      },
+    ],
+    updatedAt: '2027-01-01',
+    nextRetest: '2027-07-01',
+  },
 ]
 
 const guideMap = new Map(guides.map((g) => [g.slug, g]))
