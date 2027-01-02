@@ -1466,6 +1466,151 @@ const guides: GuideData[] = [
     updatedAt: '2027-01-01',
     nextRetest: '2027-07-01',
   },
+  {
+    slug: 'provably-fair-originals',
+    title: 'Provably Fair : comment vérifier mathématiquement un résultat de casino crypto (2027)',
+    titleEn: 'Provably Fair: how to mathematically verify a crypto casino result (2027)',
+    description:
+      "Le mécanisme Provably Fair (SHA-256, server seed, client seed, nonce) expliqué pas à pas. Comment vérifier un résultat Crash, Plinko, Mines ou Dice a posteriori. Pourquoi c'est mathématiquement plus vérifiable qu'un RTP audité.",
+    eyebrow: 'Guide technique',
+    tldr: [
+      "Le Provably Fair est un système cryptographique basé sur SHA-256 qui permet au joueur de vérifier lui-même a posteriori qu'un résultat n'a pas été manipulé par l'opérateur — là où une slot RNG classique demande de faire confiance à l'audit eCOGRA ou iTech Labs.",
+      "Trois éléments composent chaque résultat vérifiable : server seed (haché à l'avance par l'opérateur), client seed (choisi par le joueur), nonce (compteur incrémenté à chaque pari). La combinaison hachée produit le résultat, déterministe et reproductible.",
+      "5 jeux Originals de référence fonctionnent en Provably Fair sur les crypto-casinos : Crash, Plinko, Mines, Dice, Limbo. Tous disponibles chez Stake, BC.Game, Rollbit et Shuffle avec vérificateur intégré dans l'historique.",
+    ],
+    readTime: 11,
+    difficulty: 'Avancé',
+    topic: 'jeux',
+    iconPath: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z',
+    sections: [
+      {
+        id: 'principe',
+        title: 'Le principe : pourquoi le Provably Fair est mathématiquement plus vérifiable',
+        prose: [
+          "Le **Provably Fair** (littéralement 'équitable démontrable') est un système cryptographique introduit vers 2012 par les premiers casinos Bitcoin (SatoshiDice notamment). Il résout un problème fondamental du casino en ligne : **comment le joueur peut-il vérifier que le résultat d'un pari n'a pas été manipulé après coup par l'opérateur ?**",
+          "**Approche classique (slots RNG)** : l'équité repose sur la confiance dans l'audit externe. Un organisme indépendant (eCOGRA, iTech Labs, GLI) vérifie une fois par an que le générateur de nombres aléatoires de la slot produit bien des résultats conformes au RTP annoncé. Le joueur ne peut pas vérifier lui-même — il fait confiance à l'audit.",
+          "**Approche Provably Fair** : chaque résultat est **vérifiable individuellement par le joueur** à partir de trois éléments cryptographiques publiés après le pari. Le joueur peut rejouer le calcul de son côté et obtenir exactement le même résultat. Si l'opérateur avait manipulé, les valeurs ne correspondraient pas.",
+          "**Conséquence** : le Provably Fair ne rend pas le casino 'plus rentable' (le house edge reste identique — 1 à 3 % selon les jeux), mais il supprime le risque de manipulation ciblée. C'est un gain de **vérifiabilité**, pas de rentabilité. Un jeu Provably Fair n'est pas un jeu où on gagne plus — c'est un jeu où on peut prouver que le résultat n'est pas truqué.",
+        ],
+      },
+      {
+        id: 'mecanisme',
+        title: 'Le mécanisme cryptographique : server seed, client seed, nonce',
+        prose: [
+          "Le Provably Fair repose sur **trois éléments combinés via une fonction de hachage cryptographique** (typiquement SHA-256, algorithme standardisé par le NIST en 2002). Chacun joue un rôle distinct dans la garantie d'équité.",
+          "**1. Le server seed** : une chaîne aléatoire générée côté opérateur **avant** que vous commenciez à jouer. L'opérateur publie immédiatement le **hash SHA-256** de ce server seed (chaîne irréversible), mais garde la valeur secrète. Vous voyez le hash, pas le seed.",
+          "**2. Le client seed** : une chaîne choisie par vous, le joueur. Vous pouvez la laisser en valeur par défaut générée par le navigateur, ou la modifier manuellement (taper n'importe quelle chaîne). Ce que vous choisissez impacte le résultat — l'opérateur ne peut donc pas prédire vos gains à l'avance.",
+          '**3. Le nonce** : un compteur incrémenté à chaque pari (1, 2, 3, ...). Garantit que deux paris consécutifs avec les mêmes seeds produisent des résultats différents.',
+          "**La formule** : `résultat = SHA-256(server_seed : client_seed : nonce)`. Le hash résultant est une chaîne hexadécimale de 64 caractères, convertie en nombre puis en résultat du jeu (multiplicateur de Crash, position de bille dans Plinko, face du Dice, etc.) selon un algorithme de conversion public documenté par l'opérateur.",
+          "**Quand vous arrêtez de jouer sur ce server seed** (ou quand vous en demandez un nouveau), l'opérateur **révèle la valeur du server seed initial**. Vous pouvez alors vérifier : le hash SHA-256 de cette valeur doit correspondre au hash publié au début. Si oui, l'opérateur n'a pas pu modifier le seed en cours de route — le résultat est mathématiquement authentique.",
+        ],
+      },
+      {
+        id: 'verification-pratique',
+        title: 'Comment vérifier un résultat Provably Fair en 4 étapes',
+        prose: [
+          "Tous les crypto-casinos sérieux (Stake, BC.Game, Rollbit, Shuffle, BitcoinPenguin) intègrent un vérificateur dans leur interface, accessible depuis l'historique de chaque pari. Voici la procédure standard, valable sur la quasi-totalité des opérateurs Provably Fair.",
+        ],
+        highlights: [
+          "**Étape 1 — Ouvrir l'historique du pari à vérifier** : sur le pari concerné, cliquer sur 'Provably Fair' ou 'Verify'. L'opérateur affiche le server seed (désormais révélé), le hash du server seed, le client seed et le nonce utilisés.",
+          "**Étape 2 — Vérifier le hash du server seed** : calculer SHA-256 du server seed révélé avec un outil externe (par exemple emn178.github.io/online-tools/sha256.html, outil OSS indépendant). Le résultat doit correspondre exactement au hash publié initialement par l'opérateur. Si oui, l'opérateur n'a pas modifié le seed.",
+          "**Étape 3 — Reproduire le calcul du résultat** : utiliser le vérificateur intégré de l'opérateur (qui est du code JavaScript open-source inspectable) ou un vérificateur externe (stake-verifier, bcgame-verifier disponibles sur GitHub). Saisir server seed + client seed + nonce — le résultat doit correspondre au résultat affiché lors du pari.",
+          "**Étape 4 — Cross-check avec un outil tiers** : pour la paranoïa maximale, utiliser un vérificateur indépendant du code de l'opérateur (par exemple les scripts Python publics 'stake-originals-verify' sur GitHub). Si le résultat calculé indépendamment correspond, le pari est mathématiquement authentique — aucune manipulation possible.",
+        ],
+      },
+      {
+        id: 'originals-5',
+        title: 'Les 5 jeux Originals de référence : mécaniques et RTP',
+        prose: [
+          "Cinq jeux Provably Fair se sont imposés comme les standards du segment crypto. Développés initialement par Stake (qui a popularisé la catégorie), ils ont été repris et adaptés par la majorité des crypto-casinos. Tous fonctionnent sur le même mécanisme SHA-256 décrit ci-dessus — seul l'algorithme de conversion du hash en résultat diffère.",
+        ],
+        highlights: [
+          "**Crash** (RTP affiché 99 %) : un multiplicateur monte progressivement (1,00× → 1,05× → 1,10× ...) jusqu'à 'crasher' à un moment aléatoire. Le joueur mise avant le début et doit cliquer 'Cash Out' avant le crash pour encaisser la mise × multiplicateur au moment du cash-out. Si le crash arrive avant, la mise est perdue.",
+          "**Plinko** (RTP 97-99 % selon configuration) : une bille tombe à travers une pyramide de piquets et atterrit dans un des 9 à 17 slots multiplicateurs en bas. Le joueur choisit le risque (low/medium/high) et le nombre de rangées. Plus le slot est au centre, plus le multiplicateur est bas (0,2× à 1,5×) ; plus il est sur les côtés, plus il est haut (jusqu'à 1 000× en high risk 16 rangées).",
+          "**Mines** (RTP variable selon nombre de mines) : une grille 5×5 contient un nombre de mines choisi (1 à 24). Le joueur retourne les cases une par une, chaque case safe augmente son multiplicateur potentiel. Il peut encaisser à tout moment ; s'il tombe sur une mine, il perd tout. Stratégie : encaisser tôt sur quelques cases safe.",
+          "**Dice** (RTP 99 %) : le joueur choisit un nombre cible entre 0,01 et 99,99 et parie 'rouler au-dessus' ou 'rouler en dessous'. Le multiplicateur est inversement proportionnel à la probabilité (parier sur 'au-dessus de 50' = multiplicateur ~1,98×, parier sur 'au-dessus de 95' = multiplicateur ~19,8×).",
+          '**Limbo** (RTP 99 %) : le joueur choisit un multiplicateur cible (de 1,01× à 1 000 000×) et mise. Le jeu génère un multiplicateur aléatoire — si celui-ci est égal ou supérieur à la cible, le joueur gagne (mise × cible). Sinon, il perd. Variante épurée et très haute variance de Crash.',
+        ],
+      },
+      {
+        id: 'avantages-limites',
+        title: 'Avantages et limites du Provably Fair vs slots RNG classiques',
+        prose: [
+          "Le Provably Fair n'est pas universellement supérieur aux slots RNG classiques — chaque approche a ses forces et ses faiblesses. Le choix dépend de votre profil et de votre priorité (vérifiabilité vs diversité).",
+        ],
+        highlights: [
+          "**Avantage Provably Fair** : vérifiabilité individuelle de chaque résultat. Vous ne dépendez pas d'un audit annuel externe — vous pouvez prouver vous-même qu'un pari n'a pas été manipulé. Utile pour les joueurs méfiants ou les très gros volumes.",
+          '**Avantage Provably Fair** : RTP généralement supérieur (97-99 % sur les Originals) vs RTP moyen des slots classiques (96 %). Les Originals ont des marges opérateur plus fines, compensées par le volume de paris généré.',
+          "**Avantage slots RNG classiques** : diversité et richesse graphique. Les slots NetEnt, Pragmatic, Hacksaw, Nolimit City offrent des univers visuels, animations, bonus rounds, mécaniques complexes (Megaways, cluster pays, cascading reels) qu'aucun Original Provably Fair n'égale.",
+          '**Avantage slots RNG classiques** : audit externe par organismes reconnus (eCOGRA, iTech Labs, GLI). Pour un joueur qui fait confiance aux institutions, cette approche est aussi fiable que la vérifiabilité individuelle — avec en plus un cadre réglementaire (licences MGA, UKGC) qui impose ces audits.',
+          "**Limite Provably Fair** : la vérifiabilité est mathématique mais ne protège pas contre d'autres formes de manipulation (blocage de retrait, fermeture abusive de compte, fraude sur le KYC). Le Provably Fair garantit l'équité du jeu, pas l'intégrité de l'opérateur.",
+          "**Limite Provably Fair** : la complexité de vérification rebute la majorité des joueurs, qui n'ouvrent jamais le vérificateur. En pratique, seuls quelques pourcent des joueurs vérifient réellement leurs résultats — pour les autres, le Provably Fair fonctionne comme un simple label marketing.",
+        ],
+      },
+      {
+        id: 'operateurs-provably-fair',
+        title: 'Où jouer Provably Fair en 2027 : 4 opérateurs de référence',
+        prose: [
+          'Quatre opérateurs ont construit leur positionnement sur le Provably Fair et en proposent une implémentation de qualité, avec vérificateur intégré et code open-source inspectable.',
+        ],
+        highlights: [
+          "**Stake** (licence Curaçao, fondé 2017) — pionnier historique du segment, Stake Originals sont les références du marché. Vérificateur intégré dans l'historique, whitepaper Provably Fair publié sur [stake.com/provably-fair](https://stake.com/provably-fair). Support FR 24/7. Pas de bonus de bienvenue, Daily Races 100 000 $/j à la place.",
+          "**BC.Game** (licence Curaçao, fondé 2017) — catalogue le plus large (8 000+ jeux), 150+ cryptomonnaies acceptées, KYC différé jusqu'à 3 BTC. Vérificateur intégré, documentation sur [bc.game/provably-fair](https://bc.game/provably-fair). Interface FR traduite, support FR limité.",
+          '**Rollbit** (licence Curaçao, fondé 2020) — retraits les plus rapides du marché (30 secondes), Rollbit Originals propriétaires (Rollbot, X-Roulette, X-Crash). Modèle rakeback continu au lieu du bonus de bienvenue. Support anglais uniquement.',
+          '**Shuffle** (licence Anjouan, fondé 2022) — challenger jeune, rakeback 10 % continu, Shuffle Originals Provably Fair. Accepte les joueurs français sans VPN. Interface et support en anglais uniquement.',
+        ],
+      },
+      {
+        id: 'sources-pf',
+        title: 'Sources techniques et outils de vérification',
+        prose: [
+          'Toutes les ressources techniques pour comprendre et vérifier le Provably Fair sont publiques et directement accessibles.',
+        ],
+        highlights: [
+          '**NIST FIPS 180-4** — standard cryptographique officiel définissant SHA-256, publié par le National Institute of Standards and Technology (USA) : [nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf)',
+          '**Whitepapers opérateurs** : Stake ([stake.com/provably-fair](https://stake.com/provably-fair)), BC.Game ([bc.game/provably-fair](https://bc.game/provably-fair)), Rollbit (documentation dans les paramètres du compte)',
+          '**Outils SHA-256 indépendants** : emn178.github.io/online-tools/sha256.html (OSS), sha256calc (CLI), openssl dgst -sha256 (standard Unix)',
+          "**Vérificateurs open-source sur GitHub** : 'stake-verify', 'bc-game-verifier', 'provably-fair-toolkit' — scripts Python ou JavaScript inspectables pour cross-check indépendant des vérificateurs officiels",
+          "**Recherche académique** : l'article fondateur 'Provably Fair Algorithms for Online Gambling' (papier technique de 2014) pose les bases formelles, disponible dans les archives d'ACM/IEEE",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Est-ce que le Provably Fair signifie que je vais gagner plus souvent ?',
+        answer:
+          "Non. Le Provably Fair ne change pas le house edge du jeu — l'opérateur garde toujours son avantage mathématique (1 à 3 % sur les Originals typiques). Ce que le Provably Fair garantit, c'est que vous pouvez vérifier mathématiquement que chaque résultat est authentique et n'a pas été manipulé après coup. C'est un gain de confiance, pas un gain de rentabilité. Sur 1 000 € misés à house edge 1 %, vous perdrez toujours en moyenne 10 € — vérifiable ou non.",
+      },
+      {
+        question: "L'opérateur peut-il modifier le server seed en cours de session ?",
+        answer:
+          "Non, c'est précisément ce que le mécanisme empêche mathématiquement. Le hash SHA-256 du server seed est publié **avant** que vous ne commenciez à jouer, et SHA-256 est une fonction cryptographique à sens unique : à partir du hash, il est mathématiquement impossible de retrouver ou de forger un autre seed qui produirait le même hash. Si l'opérateur modifie le seed en cours de route, le hash final ne correspondra plus — vous le détectez immédiatement en étape 2 de la vérification.",
+      },
+      {
+        question: 'Puis-je vérifier un résultat Crash ou Plinko sans compétence technique ?',
+        answer:
+          "Oui. Tous les crypto-casinos sérieux intègrent un vérificateur en un clic dans l'historique du pari — vous n'avez rien à calculer à la main. Cliquer sur 'Verify' ou 'Provably Fair' affiche le résultat reproduit automatiquement à partir des seeds. Pour aller plus loin et vérifier indépendamment (sans faire confiance au code de l'opérateur), il faut utiliser un vérificateur externe open-source, ce qui demande une maîtrise de base de la ligne de commande (Python ou JavaScript).",
+      },
+      {
+        question:
+          "Pourquoi les slots classiques comme Starburst ou Gonzo's Quest ne sont-elles pas Provably Fair ?",
+        answer:
+          "Parce que leur architecture serveur est différente. Les slots NetEnt, Pragmatic, Hacksaw fonctionnent sur des serveurs centralisés du studio (pas de l'opérateur) qui génèrent les résultats via RNG certifié. L'opérateur joue un rôle d'intégrateur, pas de générateur de résultat. Cette architecture rend le modèle Provably Fair techniquement impraticable sur les slots classiques — il faudrait refondre toute la chaîne studio-opérateur. Les Originals Provably Fair sont développés en interne par les crypto-casinos spécifiquement pour permettre la vérifiabilité.",
+      },
+      {
+        question: 'Le Provably Fair est-il reconnu par les régulateurs officiels (MGA, UKGC) ?',
+        answer:
+          "Partiellement. Les régulateurs européens traditionnels (MGA, UKGC) ne reconnaissent pas explicitement le Provably Fair comme équivalent à un audit RNG — ils continuent d'exiger des audits annuels par eCOGRA ou équivalent. En pratique, aucun opérateur MGA/UKGC ne propose de jeux Provably Fair pour cette raison. Le Provably Fair reste concentré sur le segment crypto (licences Curaçao, Anjouan) où la réglementation est plus souple. Cette asymétrie pourrait évoluer si un régulateur européen valide formellement la vérifiabilité cryptographique comme alternative à l'audit externe.",
+      },
+      {
+        question: 'Quel est le Original Provably Fair avec le meilleur RTP ?',
+        answer:
+          'Crash, Dice et Limbo affichent le RTP le plus élevé : 99 % sur Stake et Rollbit, soit un house edge de 1 %. Plinko varie selon la configuration (97 à 99 %) — plus vous augmentez le nombre de rangées et le risque, plus le RTP monte. Mines varie selon le nombre de mines choisi (RTP plus élevé avec plus de mines, mais variance aussi plus haute). Pour comparaison, les meilleures slots RNG classiques plafonnent à 99 % (Mega Joker NetEnt en mode Supermeter, Book of 99 Relax Gaming) — les Originals Provably Fair sont à égalité ou supérieurs sur ce critère.',
+      },
+    ],
+    updatedAt: '2027-01-02',
+    nextRetest: '2027-07-02',
+  },
 ]
 
 const guideMap = new Map(guides.map((g) => [g.slug, g]))
