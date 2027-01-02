@@ -293,6 +293,131 @@ const posts: BlogPost[] = [
     ],
     showCasinos: false,
   },
+  {
+    slug: 'histoire-roulette-francaise',
+    category: 'Histoire',
+    categoryEn: 'History',
+    date: '2027-01-02',
+    readTime: '9 min',
+    updatedAt: '2027-01-02',
+    title: "Histoire de la roulette française : 350 ans d'innovation, de Pascal à Monte-Carlo",
+    titleEn: 'History of French roulette: 350 years of innovation, from Pascal to Monte-Carlo',
+    description:
+      "De la recherche du mouvement perpétuel par Pascal au XVIIe siècle à l'invention de la roue à zéro unique par les frères Blanc à Bad Homburg en 1843, la roulette est un produit d'ingénierie française exporté mondialement.",
+    descriptionEn:
+      "From Pascal's quest for perpetual motion in the 17th century to the invention of the single-zero wheel by the Blanc brothers at Bad Homburg in 1843, roulette is a French engineering product exported worldwide.",
+    sections: [
+      {
+        id: 'pascal-xvii',
+        heading: 'Les origines : Pascal et le mouvement perpétuel (XVIIe siècle)',
+        body: [
+          "L'histoire de la roulette commence par un problème de physique théorique, pas de jeu. Vers 1655, **Blaise Pascal** cherche à construire une machine à mouvement perpétuel — un dispositif mécanique capable de tourner indéfiniment sans apport d'énergie. Ses travaux, documentés dans sa correspondance et ses notes (publiées posthumement), aboutissent à un prototype de roue primitive.",
+          "Le mouvement perpétuel est mathématiquement impossible — Pascal le démontrera lui-même — mais l'objet mécanique conçu pour l'expérience survit. Une roue tournant sur un axe central avec des graduations numériques : l'ancêtre structurel de la roulette moderne est né en laboratoire, trois siècles avant que Monte-Carlo n'en fasse un phénomène culturel.",
+          "**Sources historiques vérifiables** : correspondance de Pascal conservée à la Bibliothèque nationale de France, archives de l'Académie royale des sciences, ouvrage de référence 'Pascal: Œuvres complètes' (Gallimard, Pléiade). Le lien entre les travaux de Pascal et la roulette moderne est documenté par les historiens de la science, notamment Florence de Lussy et Jean Mesnard.",
+        ],
+      },
+      {
+        id: 'xviii-siecle',
+        heading: 'XVIIIe siècle : formalisation du jeu en France',
+        body: [
+          "La roulette comme jeu d'argent apparaît formellement en France à la fin du XVIIIe siècle. La première mention écrite documentée date de **1796 dans un roman de Jaques Lablée**, 'La Roulette, ou le Jour', qui décrit précisément le fonctionnement d'une roulette à 38 cases (numéros 1-36 + 0 + 00) dans un tripot parisien. C'est la preuve que le jeu était déjà standardisé avec la double case zéro à cette époque.",
+          "Les **Règlements généraux pour les jeux** publiés sous le Directoire et le Consulat (1796-1804) encadrent la roulette et autres jeux de hasard. Les cercles de jeu parisiens — le Palais-Royal notamment — deviennent les centres d'activité. La roulette y est jouée avec la roue à double zéro, qui deviendra plus tard la 'roulette américaine'.",
+          "**Sources historiques** : Jaques Lablée, 'La Roulette, ou le Jour' (1796), consultable sur Gallica (BnF). Recueil des règlements généraux sur les jeux, Archives nationales, série F/7.",
+        ],
+      },
+      {
+        id: 'blanc-1843',
+        heading: '1843 : Louis et François Blanc inventent la roue à zéro unique à Bad Homburg',
+        body: [
+          'Le tournant technologique de la roulette moderne intervient en **1843 à Bad Homburg**, station thermale allemande. Les frères **Louis et François Blanc**, entrepreneurs français du jeu, obtiennent la concession du casino local. Pour se différencier de la concurrence monégasque et des cercles parisiens, ils apportent une innovation mathématique simple mais décisive : **supprimer une des deux cases zéro de la roulette classique**.',
+          "La roulette passe ainsi de 38 cases (1-36 + 0 + 00) à 37 cases (1-36 + 0). L'avantage de la maison est mécaniquement divisé par deux : il tombe de 5,26 % (version double-zéro) à 2,7 % (version zéro unique). Pour le joueur, cette différence est énorme — sur 1 000 € misés, la perte espérée passe de 52,60 € à 27 €. Les joueurs affluent à Bad Homburg, les autres casinos européens sont forcés d'adopter la même innovation.",
+          "C'est la naissance de la **roulette européenne** (synonyme contemporain : roulette française) telle qu'on la connaît aujourd'hui. L'innovation Blanc deviendra le standard mondial en dehors des États-Unis, qui conserveront le format à double zéro.",
+          "**Sources historiques** : archives du casino de Bad Homburg (Spielbank Bad Homburg), biographie 'Les frères Blanc, aventuriers du jeu' (Egon Caesar Corti, 1934), études de l'historien Russell T. Barnhart sur l'histoire des casinos européens.",
+        ],
+      },
+      {
+        id: 'monte-carlo-1866',
+        heading: '1866 : François Blanc fonde le Casino de Monte-Carlo',
+        body: [
+          "En **1860, la Loi Morny interdit les casinos en France** métropolitaine sous Napoléon III. Les entrepreneurs du jeu doivent migrer. Charles III de Monaco, souverain d'une principauté en faillite, fait appel à **François Blanc** (Louis étant mort en 1852) pour développer un pôle de jeu à Monaco. Blanc accepte en échange d'une concession longue durée et de 15 % des revenus.",
+          "En **1866**, Blanc fonde la **Société des Bains de Mer (SBM)** et inaugure le **Casino de Monte-Carlo**. Il y applique les principes qui ont fait le succès de Bad Homburg : roulette à zéro unique, clientèle européenne ciblée, chemin de fer Nice-Monaco construit en parallèle pour faciliter l'accès. Le succès est immédiat : en 1870, Monte-Carlo génère suffisamment de revenus pour que Monaco supprime toute imposition sur ses résidents (règle qui subsiste aujourd'hui).",
+          "Monte-Carlo devient dans les décennies suivantes le **symbole mondial du jeu haut de gamme**. Dostoïevski, qui y perd plusieurs fois des fortunes, en tire son roman 'Le Joueur' (1866). Le casino inspire la légende de la roulette dans la littérature et le cinéma — de James Bond à Ocean's Twelve.",
+          "**Sources historiques** : Archives de la SBM (Société des Bains de Mer, Monaco), biographie 'François Blanc, le magicien de Monte-Carlo' (Charles Graves, 1951), Monaco Monte-Carlo SBM publique (société cotée à la Bourse de Paris, code SBM).",
+        ],
+      },
+      {
+        id: 'amerique-1800s',
+        heading: 'Export américain : pourquoi les USA ont gardé le double zéro',
+        body: [
+          "Pendant que l'Europe adopte la roue à zéro unique des frères Blanc, les États-Unis empruntent un chemin parallèle. La roulette arrive en Louisiane française au début du XIXe siècle, via la **Nouvelle-Orléans**, héritière de la tradition parisienne à double zéro. Avec la cession de la Louisiane aux USA en 1803, le format double zéro se diffuse vers le Mississippi, le Missouri, puis vers l'Ouest lors de la ruée vers l'or californienne (1849).",
+          "Les **casinos miniers du XIXe siècle** (Deadwood, Virginia City, San Francisco) adoptent la roulette double zéro comme standard. Certains ajoutent même une troisième case ('Eagle', 5,56 % de house edge) pour augmenter encore la marge de la maison — innovation rapidement abandonnée face à la résistance des joueurs.",
+          "Quand le **Strip de Las Vegas** se développe dans les années 1940-1950, il hérite du format double zéro et le systématise. Aujourd'hui encore, la quasi-totalité des casinos américains proposent la roulette à 38 cases (house edge 5,26 %), tandis que les rares tables européennes à zéro unique sont réservées aux high rollers dans les zones VIP.",
+          "Cette **asymétrie historique** subsiste sur les casinos en ligne modernes : la 'roulette américaine' (double zéro) coexiste avec la 'roulette européenne' (zéro unique) et la 'roulette française' (zéro unique + règles La Partage et En Prison). Le choix est mathématique — la française est toujours plus favorable au joueur.",
+        ],
+      },
+      {
+        id: 'la-partage',
+        heading: "La Partage et En Prison : l'héritage mathématique français",
+        body: [
+          "La **roulette française** moderne se distingue de la roulette européenne standard par deux règles spéciales héritées de la tradition des cercles parisiens du XIXe siècle : **La Partage** et **En Prison**. Ces règles ne s'appliquent qu'aux **mises simples** (rouge/noir, pair/impair, manque/passe) et divisent à nouveau par deux l'avantage de la maison sur ces paris.",
+          "**La Partage** : si la bille tombe sur le zéro, le joueur récupère immédiatement la moitié de sa mise simple (au lieu de tout perdre). L'avantage de la maison sur ces paris passe ainsi de 2,7 % à 1,35 % — le house edge le plus bas de tous les jeux de casino en ligne après le blackjack stratégie de base.",
+          "**En Prison** : si la bille tombe sur le zéro, la mise simple est 'emprisonnée' pour le tour suivant. Si elle gagne au tour suivant, le joueur récupère sa mise sans gain ; si elle perd, elle est confisquée. Mathématiquement équivalente à La Partage (même house edge 1,35 %), mais psychologiquement moins frustrante pour le joueur.",
+          "Ces règles sont un **héritage culturel direct** des cercles parisiens du Palais-Royal et des casinos de Deauville, Évian, Enghien-les-Bains. Elles ne sont quasiment jamais présentes sur les roulettes américaines. Sur les casinos en ligne, filtrer sur 'French Roulette' (Evolution Gaming propose cette variante en live) donne un house edge 4× inférieur à la roulette américaine standard.",
+          "**Sources** : Règlements intérieurs des casinos français agréés (disponibles via les préfectures et le Ministère de l'Intérieur), fiche technique Evolution Gaming Live French Roulette.",
+        ],
+      },
+      {
+        id: 'impact-culturel',
+        heading: 'Impact culturel : de Dostoïevski à James Bond',
+        body: [
+          "La roulette n'est pas qu'un jeu — c'est un **archétype culturel**. Dès le milieu du XIXe siècle, elle s'impose dans la littérature européenne comme symbole du hasard, de la ruine, et de la séduction sociale.",
+          "**Dostoïevski, 'Le Joueur' (1866)** : roman autobiographique écrit en 27 jours pour payer ses propres dettes de jeu, décrit la folie de la roulette à Baden-Baden et Wiesbaden (inspirations transposées de Bad Homburg). Le texte reste aujourd'hui une référence psychologique sur la dépendance au jeu — étudié en faculté de psychologie clinique.",
+          "**James Bond — 'Casino Royale' (roman de Ian Fleming 1953, film 2006)** : la première aventure de 007 se joue au baccarat dans le roman, mais le film de 2006 déplace vers Texas Hold'em. Les scènes de roulette Monte-Carlo apparaissent dans plusieurs films de la franchise (notamment 'On Her Majesty's Secret Service' 1969), contribuant à l'imaginaire du jeu élégant haut de gamme.",
+          "**Cinéma moderne** : 'Ocean's Twelve' (2004) utilise le Casino de Monte-Carlo comme décor central. 'Casino' de Martin Scorsese (1995), bien que centré sur Las Vegas, détaille les mécaniques techniques de la roulette et du contrôle anti-triche.",
+          "Cette **surreprésentation culturelle** explique pourquoi la roulette reste aujourd'hui le jeu de casino le plus reconnaissable mondialement, y compris pour des joueurs qui n'y ont jamais joué. Un symbole qui vaut bien plus que sa part réelle du marché casino (environ 10-15 % du volume de mises, les slots captent le reste).",
+        ],
+      },
+      {
+        id: 'roulette-2027',
+        heading: "La roulette en 2027 : où jouer aujourd'hui",
+        body: [
+          'La roulette reste un pilier du casino en ligne moderne, disponible en plusieurs formats sur tous les opérateurs offshore FR. Trois variantes à connaître et à distinguer pour un joueur 2027.',
+          '**Roulette française** (à privilégier mathématiquement) : disponible en live chez Evolution Gaming (Live French Roulette), intégrée sur Casinozer, Lucky8, Crésus. Règles La Partage appliquées sur les mises simples — house edge 1,35 %.',
+          '**Roulette européenne** (standard international) : disponible partout, à peu près toutes les tables live Evolution et Pragmatic. Sans La Partage — house edge 2,7 %.',
+          '**Roulette américaine** (à éviter si possible) : disponible mais rarement mise en avant sur le marché européen, sauf demande explicite. Double zéro — house edge 5,26 %. Intérêt essentiellement historique ou thématique.',
+          "**Évolution contemporaine** : les studios comme Evolution (Lightning Roulette, Immersive Roulette, Mega Roulette de Pragmatic) ajoutent des multiplicateurs spéciaux qui modifient légèrement le RTP effectif. Ces variantes 'show' sont désignées par la catégorie game show — voir notre guide dédié à Evolution Gaming dans le comparatif live casino.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Qui a vraiment inventé la roulette moderne ?',
+        answer:
+          "L'attribution à Pascal pour le prototype mécanique au XVIIe siècle est historiquement documentée, mais Pascal cherchait un mouvement perpétuel, pas un jeu. La roulette comme jeu d'argent se formalise en France au XVIIIe siècle (première mention écrite 1796 chez Jaques Lablée). L'innovation décisive de la version moderne — roue à zéro unique — est attribuée à Louis et François Blanc à Bad Homburg en 1843. C'est cette version Blanc qui est devenue le standard mondial hors États-Unis.",
+      },
+      {
+        question: 'Pourquoi la roulette américaine a-t-elle deux zéros ?',
+        answer:
+          "Héritage historique direct : la roulette arrive aux USA via la Nouvelle-Orléans française au début du XIXe siècle, avant l'innovation Blanc de 1843. Le format double zéro de la roulette parisienne originale se diffuse vers le Missouri, la Californie, puis Las Vegas avec le boom des années 1940. Quand l'Europe passe au zéro unique dans les décennies suivantes, les USA gardent le double zéro, devenu standard local. La différence de house edge — 5,26 % vs 2,7 % — joue structurellement en faveur des casinos américains qui n'ont jamais eu de pression concurrentielle pour adopter la version européenne.",
+      },
+      {
+        question: 'Quelle est la différence entre roulette française et roulette européenne ?',
+        answer:
+          'Mécaniquement identiques (même roue, même 37 cases, même house edge 2,7 % sur la majorité des paris). La différence tient aux règles **La Partage** et **En Prison** appliquées sur les mises simples (rouge/noir, pair/impair, manque/passe). Ces règles, héritées des cercles parisiens du XIXe siècle, divisent à nouveau par deux le house edge sur ces paris spécifiques — il tombe à 1,35 %. La roulette française est donc mathématiquement la plus favorable au joueur pour les mises simples. À chercher spécifiquement dans les catalogues live (Evolution Live French Roulette).',
+      },
+      {
+        question: 'Dostoïevski était-il vraiment un joueur compulsif de roulette ?',
+        answer:
+          "Oui, documenté par sa correspondance personnelle et les témoignages de son épouse Anna Grigorievna (publiés dans 'Journal intime' et 'Correspondance'). Dostoïevski a joué massivement à Bad Homburg, Wiesbaden, Baden-Baden entre 1862 et 1871, perdant à plusieurs reprises des sommes considérables qui l'ont maintenu dans une précarité financière chronique. Le roman 'Le Joueur' (1866) est directement inspiré de ces expériences — il a été écrit en 27 jours pour payer des créanciers. Son parcours est aujourd'hui étudié comme un cas clinique précoce de trouble du jeu excessif.",
+      },
+      {
+        question: 'Pourquoi le Casino de Monte-Carlo est-il devenu si célèbre ?',
+        answer:
+          "Trois facteurs combinés : (1) fermeture par Napoléon III des casinos français en 1860, créant un besoin de substitution pour l'élite européenne ; (2) concession exclusive accordée à François Blanc par Charles III de Monaco en 1863, avec les ressources pour construire un casino haut de gamme et le train Nice-Monaco ; (3) application des principes de Bad Homburg (roue à zéro unique, clientèle européenne ciblée) qui attirent les joueurs les plus fortunés. En 1870, les revenus de Monte-Carlo sont tels que Monaco supprime toute imposition sur ses résidents — règle qui subsiste aujourd'hui et explique l'attractivité fiscale de la principauté.",
+      },
+    ],
+    showCasinos: false,
+  },
 ]
 
 const postMap = new Map(posts.map((p) => [p.slug, p]))
