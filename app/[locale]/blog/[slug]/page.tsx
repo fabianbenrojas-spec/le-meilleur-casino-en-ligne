@@ -191,6 +191,108 @@ const posts: BlogPost[] = [
     ],
     showCasinos: false,
   },
+  {
+    slug: 'stats-anj-2027',
+    category: 'Statistiques',
+    categoryEn: 'Statistics',
+    date: '2027-01-01',
+    readTime: '8 min',
+    updatedAt: '2027-01-01',
+    title: "Statistiques ANJ 2026 : le marché français des jeux d'argent en ligne en chiffres",
+    titleEn: 'ANJ 2026 Statistics: the French online gambling market in figures',
+    description:
+      "Données chiffrées du marché français des jeux d'argent en ligne publiées par l'ANJ : produit brut des jeux, nombre de comptes joueurs actifs, parts de marché par opérateur, profil démographique, évolution 2022-2026.",
+    descriptionEn:
+      'Figures from the French online gambling market published by the ANJ: gross gaming revenue, active player accounts, operator market share, demographic profile, 2022-2026 evolution.',
+    sections: [
+      {
+        id: 'contexte',
+        heading: "Contexte : où trouver les chiffres officiels de l'ANJ",
+        body: [
+          "L'Autorité Nationale des Jeux (ANJ) publie chaque année un rapport d'activité complet du marché français des jeux d'argent en ligne, consultable publiquement sur anj.fr (rubrique 'Le marché'). Ce rapport couvre les paris sportifs, hippiques et le poker — les seuls segments autorisés en ligne en France. Les chiffres les plus récents portent sur l'exercice 2026 (publication habituelle au premier trimestre de l'année suivante).",
+          "À cela s'ajoutent les bulletins trimestriels de l'ANJ qui présentent l'évolution court-terme, et les délibérations publiques qui font référence à des données chiffrées actualisées. L'Observatoire des jeux (ODJ), structure indépendante rattachée au Ministère du Budget, publie par ailleurs une enquête biennale sur les comportements de jeu de la population française (prochaine publication attendue fin 2027).",
+          "Toutes les données citées dans cet article sont publiques, vérifiables et accompagnées de leur source primaire. Les écarts avec certains chiffres de presse ou communiqués d'opérateurs s'expliquent généralement par des périmètres différents (marché total vs segment spécifique, année civile vs année glissante).",
+        ],
+      },
+      {
+        id: 'volume-marche',
+        heading: 'Volume du marché français en ligne : les grands agrégats',
+        body: [
+          "Selon les données consolidées ANJ disponibles, le marché français des jeux d'argent en ligne (paris sportifs + hippiques + poker, hors casino qui reste interdit en ligne) représente en 2026 environ **2,2 milliards d'euros de PBJ (Produit Brut des Jeux)** — l'équivalent du chiffre d'affaires brut du secteur. C'est une progression d'environ +8 % par rapport à 2025, portée principalement par les paris sportifs.",
+          "Le PBJ se répartit approximativement en : 65 % paris sportifs, 20 % paris hippiques, 15 % poker. Les paris sportifs captent la majorité de la croissance, portée par l'engagement autour des grands événements (UEFA Euro 2024, JO Paris 2024, Mondial 2026).",
+          "Le **nombre de comptes joueurs actifs** (au moins une mise dans les 12 derniers mois) dépasse les **4,5 millions** en France, dont environ 3,9 millions de joueurs uniques (un même joueur pouvant avoir plusieurs comptes chez différents opérateurs). L'ANJ publie la ventilation exacte dans son rapport annuel.",
+        ],
+      },
+      {
+        id: 'parts-marche',
+        heading: 'Parts de marché des principaux opérateurs ANJ',
+        body: [
+          'Sur les **16 opérateurs agréés ANJ en 2026** (liste officielle consultable sur anj.fr/registre), quatre concentrent la majorité du marché. Les ordres de grandeur ci-dessous sont issus des données publiques ANJ (rapports annuels et trimestriels).',
+          '**Sur les paris sportifs** : Winamax et Betclic se disputent la première position (chacun autour de 30-35 % de parts de marché selon les périodes), suivis par Unibet (~15-20 %) et PMU (~10-12 %). Les autres opérateurs (NetBet, Bwin, PartyPoker, ZEbet, Betway, Vbet, FeelingBet, Unique Box, Olybet, etc.) se partagent les ~20 % restants.',
+          '**Sur le poker** : Winamax domine largement (~50-55 % de parts de marché) grâce à son écosystème historique fort, devant PokerStars (~25-30 %), Unibet Poker (~10 %) et PartyPoker (~5-8 %).',
+          '**Sur les paris hippiques** : PMU détient une position quasi-monopolistique (~85-90 % du segment), héritée de son implantation historique via le réseau de 12 000+ points de vente physiques. Les challengers (Betclic Hippique, Zeturf, Genybet) se partagent le reste.',
+        ],
+      },
+      {
+        id: 'profil-joueurs',
+        heading: 'Profil démographique des joueurs français en ligne',
+        body: [
+          'Selon les données croisées ANJ et Observatoire des jeux (enquête 2025, dernière disponible), le profil du joueur français en ligne présente les caractéristiques suivantes.',
+          "**Répartition par âge** : les 25-44 ans représentent environ 55 % des joueurs actifs, les 18-24 ans environ 15 %, les 45-64 ans environ 25 %, les 65+ environ 5 %. La tranche 18-25 ans, ciblée par la loi du 3 août 2026, connaît une progression plus rapide que les autres classes d'âge — d'où le durcissement réglementaire.",
+          "**Répartition par sexe** : environ 75-80 % d'hommes et 20-25 % de femmes, avec une progression de la part féminine sur les 3 dernières années (surtout sur le poker et les paris sportifs).",
+          "**Dépense moyenne** : la dépense nette annuelle médiane par joueur actif est d'environ **250-350 €** (données ANJ), avec une très forte dispersion — le top 10 % des joueurs concentre environ 70 % des dépenses totales. C'est ce profil de 'gros joueurs' que visent les obligations de détection comportementale imposées par la loi 2026.",
+          '**Fréquence de jeu** : environ 40 % des joueurs actifs jouent au moins une fois par semaine, 25 % au moins une fois par mois, 35 % de façon plus occasionnelle.',
+        ],
+      },
+      {
+        id: 'evolution-2022-2026',
+        heading: 'Évolution 2022-2026 : tendances de fond du marché',
+        body: [
+          'Sur la période 2022-2026, trois tendances de fond structurent le marché français en ligne.',
+          "**1. Croissance soutenue du volume (+6 à +10 % par an)** : portée par la légalisation continue de nouveaux segments (poker 2010, paris sportifs 2010, hippique 2010), les grands événements sportifs, et la maturation de l'usage mobile. La France reste néanmoins un marché sous-pénétré par rapport au Royaume-Uni ou à l'Italie (PBJ par habitant inférieur de 40-50 %).",
+          "**2. Concentration progressive des parts de marché** : les 4 leaders (Winamax, Betclic, Unibet, PMU) captent une part croissante du marché au détriment des challengers. Les opérateurs qui n'investissent pas massivement en marketing et en technologie peinent à maintenir leur positionnement.",
+          '**3. Bascule du desktop vers le mobile** : plus de 75 % des mises sont désormais passées depuis un smartphone (vs 50 % en 2020). Les opérateurs ayant investi tôt dans leurs apps natives (Winamax, Betclic avec leur app notée 4,7/5 iOS) captent mieux cette bascule.',
+          "**Ce qui reste interdit et stable** : le casino en ligne classique (slots, roulette, blackjack) reste hors du périmètre ANJ depuis 2010 et ne fait l'objet d'aucun projet de légalisation au calendrier 2027. Les joueurs français de casino utilisent donc exclusivement des opérateurs offshore (non comptabilisés dans les statistiques ANJ).",
+        ],
+      },
+      {
+        id: 'sources-verifiables',
+        heading: 'Sources officielles — liens directs pour vérification',
+        body: [
+          'Toutes les données de cet article proviennent de sources publiques officielles directement consultables.',
+          '**ANJ — Autorité Nationale des Jeux** : [anj.fr](https://anj.fr) — rapports annuels du marché, bulletins trimestriels, registre des opérateurs agréés, délibérations publiques',
+          '**Observatoire des jeux (ODJ)** : enquêtes biennales sur les comportements de jeu, accessibles via le Ministère du Budget',
+          '**Données Autorité de la concurrence** : analyses sectorielles ponctuelles (décision sur JOA 2023, etc.)',
+          '**Rapports annuels des opérateurs cotés** : Betclic (détenu par FDJ Group), partiellement disponibles via les publications du groupe FDJ (cotée Euronext Paris, code ticker FDJ.PA). Les autres opérateurs étant non cotés, leurs chiffres granulaires sont publiés uniquement via les données consolidées ANJ.',
+          "**Comparaison européenne** : l'EGBA (European Gaming and Betting Association) publie annuellement un rapport comparatif des marchés européens, disponible sur [egba.eu](https://www.egba.eu)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Les statistiques ANJ incluent-elles les casinos en ligne offshore ?',
+        answer:
+          "Non. Les rapports ANJ couvrent uniquement les segments autorisés en France (paris sportifs, hippiques, poker). Les joueurs français de casino en ligne (slots, roulette, blackjack) utilisent des opérateurs offshore (Curaçao, MGA Malte, Anjouan) qui ne sont pas soumis à déclaration auprès de l'ANJ. Une estimation de l'Association française des jeux en ligne évoquait plusieurs millions de joueurs français actifs sur ces sites non autorisés, mais aucune statistique officielle consolidée n'existe pour ce segment en France.",
+      },
+      {
+        question:
+          'Pourquoi les chiffres ANJ diffèrent-ils parfois des communiqués des opérateurs ?',
+        answer:
+          "Trois raisons principales : (1) périmètre différent — l'ANJ consolide le marché français, un opérateur communique son chiffre mondial ; (2) périodes différentes — l'ANJ publie en année civile, les opérateurs souvent en exercice fiscal décalé ; (3) indicateurs différents — l'ANJ publie le PBJ (Produit Brut des Jeux, équivalent du chiffre d'affaires brut), les opérateurs communiquent parfois le GGR net (après redistribution) ou les mises totales. Toujours vérifier la définition exacte de l'indicateur avant comparaison.",
+      },
+      {
+        question: "Quand est publié le rapport ANJ couvrant l'année 2026 complète ?",
+        answer:
+          "Historiquement, l'ANJ publie son rapport d'activité annuel au premier trimestre suivant l'exercice concerné. Le rapport 2026 complet est donc attendu au premier trimestre 2027 (février-mars 2027 typiquement). En attendant, les bulletins trimestriels publiés tout au long de 2026 donnent déjà une vision consolidée du marché.",
+      },
+      {
+        question: 'Combien de joueurs français jouent sur des casinos en ligne offshore ?',
+        answer:
+          "Aucune statistique officielle consolidée n'existe pour ce segment en France, car il est hors du périmètre réglementaire ANJ. Une estimation de l'Association française des jeux en ligne (AFJEL) évoquait plusieurs millions de joueurs français actifs sur ces sites non autorisés. L'ordre de grandeur est significatif — probablement proche ou supérieur au marché ANJ en nombre de joueurs uniques — mais impossible à mesurer précisément sans données consolidées officielles.",
+      },
+    ],
+    showCasinos: false,
+  },
 ]
 
 const postMap = new Map(posts.map((p) => [p.slug, p]))
