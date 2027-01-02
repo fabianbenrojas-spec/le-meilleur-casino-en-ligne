@@ -110,28 +110,120 @@ const resources = [
     flag: 'France · Gratuit',
     contact: '09 74 75 13 13',
     contactHref: 'tel:0974751313',
-    desc: "Ligne d'écoute professionnelle, disponible 8h–2h, 7j/7. Appel non surtaxé, confidentiel.",
+    desc: "Ligne d'écoute professionnelle, disponible 8h–2h, 7j/7. Appel non surtaxé, confidentiel. Service public français géré par Santé publique France.",
   },
   {
     org: 'Joueurs-Info-Service.fr',
     flag: 'France · En ligne',
     contact: 'joueurs-info-service.fr',
     contactHref: 'https://www.joueurs-info-service.fr',
-    desc: 'Tchat en ligne, auto-évaluation, espace de parole anonyme et ressources pour les proches.',
+    desc: 'Tchat en ligne, auto-évaluation, espace de parole anonyme et ressources pour les proches. Site officiel du service public français.',
+  },
+  {
+    org: 'ANJ — Auto-exclusion nationale',
+    flag: 'France · Officiel',
+    contact: 'anj.fr/auto-exclusion',
+    contactHref: 'https://anj.fr/auto-exclusion',
+    desc: "Fichier FINIADA : une demande d'exclusion s'applique automatiquement à tous les opérateurs agréés français (Winamax, Betclic, Unibet, PMU, PokerStars…) depuis déc. 2026.",
+  },
+  {
+    org: 'Adictel',
+    flag: 'France · Gratuit 24/7',
+    contact: '0 805 020 100',
+    contactHref: 'tel:0805020100',
+    desc: 'Assistance téléphonique 24h/24 et 7j/7, gratuite et anonyme. Soutien psychologique et orientation vers des structures de soins spécialisées.',
+  },
+  {
+    org: 'SOS Joueurs',
+    flag: 'France · Associatif',
+    contact: 'sosjoueurs.org',
+    contactHref: 'https://www.sosjoueurs.org',
+    desc: 'Association loi 1901, assistance gratuite et confidentielle. Entretiens téléphoniques, groupes de parole, accompagnement juridique pour surendettement.',
+  },
+  {
+    org: 'CRJE Marmottan',
+    flag: 'Paris · Consultation',
+    contact: 'hopital-marmottan.fr',
+    contactHref: 'https://www.hopital-marmottan.fr',
+    desc: 'Centre de Référence sur le Jeu Excessif, hôpital Marmottan (Paris). Consultations hospitalières spécialisées, équipe médicale pluridisciplinaire.',
+  },
+  {
+    org: 'EPIS Belgique',
+    flag: 'Belgique · Officiel',
+    contact: 'gamingcommission.be',
+    contactHref:
+      'https://www.gamingcommission.be/fr/commission-des-jeux-de-hasard/protection-des-joueurs/epis',
+    desc: "Fichier d'exclusion belge géré par la Commission des jeux de hasard. Exclusion automatique de tous les casinos et sites de jeux belges.",
+  },
+  {
+    org: 'PGSI (Suisse)',
+    flag: 'Suisse · Officiel',
+    contact: '0800 801 381',
+    contactHref: 'tel:0800801381',
+    desc: "Programme Intercantonal de Lutte contre la Dépendance au Jeu. Ligne d'aide gratuite, 7j/7 de 7h à 23h. Site officiel : sos-jeu.ch.",
   },
   {
     org: 'GamCare',
-    flag: 'UK · 24h/24',
+    flag: 'Royaume-Uni · 24h/24',
     contact: '0808 8020 133',
     contactHref: 'tel:08088020133',
-    desc: 'Conseil, soutien et traitement pour les joueurs problématiques au Royaume-Uni. Appel gratuit.',
+    desc: 'Conseil, soutien et traitement 24h/24. Ligne nationale anglaise. Opère également un réseau national de conseillers et de groupes de soutien.',
   },
   {
     org: 'BeGambleAware',
-    flag: 'UK · En ligne',
+    flag: 'Royaume-Uni · En ligne',
     contact: 'begambleaware.org',
     contactHref: 'https://www.begambleaware.org',
-    desc: 'Information, conseils et orientation vers des services de traitement spécialisés.',
+    desc: 'Information, conseils et orientation vers des services de traitement spécialisés. Financé par la National Gambling Treatment Service.',
+  },
+  {
+    org: 'GAMSTOP',
+    flag: 'Royaume-Uni · Exclusion',
+    contact: 'gamstop.co.uk',
+    contactHref: 'https://www.gamstop.co.uk',
+    desc: "Fichier d'exclusion national britannique. Une demande d'exclusion s'applique à tous les opérateurs UKGC simultanément (5 ans, durée renouvelable).",
+  },
+  {
+    org: 'Gambling Therapy',
+    flag: 'International · Multilingue',
+    contact: 'gamblingtherapy.org',
+    contactHref: 'https://www.gamblingtherapy.org',
+    desc: "Service d'aide international gratuit, disponible dans plus de 12 langues dont le français. Forum, tchat, ressources pour joueurs et proches.",
+  },
+  {
+    org: 'Gamblers Anonymous France',
+    flag: 'France · Réunions',
+    contact: 'gamblersanonymous.fr',
+    contactHref: 'https://www.gamblersanonymous.fr',
+    desc: 'Association basée sur le programme des 12 étapes. Réunions hebdomadaires dans plusieurs villes françaises (Paris, Lyon, Marseille, Bordeaux…). Gratuit et anonyme.',
+  },
+]
+
+const selfExclusionSteps = [
+  {
+    step: 1,
+    title: 'Auto-exclusion unique chez un opérateur ANJ agréé',
+    body: "Sur les opérateurs français agréés ANJ (Winamax, Betclic, Unibet, PMU, PokerStars…), l'auto-exclusion se demande directement depuis votre espace joueur (menu Paramètres > Jeu responsable > Auto-exclusion). Durée minimale : 7 jours. Durée maximale illimitée. Irréversible pendant la période choisie.",
+  },
+  {
+    step: 2,
+    title: 'Auto-exclusion inter-opérateurs ANJ (fichier FINIADA)',
+    body: "Depuis la délibération ANJ de décembre 2026, une demande d'auto-exclusion enregistrée dans le fichier FINIADA s'applique automatiquement à tous les opérateurs agréés français simultanément. Demande à effectuer sur anj.fr ou par courrier recommandé. Durée : 3 ans minimum, renouvelable.",
+  },
+  {
+    step: 3,
+    title: 'Interdiction volontaire de jeu (fichier élargi)',
+    body: "Procédure officielle française permettant l'interdiction de tous les jeux (casinos terrestres + sites ANJ + points de vente FDJ/PMU). Demande à déposer en préfecture ou via la plateforme en ligne du Ministère de l'Intérieur. Durée : 3 ans minimum. Effet plus large que l'auto-exclusion ANJ.",
+  },
+  {
+    step: 4,
+    title: 'Exclusion sur les opérateurs offshore',
+    body: "Les opérateurs offshore (Stake, BC.Game, Casinozer, Crésus, Lucky8…) ne sont pas dans le fichier FINIADA. L'exclusion doit être demandée opérateur par opérateur via leur propre système. Tous les opérateurs sérieux proposent cette fonctionnalité dans les paramètres du compte. Durée et réversibilité variables selon l'opérateur.",
+  },
+  {
+    step: 5,
+    title: 'Blocage des paiements côté banque',
+    body: "Plusieurs banques françaises (Monabanq, Crédit Mutuel, certaines néobanques) proposent un blocage des paiements vers les opérateurs de jeux depuis votre application bancaire. Solution complémentaire à l'auto-exclusion, particulièrement efficace car elle bloque à la source. À activer depuis votre espace client en ligne.",
   },
 ]
 
@@ -261,6 +353,42 @@ export default async function JeuResponsablePage({
         </div>
       </section>
 
+      {/* Self-exclusion procedures */}
+      <section className="py-[26px]">
+        <div className="mx-auto max-w-[900px] px-[18px] md:px-8">
+          <h2 className="mb-2 font-serif text-[clamp(26px,3.4vw,34px)] font-medium leading-tight tracking-[-0.016em] text-ink">
+            Procédure d&apos;auto-exclusion étape par étape
+          </h2>
+          <p className="mb-[22px] max-w-[70ch] text-[16.5px] leading-[1.6] text-ink-2">
+            L&apos;auto-exclusion est l&apos;outil le plus efficace pour couper l&apos;accès au jeu
+            pendant une période fixée. En France, cinq niveaux d&apos;exclusion sont possibles, du
+            plus ciblé (un opérateur) au plus large (tous les jeux, tous les canaux).
+          </p>
+          <div className="space-y-4">
+            {selfExclusionSteps.map((s) => (
+              <div
+                key={s.step}
+                className="flex gap-4 rounded-lg border border-line bg-surface p-[22px] shadow-1"
+              >
+                <div className="bg-green/10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-mono text-[14px] font-bold text-green">
+                  {s.step}
+                </div>
+                <div className="flex-1">
+                  <h3 className="mb-2 font-serif text-[18px] font-semibold text-ink">{s.title}</h3>
+                  <p className="m-0 text-[14.5px] leading-[1.6] text-ink-2">{s.body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="mt-6 rounded-lg border border-amber-400/40 bg-amber-50/50 p-4 text-[13.5px] leading-[1.55] text-ink-2 dark:bg-amber-900/10">
+            <strong className="text-ink">Rappel</strong> : l&apos;auto-exclusion est irréversible
+            pendant la période choisie chez tous les opérateurs sérieux. C&apos;est une
+            caractéristique, pas un défaut — l&apos;irréversibilité est ce qui rend l&apos;outil
+            réellement efficace dans les moments de tentation.
+          </div>
+        </div>
+      </section>
+
       {/* Resources */}
       <section className="bg-bg-sunken py-[26px]">
         <div className="mx-auto max-w-[900px] px-[18px] md:px-8">
@@ -268,7 +396,8 @@ export default async function JeuResponsablePage({
             Ressources d&apos;aide
           </h2>
           <p className="mb-[22px] max-w-[70ch] text-[16.5px] leading-[1.6] text-ink-2">
-            Ces organisations proposent un accompagnement professionnel et confidentiel, gratuit.
+            13 organisations officielles et associatives proposent un accompagnement professionnel
+            et confidentiel, gratuit. France, Belgique, Suisse, Royaume-Uni et international.
           </p>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {resources.map((res) => (
@@ -288,6 +417,20 @@ export default async function JeuResponsablePage({
               </div>
             ))}
           </div>
+          <p className="mt-6 max-w-[70ch] text-[13.5px] leading-[1.55] text-ink-3">
+            Liste non exhaustive. Pour trouver une structure près de chez vous, consultez
+            l&apos;annuaire national des consultations jeu excessif sur{' '}
+            <a
+              href="https://www.joueurs-info-service.fr"
+              className="text-green underline"
+              target="_blank"
+              rel="noopener"
+            >
+              joueurs-info-service.fr
+            </a>
+            . En cas de détresse psychologique, le 3114 (numéro national de prévention du suicide)
+            est disponible 24h/24, gratuit et confidentiel.
+          </p>
         </div>
       </section>
     </>
