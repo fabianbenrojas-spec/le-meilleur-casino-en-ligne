@@ -76,6 +76,19 @@ const articles = [
     excerptEn:
       'Gross gaming revenue, active player accounts, operator market share, demographic profile: public ANJ data decoded with verifiable sources.',
   },
+  {
+    slug: 'histoire-roulette-francaise',
+    category: 'Histoire',
+    categoryEn: 'History',
+    date: '2027-01-02',
+    readTime: '9 min',
+    title: "Histoire de la roulette française : 350 ans d'innovation, de Pascal à Monte-Carlo",
+    titleEn: 'History of French roulette: 350 years of innovation, from Pascal to Monte-Carlo',
+    excerpt:
+      "De Pascal et la recherche du mouvement perpétuel (1655) à l'invention de la roue à zéro unique par les frères Blanc à Bad Homburg (1843), la roulette est un produit d'ingénierie française exporté mondialement.",
+    excerptEn:
+      "From Pascal's quest for perpetual motion (1655) to the invention of the single-zero wheel by the Blanc brothers at Bad Homburg (1843), roulette is a French engineering product exported worldwide.",
+  },
 ]
 
 export default async function BlogListingPage({ params }: { params: Promise<{ locale: Locale }> }) {
